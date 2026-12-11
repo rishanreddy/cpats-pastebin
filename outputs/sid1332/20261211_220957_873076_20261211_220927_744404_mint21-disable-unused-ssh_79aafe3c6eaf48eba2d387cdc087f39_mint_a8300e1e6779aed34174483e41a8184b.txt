@@ -1,0 +1,25 @@
+script:    20261211_220927_744404_mint21-disable-unused-ssh_79aafe3c6eaf48eba2d387cdc087f397.sh
+timestamp: 2026-12-11T22:09:48Z
+host:      mint
+user:      root
+---
+
+Private rollback state: /root/mint21-ssh-service.M6B9j2h6/state.before
+OK      SSH is stopped and disabled. No OpenSSH listener found. Wiki still returns HTTP 200.
+OK      Apache config syntax passes.
+Apache modules for review: autoindex_module status_module 
+Wiki discloses Apache version in Server header: yes
+Installed software candidate: tcpdump
+Installed software candidate: openvpn
+Installed and cached candidate (apache2): Installed: 2.4.52-1ubuntu4 Candidate: 2.4.52-1ubuntu4 
+Installed and cached candidate (sudo): Installed: 1.9.9-1ubuntu2 Candidate: 1.9.9-1ubuntu2 
+Installed and cached candidate (linux-generic): Installed: 5.15.0.41.43 Candidate: 5.15.0.41.43 
+Audio/video candidate counts in /home /root /opt /srv /var/tmp:
+/home: 0
+/root: 0
+/opt: 0
+/srv: 0
+/var/tmp: 0
+
+---
+exit code: 0
