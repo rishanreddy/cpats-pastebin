@@ -1,0 +1,13 @@
+script:    20261211_223344_219540_state-check-postfix-certificate_965e4c87854dbdf5fd86ffa899856874.sh
+timestamp: 2026-12-11T22:34:03Z
+host:      debian
+user:      root
+---
+
+SMTP certificate and key match.
+SMTP certificate does not match Postfix myhostname.
+The VM system trust store accepts the SMTP certificate.
+The SMTP certificate is the default locally generated Debian certificate.
+
+---
+exit code: 0
