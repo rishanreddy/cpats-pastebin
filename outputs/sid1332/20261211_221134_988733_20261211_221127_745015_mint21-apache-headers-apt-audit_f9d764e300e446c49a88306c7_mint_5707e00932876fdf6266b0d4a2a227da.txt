@@ -1,0 +1,17 @@
+script:    20261211_221127_745015_mint21-apache-headers-apt-audit_f9d764e300e446c49a88306c72ef5864.sh
+timestamp: 2026-12-11T22:11:32Z
+host:      mint
+user:      root
+---
+
+Private validation log directory: /root/mint21-apache.WAQ70YOJ
+OK      Apache reloaded with a version-free Server header. Wiki returns HTTP 200.
+OK      Global generated-page signatures are disabled.
+Cached official Ubuntu suites:
+jammy: present
+jammy-updates: absent
+jammy-security: absent
+Packages scheduled by simulated APT upgrade: 0
+
+---
+exit code: 0
