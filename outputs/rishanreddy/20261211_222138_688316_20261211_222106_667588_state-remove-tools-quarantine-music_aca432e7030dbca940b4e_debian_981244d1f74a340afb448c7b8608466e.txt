@@ -1,0 +1,26 @@
+script:    20261211_222106_667588_state-remove-tools-quarantine-music_aca432e7030dbca940b4e99360dc2b69.sh
+timestamp: 2026-12-11T22:21:20Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== IDENTIFY AND ARCHIVE THE ELEVEN MUSIC FILES =====
+Private backup: /root/afa-state-tools-music.V8MUVlEw
+Archived and verified 11 Music files with original paths and metadata.
+
+===== SAVE EXACT ROLLBACK PACKAGES =====
+Saved the verified archive for aircrack-ng 1:1.7-5.
+Saved the verified archive for hashcat 6.2.6+ds1-1+b1.
+Saved the verified archive for hashcat-data 6.2.6+ds1-1.
+
+===== REMOVE ONLY THE THREE APPROVED PACKAGES =====
+Removed: aircrack-ng hashcat hashcat-data
+
+===== QUARANTINE THE VERIFIED MUSIC FILES =====
+Quarantined 11 original Music files in the root-only archive. SSH, Postfix, GDM and CCS Client are active.
+Undo uses the original .deb archives or the original paths and metadata in /root/afa-state-tools-music.V8MUVlEw/music.tar.
+
+---
+exit code: 0
