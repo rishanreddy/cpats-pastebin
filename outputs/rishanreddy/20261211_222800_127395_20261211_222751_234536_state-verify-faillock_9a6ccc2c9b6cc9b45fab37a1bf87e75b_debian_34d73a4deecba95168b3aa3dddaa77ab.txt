@@ -1,0 +1,25 @@
+script:    20261211_222751_234536_state-verify-faillock_9a6ccc2c9b6cc9b45fab37a1bf87e75b.sh
+timestamp: 2026-12-11T22:27:57Z
+host:      debian
+user:      root
+---
+
+===== AUTHENTICATION LOCKOUT VERIFICATION =====
+Five failed attempts in 15 minutes cause a 30-minute lockout; root is exempt from the tally lockout.
+Password success skips the failure tally and denial, while password failure enters the failure handler.
+sudo uses the common-auth policy.
+sshd uses the common-auth policy.
+gdm-password uses the common-auth policy.
+ssh.service is active.
+postfix@-.service is active.
+gdm.service is active.
+ccsclient.service is active.
+Verification failures: 0
+
+===== REMAINING LEGACY CLIENT =====
+inetutils-telnet installed 2:2.4-2
+Remv inetutils-telnet
+Running Telnet processes: 0
+
+---
+exit code: 0
