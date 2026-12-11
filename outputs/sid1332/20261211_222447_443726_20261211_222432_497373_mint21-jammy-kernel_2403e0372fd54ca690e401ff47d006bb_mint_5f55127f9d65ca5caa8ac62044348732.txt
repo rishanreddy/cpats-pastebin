@@ -1,0 +1,10 @@
+script:    20261211_222432_497373_mint21-jammy-kernel_2403e0372fd54ca690e401ff47d006bb.sh
+timestamp: 2026-12-11T22:24:47Z
+host:      mint
+user:      root
+---
+
+STOP: Need at least 2 GB free on / and 350 MB free on /boot before installing.
+
+---
+exit code: 1
