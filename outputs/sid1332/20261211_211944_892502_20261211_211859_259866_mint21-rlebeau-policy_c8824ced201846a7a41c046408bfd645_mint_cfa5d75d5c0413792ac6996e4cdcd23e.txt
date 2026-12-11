@@ -1,0 +1,10 @@
+script:    20261211_211859_259866_mint21-rlebeau-policy_c8824ced201846a7a41c046408bfd645.sh
+timestamp: 2026-12-11T21:19:44Z
+host:      mint
+user:      root
+---
+
+STOP: Effective grant is indirect or uses a different host specification. Review the local terminal.
+
+---
+exit code: 1
