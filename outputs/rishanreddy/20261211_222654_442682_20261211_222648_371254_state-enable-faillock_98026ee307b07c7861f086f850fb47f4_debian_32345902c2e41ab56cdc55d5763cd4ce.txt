@@ -1,0 +1,18 @@
+script:    20261211_222648_371254_state-enable-faillock_98026ee307b07c7861f086f850fb47f4.sh
+timestamp: 2026-12-11T22:26:54Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP AND STAGE PAM LOCKOUT =====
+Private backup: /root/afa-state-faillock.8bcoPATx
+
+===== APPLY AND VERIFY =====
+PAM records failed passwords, clears the tally after success, and locks non-root accounts for 30 minutes after five failed attempts within 15 minutes.
+SSH, GDM, Postfix and CCS Client are active. Test a successful sudo login before closing your recovery shell.
+Undo: restore common-auth.before and faillock.conf.before from /root/afa-state-faillock.8bcoPATx.
+
+---
+exit code: 0
