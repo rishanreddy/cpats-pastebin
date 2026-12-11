@@ -1,0 +1,30 @@
+script:    20261211_224147_178616_state-verify-ssh-limits_69a15846d365781850f203f2b9717bea.sh
+timestamp: 2026-12-11T22:42:02Z
+host:      debian
+user:      root
+---
+
+===== VERIFY SSH LIMITS =====
+SSH configuration validates.
+Expected SSH policy applies to root.
+Expected SSH policy applies to pparker.
+Expected SSH policy applies to slang.
+ssh.service is active.
+postfix@-.service is active.
+gdm.service is active.
+ccsclient.service is active.
+TCP 22 is listening.
+TCP 25 is listening.
+Verification failures: 0
+
+===== POSTFIX PACKAGE AND MAINTENANCE POLICY =====
+postfix:
+  Installed: 3.7.5-2
+  Candidate: 3.7.11-0+deb12u1
+No existing Debian service-action policy hook.
+The Postfix service supports a reload.
+The Postfix instance supports a reload.
+Postfix instance state: running.
+
+---
+exit code: 0
