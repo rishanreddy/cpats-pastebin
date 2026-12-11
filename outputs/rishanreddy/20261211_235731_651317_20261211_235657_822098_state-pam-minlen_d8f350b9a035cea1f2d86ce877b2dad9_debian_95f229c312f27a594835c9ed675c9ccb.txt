@@ -1,0 +1,16 @@
+script:    20261211_235657_822098_state-pam-minlen_d8f350b9a035cea1f2d86ce877b2dad9.sh
+timestamp: 2026-12-11T23:57:31Z
+host:      debian
+user:      root
+---
+
+Appended minlen=14 to the pam_unix.so line.
+password	[success=1 default=ignore]	pam_unix.so obscure yescrypt use_authtok minlen=14
+gdm.service active
+postfix@-.service active
+ccsclient.service active
+ssh.service active
+done
+
+---
+exit code: 0
