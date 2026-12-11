@@ -1,0 +1,22 @@
+script:    20261211_221846_894215_state-tools-media-preflight_8cdc410bc60cd78c7f9046aa42f4ed17.sh
+timestamp: 2026-12-11T22:19:10Z
+host:      debian
+user:      root
+---
+
+===== PROHIBITED TOOL PACKAGE PLAN =====
+aircrack-ng installed 1:1.7-5
+hashcat installed 6.2.6+ds1-1+b1
+hashcat-data installed 6.2.6+ds1-1
+inetutils-telnet installed 2:2.4-2
+Remv aircrack-ng
+Remv hashcat
+Remv hashcat-data
+Running tool processes: 0
+
+===== AUDIO CANDIDATE OWNERSHIP AND LOCATION =====
+opt no-registered-package audio: 5
+home-Music no-registered-package audio: 11
+
+---
+exit code: 0
