@@ -1,0 +1,12 @@
+script:    20261211_211217_404608_state-first-hardening_244f3a124811e610e195563cae80dcd4.sh
+timestamp: 2026-12-11T21:12:53Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+ERROR: Unexpected GDM PAM file: /etc/pam.d/gdm-smartcard
+Stopped during preflight. Completed fixes remain in place.
+
+---
+exit code: 1
