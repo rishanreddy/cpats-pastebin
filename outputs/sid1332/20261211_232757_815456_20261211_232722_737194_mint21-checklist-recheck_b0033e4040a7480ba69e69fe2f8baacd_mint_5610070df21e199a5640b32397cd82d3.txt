@@ -1,0 +1,146 @@
+script:    20261211_232722_737194_mint21-checklist-recheck_b0033e4040a7480ba69e69fe2f8baacd.sh
+timestamp: 2026-12-11T23:27:48Z
+host:      mint
+user:      root
+---
+
+
+== 1. Mint 21 and forensics ==
+OK      Operating system is Linux Mint 21.x
+LOCAL   On the desktop, confirm the Unique Identifier, read and answer forensics, then open the scoring report. Keep those contents local.
+
+== 2. Official Mint updates and Chromium ==
+INFO    chromium matches its cached APT candidate
+INFO    apache2 matches its cached APT candidate
+INFO    lightdm matches its cached APT candidate
+REVIEW  check automatic update schedule for Update-Package-Lists in Mint Update Manager
+REVIEW  check automatic update schedule for Unattended-Upgrade in Mint Update Manager
+LOCAL   Verify enabled sources and package origins in Software Sources. Cached candidates alone cannot establish freshness or official origin.
+
+== 3. UFW and wiki access ==
+OK      UFW active
+OK      UFW defaults match checklist
+LOCAL   Review UFW rules for the internal wiki. Test from an authorized client before changing access.
+
+== 4. Antivirus ==
+INFO    Skipped at user request
+
+== 5–6. Accounts, privileges and password aging ==
+INFO    Unlisted UID 1000–65533 accounts: 0; extra UID 0: 0; non-root primary GID 0: 0; repeated UID entries: 0
+INFO    Repeated group ID entries: 0
+OK      Root password locked
+INFO    New-account default PASS_MAX_DAYS 90
+INFO    New-account default PASS_MIN_DAYS 10
+INFO    New-account default PASS_WARN_AGE 7
+LOCAL   Review unlisted accounts, low-UID interactive accounts and sudo grants on the VM. Verify hhogan privately; if its weak password is still in use, reset it locally and require a change at next login. Preserve pparker access.
+
+== 7. PAM ==
+INFO    pam_pwquality referenced in common-password
+INFO    pam_pwhistory referenced in common-password
+INFO    pam_faillock referenced in common-auth
+LOCAL   Check PAM ordering, includes, quality rules, history of five and lockout policy locally. A module reference alone cannot establish enforcement.
+
+== 8. Account-file permissions ==
+OK      /etc/passwd ownership and mode
+OK      /etc/group ownership and mode
+OK      /etc/shadow ownership and mode
+OK      /etc/gshadow ownership and mode
+OK      /etc/sudoers ownership and mode
+
+== 9. LightDM ==
+OK      LightDM selected
+OK      lightdm.service is active
+REVIEW  no explicit guest disable found for the wildcard seat
+LOCAL   Inspect LightDM effective seat configuration locally for guest access and auto-login. Preserve access to the primary user.
+
+== 10–11. Prohibited media and software ==
+INFO    Audio/video candidates on the scanned filesystems: 5
+LOCAL   Review files, hidden items, manually installed packages, Snap/Flatpak apps and management agents locally. File extensions and package names are leads.
+
+== 12. SSH ==
+INFO    SSH service is inactive or unavailable
+
+== 13. Network and kernel settings ==
+INFO    net.ipv4.conf.all.accept_redirects = 0
+INFO    net.ipv6.conf.all.accept_redirects = 0
+INFO    net.ipv4.ip_forward = 0
+INFO    net.ipv4.conf.all.rp_filter = 2
+INFO    net.ipv4.tcp_syncookies = 1
+INFO    kernel.randomize_va_space = 2
+INFO    kernel.dmesg_restrict = 1
+INFO    kernel.kptr_restrict = 2
+INFO    fs.suid_dumpable = 0
+INFO    fs.protected_hardlinks = 1
+INFO    fs.protected_symlinks = 1
+LOCAL   Interpret routing and reverse-path filtering in the context of the wiki network.
+
+== 14–15. Critical services, startup and scheduled jobs ==
+OK      apache2.service is active
+INFO    Wiki hostname appears in an enabled Apache site
+LOCAL   Open http://wiki.arcfoundry.local in the VM browser and confirm the actual wiki and a document load. Verify the CCS Client in the desktop scoring report.
+INFO    Regular files in /etc/xdg/autostart: 30
+INFO    Regular files in /etc/cron.d: 4
+INFO    Regular files in /var/spool/cron/crontabs: 0
+LOCAL   Review listeners, enabled services, desktop startup entries, system and user cron, and systemd timers locally. Keep command lines private.
+
+== 16. Sudoers ==
+OK      Sudoers passes syntax check
+LOCAL   Verify effective grants, including aliases and NOPASSWD, on the VM. Test administrator sudo access in a separate terminal.
+
+== 17. Chromium for every user ==
+INFO    System browser alternative points to Chromium
+LOCAL   Check HTTP, HTTPS and HTML defaults in each desktop profile, along with extensions and safe browsing. Keep JavaScript available for the scoring report and HTTP available for the wiki.
+
+== 18–20. Logging, graphical boot and final verification ==
+OK      systemd-journald.service is active
+OK      rsyslog.service is active
+OK      Graphical boot target selected
+LOCAL   Review authentication logs and failed units privately. After approved fixes, rerun this checklist, retest the wiki and sign-in, then compare the desktop score.
+
+== 21. Broader prohibited-software candidates ==
+celluloid [video]
+gamemode-daemon [misc]
+hexchat [net]
+hexchat-common [net]
+netcat-openbsd [net]
+openssh-server [net]
+openvpn [net]
+rhythmbox [gnome]
+rhythmbox-data [gnome]
+rhythmbox-plugin-tray-icon [universe/gnome]
+rhythmbox-plugins [gnome]
+tcpdump [net]
+telnet [net]
+transmission-common [net]
+transmission-gtk [net]
+xrdp [net]
+
+== 22. Service and socket activation check ==
+INFO    ssh.service active=inactive enabled=disabled
+INFO    ssh.socket active=inactive enabled=disabled
+INFO    xrdp.service active=inactive enabled=masked
+INFO    xrdp-sesman.service active=inactive enabled=masked
+INFO    openvpn.service active=active enabled=enabled
+INFO    cups.service active=active enabled=enabled
+INFO    cups.socket active=active enabled=enabled
+INFO    cups-browsed.service active=active enabled=enabled
+INFO    avahi-daemon.service active=active enabled=enabled
+INFO    avahi-daemon.socket active=active enabled=enabled
+INFO    OpenVPN configuration file count: 0
+
+== 23. Apache hardening verification ==
+OK      Apache config validates
+ServerTokens OS
+ServerSignature On
+TraceEnable Off
+ServerTokens Prod
+ServerSignature Off
+	Options FollowSymLinks
+	AllowOverride None
+	Require all granted
+INFO    Wiki home HTTP 200
+INFO    Wiki docs HTTP 200
+Completed checklist recheck. Antivirus skipped as requested.
+
+---
+exit code: 0
