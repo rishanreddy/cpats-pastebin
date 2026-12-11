@@ -1,0 +1,27 @@
+script:    20261211_221646_664053_state-verify-openssh_fcd72e8e55912fe43731ec2778b3ed1e.sh
+timestamp: 2026-12-11T22:16:54Z
+host:      debian
+user:      root
+---
+
+openssh-server matches the indexed candidate: 1:9.2p1-2+deb12u10
+openssh-client matches the indexed candidate: 1:9.2p1-2+deb12u10
+openssh-sftp-server matches the indexed candidate: 1:9.2p1-2+deb12u10
+openssl matches the indexed candidate: 3.0.22-1~deb12u2
+libssl3 matches the indexed candidate: 3.0.22-1~deb12u2
+Package database audit is clean.
+SSH configuration validates.
+Expected SSH policy applies to root.
+Expected SSH policy applies to pparker.
+Expected SSH policy applies to slang.
+ssh.service is active.
+postfix@-.service is active.
+gdm.service is active.
+ccsclient.service is active.
+TCP 22 is listening.
+TCP 25 is listening.
+UFW is active.
+Verification failures: 0
+
+---
+exit code: 0
