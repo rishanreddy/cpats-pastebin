@@ -1,0 +1,20 @@
+script:    20261211_224709_152651_state-update-postfix-live-retry_53a561499c2b28388666ded8e796f860.sh
+timestamp: 2026-12-11T22:47:17Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP POSTFIX CONFIGURATION AND VERIFIED PACKAGE ARCHIVES =====
+Private backup: /root/afa-state-postfix-upgrade.EorT8XY5
+
+===== VERIFY A TEMPORARY STOP/RESTART GUARD =====
+
+===== UPGRADE POSTFIX WITHOUT STOPPING SMTP =====
+Postfix package: 3.7.11-0+deb12u1. The same mail master and TCP 25 listeners were present before and after the guarded update and reload.
+A local SMTP greeting succeeded; relay policy was preserved. SSH, GDM and CCS Client are active.
+The existing master did not restart. Full binary refresh of that process awaits a maintenance restart.
+
+---
+exit code: 0
