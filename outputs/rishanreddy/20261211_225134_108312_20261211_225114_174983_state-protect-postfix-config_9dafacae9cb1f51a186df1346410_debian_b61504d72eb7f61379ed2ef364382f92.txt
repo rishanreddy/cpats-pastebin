@@ -1,0 +1,12 @@
+script:    20261211_225114_174983_state-protect-postfix-config_9dafacae9cb1f51a186df1346410608f.sh
+timestamp: 2026-12-11T22:51:33Z
+host:      debian
+user:      root
+---
+
+Private backup: /root/afa-state-postfix-permissions.G70TIMBB
+Postfix main.cf is root:root 0644. Its contents and TCP 25 listeners are unchanged.
+Postfix stayed active and was not reloaded or restarted.
+
+---
+exit code: 0
