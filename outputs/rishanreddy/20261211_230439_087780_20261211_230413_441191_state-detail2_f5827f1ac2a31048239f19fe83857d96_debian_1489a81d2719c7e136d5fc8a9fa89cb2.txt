@@ -1,0 +1,64 @@
+script:    20261211_230413_441191_state-detail2_f5827f1ac2a31048239f19fe83857d96.sh
+timestamp: 2026-12-11T23:04:38Z
+host:      debian
+user:      root
+---
+
+===== .forward FILES (structure only) =====
+Other mail-redirect files: 
+Aliases pointing outside the local system: 0
+Alias targets (names only, local only):
+  postmaster -> root
+
+===== STRAY FILES =====
+Text files under /home, /srv, /opt, /root, /var/www (path, size):
+  0 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/ClientAuthRememberList.txt
+  83 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/cert_override.txt
+  2 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/enumerate_devices.txt
+  0 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/AlternateServices.txt
+  0 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/SiteSecurityServiceState.txt
+  475 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/pkcs11.txt
+  448 /home/pparker/.pki/nssdb/pkcs11.txt
+  3 /home/pparker/.config/chromium/chrome_shutdown_ms.txt
+  76077 /home/pparker/.config/chromium/ZxcvbnData/3/surnames.txt
+  6672 /home/pparker/.config/chromium/ZxcvbnData/3/male_names.txt
+  26708 /home/pparker/.config/chromium/ZxcvbnData/3/female_names.txt
+  164290 /home/pparker/.config/chromium/ZxcvbnData/3/us_tv_and_film.txt
+  277015 /home/pparker/.config/chromium/ZxcvbnData/3/english_wikipedia.txt
+  241951 /home/pparker/.config/chromium/ZxcvbnData/3/passwords.txt
+  24623 /home/pparker/.config/chromium/Subresource Filter/Unindexed Rules/9.74.0/LICENSE.txt
+  3 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/chrome_shutdown_ms.txt
+  76077 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/ZxcvbnData/3/surnames.txt
+  6672 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/ZxcvbnData/3/male_names.txt
+  26708 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/ZxcvbnData/3/female_names.txt
+  164290 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/ZxcvbnData/3/us_tv_and_film.txt
+  277015 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/ZxcvbnData/3/english_wikipedia.txt
+  241951 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/ZxcvbnData/3/passwords.txt
+  24623 /root/afa-state-sudo-chromium.sh7wmQRC/profiles/pparker/chromium/Subresource Filter/Unindexed Rules/9.74.0/LICENSE.txt
+Images under /home, /srv, /opt, /root (path, size):
+  1226364 /home/pparker/Pictures/CP19_ImageBackground_StateRound.png
+  28502 /opt/CyberPatriot/icon.png
+  33155 /opt/CyberPatriot/image001.png
+  144250 /opt/CyberPatriot/background.jpg
+pparker Desktop:
+  -rw-r--r-- pparker 1731 Forensics
+  -rw-r--r-- pparker 976 Forensics
+  lrwxrwxrwx pparker 32 README.desktop
+  lrwxrwxrwx pparker 36 Scoreboard.desktop
+  lrwxrwxrwx pparker 39 ScoringReport.desktop
+  lrwxrwxrwx pparker 37 SetUniqueId.desktop
+  lrwxrwxrwx pparker 37 StopScoring.desktop
+  lrwxrwxrwx pparker 37 TechSupport.desktop
+  -rwxr-xr-x pparker 704 manaplus.desktop
+  -rwxr-xr-x pparker 11284 mate-terminal.desktop
+manaplus.desktop launcher: Name=ManaPlus Exec=manaplus 
+Other launchers in /usr/share/applications for removed or prohibited software: 
+
+===== GNOME-WWW-BROWSER ALTERNATIVE =====
+  /usr/bin/chromium - priority 40
+  /usr/bin/firefox-esr - priority 70
+
+Detail audit 2 complete. Nothing was changed.
+
+---
+exit code: 0
