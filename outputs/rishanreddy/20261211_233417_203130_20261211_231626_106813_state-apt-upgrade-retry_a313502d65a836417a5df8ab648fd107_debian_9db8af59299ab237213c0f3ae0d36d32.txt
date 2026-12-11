@@ -1,0 +1,11 @@
+script:    20261211_231626_106813_state-apt-upgrade-retry_a313502d65a836417a5df8ab648fd107.sh
+timestamp: 2026-12-11T23:34:17Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+ERROR: A service policy hook already exists; review before upgrading.
+
+---
+exit code: 1
