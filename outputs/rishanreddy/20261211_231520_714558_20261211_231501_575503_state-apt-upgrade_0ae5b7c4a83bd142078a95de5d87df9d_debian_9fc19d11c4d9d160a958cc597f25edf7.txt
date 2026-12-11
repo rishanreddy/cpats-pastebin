@@ -1,0 +1,11 @@
+script:    20261211_231501_575503_state-apt-upgrade_0ae5b7c4a83bd142078a95de5d87df9d.sh
+timestamp: 2026-12-11T23:15:20Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+ERROR: unattended-upgrades.service is currently running; retry after it finishes.
+
+---
+exit code: 1
