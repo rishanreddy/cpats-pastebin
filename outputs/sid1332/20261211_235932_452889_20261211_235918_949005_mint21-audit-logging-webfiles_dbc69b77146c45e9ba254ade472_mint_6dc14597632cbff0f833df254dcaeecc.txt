@@ -1,0 +1,25 @@
+script:    20261211_235918_949005_mint21-audit-logging-webfiles_dbc69b77146c45e9ba254ade47252b44.sh
+timestamp: 2026-12-11T23:59:32Z
+host:      mint
+user:      root
+---
+
+=== Logging services ===
+rsyslog.service active=active enabled=enabled
+systemd-journald.service active=active enabled=static
+=== Journal storage and rate settings ===
+/var/log/journal owner=root:systemd-journal mode=2755
+=== Authentication log metadata ===
+/var/log/auth.log owner=syslog:adm mode=640 bytes=50194
+/var/log/syslog owner=syslog:adm mode=640 bytes=363800
+rsyslog configuration validates.
+=== Web content metadata review ===
+Web files/directories=27; non-root-owned=0; group-writable=0; world-writable=0
+=== Apache executable-content configuration ===
+=== Wiki hostname health ===
+Wiki / HTTP 200
+Wiki /docs/ HTTP 200
+Audit complete. No logging or web configuration changed.
+
+---
+exit code: 0
