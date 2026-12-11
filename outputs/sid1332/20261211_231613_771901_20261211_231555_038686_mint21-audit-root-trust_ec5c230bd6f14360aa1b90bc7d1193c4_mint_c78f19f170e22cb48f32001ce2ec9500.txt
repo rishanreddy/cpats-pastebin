@@ -1,0 +1,35 @@
+script:    20261211_231555_038686_mint21-audit-root-trust_ec5c230bd6f14360aa1b90bc7d1193c4.sh
+timestamp: 2026-12-11T23:16:13Z
+host:      mint
+user:      root
+---
+
+=== Sensitive file metadata ===
+/etc/passwd owner=root:root mode=644
+/etc/group owner=root:root mode=644
+/etc/gshadow owner=root:shadow mode=640
+/etc/shadow owner=root:shadow mode=640
+/etc/sudoers owner=root:root mode=440
+/etc/crontab owner=root:root mode=644
+/etc/anacrontab owner=root:root mode=644
+=== Privileged group membership ===
+root gid=0 members=none
+disk gid=6 members=none
+shadow gid=42 members=none
+kvm gid=109 members=none
+adm gid=4 members=syslog,pparker,hhogan,rrichards,ppotts,cxavier,tstark,nfury,rlebeau
+sudo gid=27 members=pparker,hhogan,rrichards,ppotts,cxavier,tstark,nfury
+=== Scheduled-job and startup file permissions ===
+Locations with non-root ownership or group/other write access: 0
+=== Effective service identity ===
+User=
+Group=
+NoNewPrivileges=no
+FragmentPath=/lib/systemd/system/apache2.service
+=== Apache optional handlers ===
+ status_module (shared)
+=== Private startup command review ===
+Audit complete. Startup command contents remain in the VM terminal.
+
+---
+exit code: 0
