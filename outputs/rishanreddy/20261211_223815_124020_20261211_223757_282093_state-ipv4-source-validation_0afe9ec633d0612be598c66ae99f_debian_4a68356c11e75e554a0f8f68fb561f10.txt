@@ -1,0 +1,18 @@
+script:    20261211_223757_282093_state-ipv4-source-validation_0afe9ec633d0612be598c66ae99f035e.sh
+timestamp: 2026-12-11T22:38:14Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP CURRENT AND PERSISTENT SETTINGS =====
+Private backup: /root/afa-state-source-validation.ILno4HkW
+
+===== APPLY AND VERIFY THE APPROVED IPV4 POLICY =====
+IPv4 source routing is disabled and strict reverse-path filtering is enabled on current and new interfaces.
+IPv4 routing remains unchanged; SSH, Postfix, GDM, CCS Client and UFW are active.
+Undo: restore sysctl.conf.before and load runtime.before from /root/afa-state-source-validation.ILno4HkW.
+
+---
+exit code: 0
