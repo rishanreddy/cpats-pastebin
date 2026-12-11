@@ -1,0 +1,12 @@
+script:    20261211_225950_717440_mint21-disable-trace-close-ssh-rule_34969b07b62541f1a164dc3caa4e1c85.sh
+timestamp: 2026-12-11T23:00:13Z
+host:      mint
+user:      root
+---
+
+Private recovery and validation files: /root/mint21-trace-firewall.Ff4SaYRi
+OK      TraceEnable Off verified after Apache reload. Wiki returns HTTP 200.
+OK      Removed exact TCP 22 allow rule. UFW remains active and wiki returns HTTP 200.
+
+---
+exit code: 0
