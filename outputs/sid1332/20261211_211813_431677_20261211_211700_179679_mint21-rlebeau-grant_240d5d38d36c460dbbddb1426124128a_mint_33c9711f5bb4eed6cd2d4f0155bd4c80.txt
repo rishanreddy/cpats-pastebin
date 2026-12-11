@@ -1,0 +1,10 @@
+script:    20261211_211700_179679_mint21-rlebeau-grant_240d5d38d36c460dbbddb1426124128a.sh
+timestamp: 2026-12-11T21:18:13Z
+host:      mint
+user:      root
+---
+
+STOP: Effective grant is indirect or has a different format. Inspect sudo -l -U rlebeau locally.
+
+---
+exit code: 1
