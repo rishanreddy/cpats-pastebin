@@ -1,0 +1,15 @@
+script:    20261211_223829_522829_mint21-persist-xrdp-disabled_c65027650ae546af843719e21f9b20ba.sh
+timestamp: 2026-12-11T22:39:39Z
+host:      mint
+user:      root
+---
+
+Kernel running: 5.15.0-208-generic
+Private rollback record: /root/mint21-xrdp-persistent.89GvQt1I/state.before
+xrdp.service before: disabled, active
+xrdp-sesman.service before: enabled, active
+OK      XRDP and its session manager are inactive and persistently masked. No RDP listener found.
+OK      Apache and LightDM are active. Wiki returned HTTP 200.
+
+---
+exit code: 0
