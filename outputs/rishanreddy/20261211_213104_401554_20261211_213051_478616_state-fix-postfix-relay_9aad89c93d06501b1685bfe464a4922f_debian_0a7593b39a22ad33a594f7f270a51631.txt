@@ -1,0 +1,21 @@
+script:    20261211_213051_478616_state-fix-postfix-relay_9aad89c93d06501b1685bfe464a4922f.sh
+timestamp: 2026-12-11T21:30:58Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP AND STAGE MAIN.CF =====
+Private backups: /root/afa-state-postfix.ESAQp6qy
+
+===== VALIDATE AND RELOAD WITHOUT STOPPING POSTFIX =====
+
+===== VERIFY THE RUNNING SERVICE =====
+Postfix trusts only loopback and the detected private /24; authenticated relaying is preserved.
+Unauthorized relay destinations are rejected and SMTP VRFY is disabled.
+Postfix is active and still listens on the same TCP 25 addresses. GDM and CCS Client are active.
+Undo: restore /root/afa-state-postfix.ESAQp6qy/main.cf.before to /etc/postfix/main.cf, check the configuration, and reload Postfix.
+
+---
+exit code: 0
