@@ -1,0 +1,26 @@
+script:    20261211_220929_323064_state-verify-browser-defaults_471e1d68a5d66d49bf0de214689ea240.sh
+timestamp: 2026-12-11T22:09:46Z
+host:      debian
+user:      root
+---
+
+===== PACKAGE AND SERVICE VERIFICATION =====
+PASS: sudo matches the official candidate (1.9.13p3-1+deb12u4).
+PASS: chromium matches the official candidate (156.0.8078.149-1~deb12u1).
+PASS: chromium-common matches the official candidate (156.0.8078.149-1~deb12u1).
+PASS: chromium-sandbox matches the official candidate (156.0.8078.149-1~deb12u1).
+PASS: Package database audit is clean.
+PASS: Sudo configuration validates.
+PASS: ssh.service is active.
+PASS: gdm.service is active.
+PASS: postfix@-.service is active.
+PASS: ccsclient.service is active.
+PASS: UFW is active.
+
+===== CHROMIUM DEFAULT HANDLERS =====
+PASS: The system web-browser alternative is Chromium.
+Authorized users with Chromium for HTTP, HTTPS and HTML: 20/20
+Package and service verification failures: 0
+
+---
+exit code: 0
