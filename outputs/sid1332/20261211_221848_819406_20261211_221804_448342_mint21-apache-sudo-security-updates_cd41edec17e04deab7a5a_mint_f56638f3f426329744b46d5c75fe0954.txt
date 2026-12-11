@@ -1,0 +1,12 @@
+script:    20261211_221804_448342_mint21-apache-sudo-security-updates_cd41edec17e04deab7a5ae383ef95ba9.sh
+timestamp: 2026-12-11T22:18:23Z
+host:      mint
+user:      root
+---
+
+Private config, rollback packages, and logs: /root/mint21-security-updates.tk0m43dV
+REVIEW  apache upgrade or functional check failed. Private recovery packages, config, and logs are saved. Inspect before attempting a downgrade.
+REVIEW  sudo upgrade or functional check failed. Private recovery packages, config, and logs are saved. Inspect before attempting a downgrade.
+
+---
+exit code: 1
