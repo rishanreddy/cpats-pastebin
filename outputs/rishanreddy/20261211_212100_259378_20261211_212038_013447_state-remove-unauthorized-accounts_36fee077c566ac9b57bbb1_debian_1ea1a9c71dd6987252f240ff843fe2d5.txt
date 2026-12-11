@@ -1,0 +1,23 @@
+script:    20261211_212038_013447_state-remove-unauthorized-accounts_36fee077c566ac9b57bbb17714616cda.sh
+timestamp: 2026-12-11T21:20:59Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== PRIVATE BACKUPS =====
+Private backup directory: /root/afa-state-accounts.FuqW0Uzf
+
+===== REMOVE ONLY THE UNAUTHORIZED LOGIN ACCOUNTS =====
+Removed account: vfontaine
+Preserved home directory: /home/vfontaine
+Removed account: ekillmonger
+Preserved home directory: /home/ekillmonger
+
+===== VERIFY AUTHORIZED ACCOUNTS AND REQUIRED SERVICES =====
+All 20 authorized accounts remain, all seven admins retain sudo, and GDM, Postfix, and CCS Client are active.
+Undo: use the root-only backup to restore only the affected records and memberships, keeping any later account changes.
+
+---
+exit code: 0
