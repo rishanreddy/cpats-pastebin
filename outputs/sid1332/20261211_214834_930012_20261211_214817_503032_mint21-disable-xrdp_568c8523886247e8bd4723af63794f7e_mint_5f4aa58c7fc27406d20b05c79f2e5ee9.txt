@@ -1,0 +1,11 @@
+script:    20261211_214817_503032_mint21-disable-xrdp_568c8523886247e8bd4723af63794f7e.sh
+timestamp: 2026-12-11T21:48:33Z
+host:      mint
+user:      root
+---
+
+Private rollback record: /root/mint21-xrdp.PsA3IHfX
+OK      XRDP is stopped and disabled. Apache and LightDM are active.
+
+---
+exit code: 0
