@@ -1,0 +1,57 @@
+script:    20261211_230717_303461_state-fs-scan_01ae77abd1457fdacc6054a514a56a7a.sh
+timestamp: 2026-12-11T23:07:42Z
+host:      debian
+user:      root
+---
+
+===== MEDIA FILES NOT OWNED BY A PACKAGE (entire filesystem) =====
+(end of unowned media list)
+
+===== BINARIES AND TOOLS OUTSIDE PACKAGE PATHS =====
+Hacking-tool names anywhere on disk:
+  644 root /usr/share/bash-completion/completions/medusa
+  644 root /usr/share/bash-completion/completions/nmap
+  644 root /usr/share/bash-completion/completions/tcpdump
+  644 root /usr/share/bash-completion/completions/nc
+  644 root /usr/share/bash-completion/completions/tshark
+  644 root /usr/share/gimp/2.0/fractalexplorer/Medusa
+  644 root /usr/lib/x86_64-linux-gnu/espeak-ng-data/voices/!v/john
+
+===== CREDENTIAL-LIKE FILE NAMES =====
+  600 root 1628 /etc/ppp/pap-secrets
+  600 root 80 /etc/ppp/chap-secrets
+  644 root 2894 /etc/passwd
+  644 root 2958 /etc/passwd-
+  644 root 8057 /etc/xdg/autostart/gnome-keyring-secrets.desktop
+
+===== FILES MODIFIED IN THE LAST 3 DAYS OUTSIDE EXPECTED AREAS (names only) =====
+  2026-12-11 /var/mail/root
+  2026-12-11 /var/backups/apt.extended_states.0
+  2026-12-11 /home/pparker/.sudo_as_admin_successful
+  2026-12-11 /home/pparker/Downloads/clipboard_upload.sh
+  2026-12-11 /home/pparker/Downloads/runner.sh
+  2026-12-11 /home/pparker/.wget-hsts
+  2026-12-11 /home/pparker/Desktop/Forensics Question 2.txt
+  2026-12-11 /home/pparker/Desktop/Forensics Question 1.txt
+  2026-12-11 /home/pparker/.local/share/gvfs-metadata/home
+  2026-12-11 /home/pparker/.local/share/gvfs-metadata/home-5897ff06.log
+  2026-12-11 /home/pparker/.local/share/keyrings/Default_keyring.keyring
+  2026-12-11 /home/pparker/.local/share/yelp/storage/salt
+  2026-12-11 /home/pparker/.local/share/yelp/hsts-storage.sqlite
+  2026-12-11 /home/pparker/.local/share/xorg/Xorg.0.log
+  2026-12-11 /home/pparker/.local/share/recently-used.xbel
+  2026-12-11 /home/pparker/.local/state/wireplumber/default-routes
+  2026-12-11 /home/pparker/.local/state/wireplumber/restore-stream
+  2026-12-11 /opt/CyberPatriot/scoring-report.xml
+  2026-12-11 /opt/CyberPatriot/scoringconfig.xml
+  2026-12-11 /opt/CyberPatriot/scoringstate.0.dat
+  2026-12-11 /opt/CyberPatriot/README.desktop
+  2026-12-11 /opt/CyberPatriot/scoringstate.1.dat
+  2026-12-11 /opt/CyberPatriot/scoring-report.html
+  2026-12-11 /opt/CyberPatriot/ccsclient.lock
+  2026-12-11 /opt/CyberPatriot/scoring-report-valid.html
+
+Filesystem scan complete. Nothing was changed.
+
+---
+exit code: 0
