@@ -1,0 +1,11 @@
+script:    20261211_224557_617927_state-update-postfix-live_40684e21f3be31f1f44ddd5412b24d34.sh
+timestamp: 2026-12-11T22:46:13Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+ERROR: Could not identify the running Postfix master process.
+
+---
+exit code: 1
