@@ -1,0 +1,17 @@
+script:    20261211_211323_771597_state-gdm-layout_ba924cfb658ef99e43dbfb3c84e227ed.sh
+timestamp: 2026-12-11T21:14:00Z
+host:      debian
+user:      root
+---
+
+gdm-autologin: type=regular file mode=644 size=1177 uid=0
+gdm-fingerprint: type=regular file mode=644 size=1327 uid=0
+gdm-launch-environment: type=regular file mode=644 size=368 uid=0
+gdm-password: type=regular file mode=644 size=1306 uid=0
+gdm-smartcard: link /etc/alternatives/gdm-smartcard; resolved /etc/pam.d/gdm-smartcard-sssd-exclusive; type=regular file mode=644 size=1369 uid=0
+gdm-smartcard-pkcs11-exclusive: type=regular file mode=644 size=1404 uid=0
+gdm-smartcard-sssd-exclusive: type=regular file mode=644 size=1369 uid=0
+gdm-smartcard-sssd-or-password: type=regular file mode=644 size=1437 uid=0
+
+---
+exit code: 0
