@@ -1,0 +1,20 @@
+script:    20261211_224753_403037_state-verify-postfix-upgrade_14289776ffdc21a1cc12ed4168ebe07b.sh
+timestamp: 2026-12-11T22:48:15Z
+host:      debian
+user:      root
+---
+
+Postfix matches the Debian candidate: 3.7.11-0+deb12u1.
+The temporary service-action guard was removed.
+postfix@-.service is active.
+ssh.service is active.
+gdm.service is active.
+ccsclient.service is active.
+SMTP is listening on TCP 25.
+The approved relay and VRFY settings are preserved.
+The running master still uses its pre-upgrade executable; a maintenance restart is needed for that process.
+Package database audit is clean.
+Verification failures: 0
+
+---
+exit code: 0
