@@ -1,0 +1,46 @@
+script:    20261211_221310_454070_state-verify-kernel-upgrades_eea20fda7862210d55fdc0273e204542.sh
+timestamp: 2026-12-11T22:13:36Z
+host:      debian
+user:      root
+---
+
+===== KERNEL POLICY VERIFICATION =====
+SYN cookies are enabled.
+Kernel pointer restriction is 2.
+The persistent settings are linked into Debian’s sysctl configuration.
+ssh.service is active.
+postfix@-.service is active.
+gdm.service is active.
+ccsclient.service is active.
+UFW is active.
+Verification failures: 0
+
+===== PENDING SECURITY PACKAGE VERSIONS =====
+openssh-server:
+  Installed: 1:9.2p1-2
+  Candidate: 1:9.2p1-2+deb12u10
+openssh-client:
+  Installed: 1:9.2p1-2
+  Candidate: 1:9.2p1-2+deb12u10
+openssh-sftp-server:
+  Installed: 1:9.2p1-2
+  Candidate: 1:9.2p1-2+deb12u10
+libssl3:
+  Installed: 3.0.9-1
+  Candidate: 3.0.22-1~deb12u2
+openssl:
+  Installed: 3.0.9-1
+  Candidate: 3.0.22-1~deb12u2
+postfix:
+  Installed: 3.7.5-2
+  Candidate: 3.7.11-0+deb12u1
+
+===== SIMULATE UPGRADING OPENSSH SERVER =====
+Inst libssl3
+Inst openssh-sftp-server
+Inst openssh-server
+Inst openssh-client
+Inst openssl
+
+---
+exit code: 0
