@@ -1,0 +1,11 @@
+script:    20261211_215830_786034_mint21-sudo-auth-validated_ec0d28865d384d3fa63e54c6bdaf1c81.sh
+timestamp: 2026-12-11T21:58:55Z
+host:      mint
+user:      root
+---
+
+Private sudoers backup: /root/mint21-sudo-auth.hxr1moJU
+OK      Ordinary pparker sudo now requires a password. All seven authorized admins retain sudo permissions.
+
+---
+exit code: 0
