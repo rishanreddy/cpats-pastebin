@@ -1,0 +1,26 @@
+script:    20261211_213133_184982_state-verify-postfix-relay_aca3f6a1f34251163df80ca27574b35a.sh
+timestamp: 2026-12-11T21:31:39Z
+host:      debian
+user:      root
+---
+
+===== POSTFIX VERIFICATION =====
+PASS: Postfix trusts only loopback and the directly connected private /24.
+PASS: The effective policy rejects unauthorized relay destinations.
+PASS: SMTP VRFY is disabled.
+PASS: postfix@-.service is active.
+PASS: gdm.service is active.
+PASS: ccsclient.service is active.
+PASS: SMTP is listening on TCP 25.
+
+===== UFW PREFLIGHT =====
+SSH TCP port: 22
+Existing nftables tables: 0
+Would install: libip6tc2
+Would install: iptables
+Would install: ufw
+
+Verification failures: 0
+
+---
+exit code: 0
