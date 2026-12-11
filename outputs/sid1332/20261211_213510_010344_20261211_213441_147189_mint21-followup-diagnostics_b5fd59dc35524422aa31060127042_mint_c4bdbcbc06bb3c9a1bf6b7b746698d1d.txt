@@ -1,0 +1,26 @@
+script:    20261211_213441_147189_mint21-followup-diagnostics_b5fd59dc35524422aa31060127042605.sh
+timestamp: 2026-12-11T21:35:09Z
+host:      mint
+user:      root
+---
+
+=== Firewall ===
+Status: inactive
+UFW indicates command or insertion syntax
+Enable success text: no
+Wiki direct HTTP status: 200
+Wiki resolved HTTP status: 200
+=== LightDM ===
+Seat: wildcard
+allow-guest=true
+autologin-guest=false
+Guest settings file: /etc/lightdm/lightdm.conf
+Guest settings file: /usr/share/lightdm/lightdm.conf.d/50-disable-guest.conf
+=== Chromium ===
+chromium installed 158.0.8127.107~linuxmint1+mint21.3
+chromium-browser installed 2020.10.27
+Executable: /usr/bin/chromium
+Desktop entry: /usr/share/applications/chromium-browser.desktop
+
+---
+exit code: 0
