@@ -1,0 +1,275 @@
+script:    20261211_225404_781095_state-broad-audit_05798ba806e7a44ca51d9ce3b5352a99.sh
+timestamp: 2026-12-11T22:54:12Z
+host:      debian
+user:      root
+---
+
+===== POSTFIX NON-DEFAULT SETTINGS =====
+alias_database = (custom value omitted)
+alias_maps = (custom value omitted)
+append_dot_mydomain = (custom value omitted)
+biff = (custom value omitted)
+broken_sasl_auth_clients = (custom value omitted)
+compatibility_level = (custom value omitted)
+disable_vrfy_command = (custom value omitted)
+inet_interfaces = (custom value omitted)
+inet_protocols = (custom value omitted)
+mailbox_size_limit = (custom value omitted)
+mydestination = (custom value omitted)
+myhostname = (custom value omitted)
+mynetworks = (custom value omitted)
+myorigin = (custom value omitted)
+readme_directory = (custom value omitted)
+recipient_delimiter = (custom value omitted)
+relayhost = (custom value omitted)
+smtp_tls_CApath = (custom value omitted)
+smtp_tls_security_level = (custom value omitted)
+smtp_tls_session_cache_database = (custom value omitted)
+smtpd_banner = (custom value omitted)
+smtpd_helo_required = (custom value omitted)
+smtpd_relay_restrictions = (custom value omitted)
+smtpd_sasl_auth_enable = (custom value omitted)
+smtpd_sasl_security_options = (custom value omitted)
+smtpd_tls_auth_only = (custom value omitted)
+smtpd_tls_cert_file = (custom value omitted)
+smtpd_tls_key_file = (omitted)
+smtpd_tls_security_level = (custom value omitted)
+smtpd_use_tls = (custom value omitted)
+Mail queue: Mail queue is empty
+Alias entries: 1; pipe/file targets: 0
+/etc/postfix/main.cf root:root 644
+/etc/postfix/master.cf root:root 644
+/etc/aliases root:root 644
+/etc/aliases.db root:root 644
+
+===== PASSWORD AND LOGIN POLICY =====
+FAILLOG_ENAB yes
+LOG_UNKFAIL_ENAB no
+SYSLOG_SU_ENAB yes
+SYSLOG_SG_ENAB yes
+UMASK 022
+PASS_MAX_DAYS 90
+PASS_MIN_DAYS 10
+PASS_WARN_AGE 7
+LOGIN_RETRIES 5
+LOGIN_TIMEOUT 60
+DEFAULT_HOME yes
+USERGROUPS_ENAB yes
+ENCRYPT_METHOD SHA512
+minlen = 14
+difok = 3
+ucredit = -1
+lcredit = -1
+dcredit = -1
+ocredit = -1
+dictcheck = 1
+usercheck = 1
+enforcing = 1
+common-password: requisite pam_pwquality.so retry=3 minlen=14 difok=3 ucredit=-1 lcredit=-1 dcredit=-1 ocredit=-1 dictcheck=1 usercheck=1 enforce_for_root
+common-password: requisite pam_pwhistory.so remember=5 retry=3 use_authtok enforce_for_root
+common-password: [success=1 default=ignore] pam_unix.so obscure yescrypt use_authtok
+common-password: requisite pam_deny.so
+common-password: required pam_permit.so
+common-password: optional pam_gnome_keyring.so
+common-auth: auth requisite pam_faillock.so preauth silent
+common-auth: auth [success=1 default=ignore] pam_unix.so
+common-auth: auth [default=die] pam_faillock.so authfail
+common-auth: auth [success=1 default=die] pam_faillock.so authsucc
+common-auth: auth requisite pam_deny.so
+common-auth: auth required pam_permit.so
+deny = 5
+fail_interval = 900
+unlock_time = 1800
+Accounts with an empty password field: none
+Accounts whose maximum age is not 90 (UID>=1000):
+
+===== ACCOUNTS, GROUPS, KEYS =====
+System accounts (UID<1000, not root) with an interactive shell:
+Regular accounts with unusual shells:
+sudo members: pparker,tstark,ppotts,rrichards,cxavier,hhogan,nfury
+adm members: pparker,tstark,ppotts,slang,rrichards,cxavier,hhogan,nfury,elensherr
+lpadmin members: pparker,tstark,ppotts,slang,rrichards,cxavier,hhogan,nfury,elensherr
+/root/.ssh/authorized_keys: 3 key line(s), mode 600
+Home directory modes:
+  755 bbanner /home/bbanner
+  755 cdanvers /home/cdanvers
+  755 clang /home/clang
+  755 cxavier /home/cxavier
+  755 UNKNOWN /home/ekillmonger
+  755 elensherr /home/elensherr
+  755 hhogan /home/hhogan
+  755 hmccoy /home/hmccoy
+  755 jstorm /home/jstorm
+  755 kwagner /home/kwagner
+  755 nfury /home/nfury
+  755 pparker /home/pparker
+  755 ppotts /home/ppotts
+  755 rlebeau /home/rlebeau
+  755 rrichards /home/rrichards
+  755 slang /home/slang
+  755 sstorm /home/sstorm
+  755 sstrange /home/sstrange
+  755 ssummers /home/ssummers
+  755 swilson /home/swilson
+  755 tstark /home/tstark
+  755 UNKNOWN /home/vfontaine
+sudoers.d files:
+  README (NOPASSWD lines: 0)
+NOPASSWD lines in /etc/sudoers: 0
+
+===== PERMISSIONS =====
+World-writable files under /etc /usr /var/lib /var/spool:
+World-writable directories without sticky bit (system paths):
+Files with no owner or group:
+  1003:1003 /home/ekillmonger
+  1003:1003 /home/ekillmonger/.profile
+  1003:1003 /home/ekillmonger/Videos
+  1003:1003 /home/ekillmonger/Documents
+  1003:1003 /home/ekillmonger/Downloads
+  1003:1003 /home/ekillmonger/Templates
+  1003:1003 /home/ekillmonger/Music
+  1003:1003 /home/ekillmonger/Pictures
+  1003:1003 /home/ekillmonger/.bash_logout
+  1003:1003 /home/ekillmonger/.bashrc
+  1003:1003 /home/ekillmonger/Desktop
+  1003:1003 /home/ekillmonger/.face.icon
+  1003:1003 /home/ekillmonger/.config
+  1003:1003 /home/ekillmonger/.config/user-dirs.locale
+  1003:1003 /home/ekillmonger/.config/user-dirs.dirs
+  1003:1003 /home/ekillmonger/.face
+  1003:1003 /home/ekillmonger/Public
+  1002:1002 /home/vfontaine
+  1002:1002 /home/vfontaine/.profile
+  1002:1002 /home/vfontaine/Videos
+/etc/passwd root:root 644
+/etc/group root:root 644
+/etc/shadow root:shadow 640
+/etc/gshadow root:shadow 640
+/etc/sudoers root:root 440
+/etc/crontab root:root 644
+/etc/ssh/sshd_config root:root 644
+/etc/hosts root:root 644
+/etc/fstab root:root 644
+
+===== NETWORK, STARTUP, SCHEDULED =====
+tcp 0.0.0.0:22 sshd
+tcp 0.0.0.0:25 master
+tcp 127.0.0.1:631 cupsd
+tcp [::1]:631 cupsd
+tcp [::]:22 sshd
+tcp [::]:25 master
+udp *:177 gdm3
+udp 0.0.0.0:35274 avahi-daemon
+udp 0.0.0.0:5353 avahi-daemon
+udp 0.0.0.0:631 cups-browsed
+udp [::]:50409 avahi-daemon
+udp [::]:5353 avahi-daemon
+Cron files (names only):
+  /etc/cron.d/anacron package-owned
+  /etc/cron.d/e2scrub_all package-owned
+  /etc/cron.daily/0anacron package-owned
+  /etc/cron.daily/apt-compat package-owned
+  /etc/cron.daily/dpkg package-owned
+  /etc/cron.daily/logrotate package-owned
+  /etc/cron.daily/man-db package-owned
+  /etc/cron.daily/plocate package-owned
+  /etc/cron.weekly/0anacron package-owned
+  /etc/cron.weekly/man-db package-owned
+  /etc/cron.monthly/0anacron package-owned
+  /var/spool/cron/crontabs/root NOT-package-owned
+User crontabs with active lines:
+  root: 0
+Autostart entries (names only):
+  /etc/xdg/autostart/:
+  at-spi-dbus-bus.desktop
+  gnome-keyring-pkcs11.desktop
+  gnome-keyring-secrets.desktop
+  gnome-keyring-ssh.desktop
+  gnome-shell-overrides-migration.desktop
+  im-launch.desktop
+  mate-power-manager.desktop
+  mate-screensaver.desktop
+  mate-settings-daemon.desktop
+  mate-volume-control-status-icon.desktop
+  nm-applet.desktop
+  orca-autostart.desktop
+  org.gnome.Evolution-alarm-notify.desktop
+  org.gnome.SettingsDaemon.A11ySettings.desktop
+  org.gnome.SettingsDaemon.Color.desktop
+  org.gnome.SettingsDaemon.Datetime.desktop
+  org.gnome.SettingsDaemon.Housekeeping.desktop
+  org.gnome.SettingsDaemon.Keyboard.desktop
+  org.gnome.SettingsDaemon.MediaKeys.desktop
+  org.gnome.SettingsDaemon.Power.desktop
+  org.gnome.SettingsDaemon.PrintNotifications.desktop
+  org.gnome.SettingsDaemon.Rfkill.desktop
+  org.gnome.SettingsDaemon.ScreensaverProxy.desktop
+  org.gnome.SettingsDaemon.Sharing.desktop
+  org.gnome.SettingsDaemon.Smartcard.desktop
+  org.gnome.SettingsDaemon.Sound.desktop
+  org.gnome.SettingsDaemon.UsbProtection.desktop
+  org.gnome.SettingsDaemon.Wacom.desktop
+  org.gnome.SettingsDaemon.Wwan.desktop
+  org.gnome.SettingsDaemon.XSettings.desktop
+  polkit-mate-authentication-agent-1.desktop
+  print-applet.desktop
+  pulseaudio.desktop
+  vmware-user.desktop
+  xdg-user-dirs-kde.desktop
+  xdg-user-dirs.desktop
+  
+  /home/pparker/.config/autostart/:
+  SetUniqueIdAuto.desktop
+GDM daemon settings:
+  AutomaticLoginEnable=true
+  AutomaticLogin=pparker
+  AllowRoot=true
+
+===== SOFTWARE =====
+Installed packages worth a look:
+  avahi-daemon
+  bluez
+  cups
+  cups-browsed
+  samba-libs
+Manually installed packages: 239
+  adduser amd64-microcode apt apt-listchanges apt-utils base-files base-passwd bash bash-completion 
+  bind9-dnsutils bind9-host bsdutils busybox bzip2 ca-certificates chromium chromium-common chromium-sandbox 
+  console-setup coreutils cpio cron cron-daemon-common dash dbus debconf debconf-i18n debian-archive-keyring 
+  debian-faq debianutils diffutils discover dmidecode dmsetup doc-debian dpkg e2fsprogs eject fdisk file 
+  findutils gcc-12-base gdm3 gettext-base gimp gpgv grep groff-base grub-common grub-pc gzip hostname 
+  hunspell-en-us hyphen-en-us ifupdown init init-system-helpers initramfs-tools installation-report iproute2 
+  iputils-ping isc-dhcp-client isc-dhcp-common keyboard-configuration kmod krb5-locales laptop-detect less 
+  libacl1 libapparmor1 libapt-pkg6.0 libargon2-1 libattr1 libaudit-common libaudit1 libblkid1 libbpf1 libbsd0 
+  libbz2-1.0 libc-bin libc6 libcap-ng0 libcap2 libcap2-bin libcom-err2 libcrypt1 libcryptsetup12 libdb5.3 
+  libdebconfclient0 libdevmapper1.02.1 libedit2 libelf1 libext2fs2 libfdisk1 libffi8 libgcc-s1 libgcrypt20 
+  libgmp10 libgnutls30 libgpg-error0 libgssapi-krb5-2 libhogweed6 libidn2-0 libip4tc2 libjansson4 libjson-c5 
+  libk5crypto3 libkeyutils1 libkmod2 libkrb5-3 libkrb5support0 liblocale-gettext-perl liblockfile-bin liblz4-1 
+  liblzma5 libmd0 libmnl0 libmount1 libncursesw6 libnettle8 libnewt0.52 libnftables1 libnftnl11 libnotify-bin 
+  libnss-systemd libp11-kit0 libpam-modules libpam-modules-bin libpam-pwquality libpam-runtime libpam-systemd 
+  libpam0g libpcre2-8-0 libpopt0 libproc2-0 libreadline8 libreoffice-calc libreoffice-gtk3 
+  libreoffice-help-en-us libreoffice-impress libreoffice-writer libseccomp2 libselinux1 libsemanage-common 
+  libsemanage2 libsepol2 libslang2 libsmartcols1 libsox-fmt-all libss2 libssl3 libstdc++6 libsystemd-shared 
+  libsystemd0 libtasn1-6 libtext-charwidth-perl libtext-iconv-perl libtext-wrapi18n-perl libtinfo6 
+  libtirpc-common libtirpc3 libudev1 libunistring2 libuuid1 libxtables12 libxxhash0 libzstd1 linux-image-amd64 
+  locales login logrotate logsave lsof man-db manaplus manpages mate-desktop-environment mawk media-types 
+  mime-support mount mythes-en-us nano ncurses-base ncurses-bin ncurses-term netbase network-manager-gnome 
+  nftables open-vm-tools-desktop openssh-client openssh-server openssh-sftp-server openssl orca os-prober 
+  passwd pciutils perl perl-base plocate postfix procps python3-reportbug readline-common reportbug sed 
+  sensible-utils sox sudo synaptic systemd systemd-sysv systemd-timesyncd sysvinit-utils tar task-desktop 
+  task-english tasksel tasksel-data traceroute tzdata ucf udev ufw unattended-upgrades usbutils usr-is-merged 
+  util-linux util-linux-extra vim vim-common vim-tiny wamerican wget whiptail xz-utils zlib1g zstd 
+Scripts and unusual binaries in user, temp and optional areas:
+  644 pparker /home/pparker/Downloads/clipboard_upload.sh
+  644 pparker /home/pparker/Downloads/runner.sh
+  644 root /tmp/cpats_run_zLFFPdP1/20261211_210218_143864_fq1-plus-recon_d510e62403deb3e48b9650807543f5bf.sh
+  644 root /tmp/cpats_run_PX1ZLw5u/20261211_225404_781095_state-broad-audit_05798ba806e7a44ca51d9ce3b5352a99.sh
+Hidden files directly in home folders (names only):
+  /home/pparker/.icons
+  /home/pparker/.themes
+  /home/pparker/.wget-hsts
+
+Broad audit complete. Nothing was changed.
+
+---
+exit code: 0
