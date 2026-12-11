@@ -1,0 +1,14 @@
+script:    20261211_231551_531152_state-check-unattended_d4bc442cac2eb80688bd03284084ef15.sh
+timestamp: 2026-12-11T23:15:53Z
+host:      debian
+user:      root
+---
+
+unattended-upgrades.service: active=active sub=running
+Main PID: 15826
+  pid=15826 running-seconds=4573 comm=unattended-upgr
+dpkg lock held: no
+dpkg --audit: clean
+
+---
+exit code: 0
