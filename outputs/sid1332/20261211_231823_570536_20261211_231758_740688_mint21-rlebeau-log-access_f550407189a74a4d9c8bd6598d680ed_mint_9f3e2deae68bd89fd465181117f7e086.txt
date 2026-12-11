@@ -1,0 +1,14 @@
+script:    20261211_231758_740688_mint21-rlebeau-log-access_f550407189a74a4d9c8bd6598d680ed0.sh
+timestamp: 2026-12-11T23:18:23Z
+host:      mint
+user:      root
+---
+
+rlebeau supplementary adm membership removed.
+All seven authorized administrators retain sudo membership; wiki HTTP 200.
+Existing rlebeau sessions retain old groups until logout; no sessions terminated.
+Undo as root: gpasswd -a rlebeau adm
+Root-only recovery records saved under /root/afa-adm-recovery.*.
+
+---
+exit code: 0
