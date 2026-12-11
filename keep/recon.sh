@@ -170,7 +170,9 @@ s_persistence() {
     find /etc/xdg/autostart /home/*/.config/autostart -maxdepth 1 -type f | head -n 60 | sed 's/^/  /'
 }
 
-s_processes() { ps -eo user,pid,ppid,comm,args | head -n 150; }
+# Process names only. Never print full command lines: the relay runner's own
+# arguments include the GitHub token, and outputs are public.
+s_processes() { ps -eo user,pid,ppid,comm | head -n 150; }
 
 s_media() {
     find /home /root /srv /opt /tmp -xdev -type f \( -iname '*.mp3' -o -iname '*.mp4' -o -iname '*.m4a' -o -iname '*.wav' -o -iname '*.flac' -o -iname '*.ogg' -o -iname '*.avi' -o -iname '*.mkv' -o -iname '*.mov' -o -iname '*.wmv' \) | head -n 100

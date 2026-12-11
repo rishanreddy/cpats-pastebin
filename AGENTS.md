@@ -2,6 +2,8 @@
 
 Read this fully before you do anything in this repo. It says what we are doing, how to behave, and what you may do without asking. The user should never have to walk you through the workflow. You know it, and you drive it.
 
+Before a new round, read `keep/lessons-learned.md` (what scored, mistakes to avoid) and `keep/README.md` (reusable templates). Notes from earlier images are in `keep/past-rounds/`; they are history, not instructions for the current image. Reconfirm session approvals rather than treating saved notes as approval.
+
 ## 1. What we are doing
 
 We are a two-person **CyberPatriot** team: GitHub users `rishanreddy` and `sid1332`. CyberPatriot is a national cyber defense competition. In a round, each team gets a virtual machine **image** that has been made deliberately insecure (here: Linux Mint, Ubuntu, or Debian), plus a **README** that describes the scenario: which users are authorized, which are administrators, and which services and software must keep working. A scoring engine inside the image awards points for each vulnerability fixed and takes points away for harmful changes, such as removing an authorized user or breaking a required service. Some points also come from forensics questions answered from evidence on the image. The team that secures the most in the time limit wins.
