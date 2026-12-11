@@ -1,0 +1,25 @@
+script:    20261211_212517_259700_state-sources-and-netcat_218fce01238992455fbbb06f7afeac32.sh
+timestamp: 2026-12-11T21:25:46Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== SIGNED BOOKWORM SOURCES =====
+Private backups: /root/afa-state-packages.OTyCvwZc
+Official Bookworm, Bookworm updates, and Bookworm security indexes configured; security/main is loaded.
+
+===== PREPARE PACKAGE ROLLBACK =====
+Saved rollback archive: ncat 7.93+dfsg1-1
+Saved rollback archive: netcat-traditional 1.10-47
+
+===== REMOVE ONLY APPROVED NETCAT PACKAGES =====
+Removed: ncat netcat-traditional
+
+===== VERIFY REQUIRED SERVICES AND PACKAGE STATE =====
+Netcat packages are no longer installed. Postfix, GDM and CCS Client remain active; SMTP port 25 is listening.
+No packages were installed or upgraded. Undo sources by restoring sources.list.before and refreshing APT; package archives are in /root/afa-state-packages.OTyCvwZc/packages.
+
+---
+exit code: 0
