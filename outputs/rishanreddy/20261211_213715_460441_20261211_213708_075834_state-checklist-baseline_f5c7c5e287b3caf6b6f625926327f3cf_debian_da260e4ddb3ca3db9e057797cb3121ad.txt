@@ -1,0 +1,52 @@
+script:    20261211_213708_075834_state-checklist-baseline_f5c7c5e287b3caf6b6f625926327f3cf.sh
+timestamp: 2026-12-11T21:37:15Z
+host:      debian
+user:      root
+---
+
+===== ACCOUNTS AND PASSWORD POLICY =====
+root status=L
+hhogan status=P last-change=2026-11-07
+PASS_MAX_DAYS 99999
+PASS_MIN_DAYS 0
+PASS_WARN_AGE 7
+/etc/pam.d/common-auth 17 pam_unix.so
+/etc/pam.d/common-auth 17 nullok
+/etc/pam.d/common-password 25 pam_unix.so
+/etc/pam.d/common-password 25 yescrypt
+
+===== GDM LOGIN POLICY =====
+/etc/pam.d/gdm-password: deny-UID-zero=1, deny-root-by-name=0
+/etc/pam.d/gdm-autologin: deny-UID-zero=1, deny-root-by-name=1
+/etc/gdm3/daemon.conf AutomaticLoginEnable=true
+/etc/gdm3/daemon.conf AutomaticLogin=pparker
+
+===== SELECTED EFFECTIVE SSH SETTINGS =====
+usepam yes
+maxauthtries 6
+permitrootlogin without-password
+passwordauthentication yes
+x11forwarding yes
+permitemptypasswords no
+
+===== SELECTED INSTALLED PACKAGES AND UPDATES =====
+inetutils-telnet
+sudo:
+  Installed: 1.9.13p3-1
+  Candidate: 1.9.13p3-1+deb12u4
+openssh-server:
+  Installed: 1:9.2p1-2
+  Candidate: 1:9.2p1-2+deb12u10
+postfix:
+  Installed: 3.7.5-2
+  Candidate: 3.7.11-0+deb12u1
+chromium:
+  Installed: 113.0.5672.126-1
+  Candidate: 156.0.8078.149-1~deb12u1
+Chromium processes: 14
+
+===== MEDIA CANDIDATES IN USER HOME FOLDERS =====
+No candidate media matched.
+
+---
+exit code: 0
