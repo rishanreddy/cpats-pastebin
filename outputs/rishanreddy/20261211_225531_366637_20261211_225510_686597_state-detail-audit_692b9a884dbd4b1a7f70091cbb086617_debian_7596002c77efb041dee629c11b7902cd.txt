@@ -1,0 +1,67 @@
+script:    20261211_225510_686597_state-detail-audit_692b9a884dbd4b1a7f70091cbb086617.sh
+timestamp: 2026-12-11T22:55:29Z
+host:      debian
+user:      root
+---
+
+===== ROOT AUTHORIZED KEYS (type and comment only) =====
+  drwx------ root 4096 .
+  drwx------ root 4096 ..
+  -rw------- root 267 authorized_keys
+  key 1: type=ssh-ed25519 options=none comment=matt
+  key 2: type=ssh-ed25519 options=none comment=harrison
+  key 3: type=ssh-ed25519 options=none comment=kali@kali
+  sshd: permitrootlogin no
+  sshd: authorizedkeysfile .ssh/authorized_keys .ssh/authorized_keys2
+Other authorized_keys files outside /root and /home:
+/usr/share/man/man5/authorized_keys.5.gz
+
+===== GDM ROOT AND LOGIN SETTINGS =====
+  /etc/gdm3/daemon.conf [daemon] AutomaticLoginEnable=true
+  /etc/gdm3/daemon.conf [daemon] AutomaticLogin=pparker
+  /etc/gdm3/daemon.conf [security] AllowRoot=true
+  /etc/gdm3/daemon.conf root:root 644
+
+===== EXACT POSTFIX VALUES =====
+  inet_interfaces = all
+  inet_protocols = all
+  mydestination = $myhostname, debian.local, debian, localhost.localdomain, localhost
+  myorigin = /etc/mailname
+  relayhost = 
+  smtpd_banner = $myhostname ESMTP $mail_name ($mail_version) (Debian/GNU)
+  smtpd_helo_required = no
+  smtpd_sasl_security_options = noanonymous
+  smtpd_sasl_auth_enable = yes
+  broken_sasl_auth_clients = yes
+  smtpd_tls_auth_only = no
+  smtpd_use_tls = no
+  smtpd_tls_security_level = none
+  smtp_tls_security_level = none
+  smtpd_tls_cert_file = /etc/ssl/certs/ssl-cert-snakeoil.pem
+  mailbox_size_limit = 0
+  biff = no
+  append_dot_mydomain = no
+  recipient_delimiter = +
+  smtpd_relay_restrictions = permit_mynetworks, permit_sasl_authenticated, reject_unauth_destination
+  smtpd_recipient_restrictions = 
+  smtpd_client_restrictions = 
+  smtpd_helo_restrictions = 
+  smtpd_sender_restrictions = 
+mynetworks (effective): 127.0.0.0/8, [::1]/128, [::ffff:127.0.0.0]/104, 192.168.70.0/24
+Postfix SASL service-level restrictions: 0 smtp/inet overrides
+
+===== MANAPLUS AND OTHER APPLICATIONS =====
+  manaplus installed 2.1.3.17-5
+  gimp installed 2.10.34-1
+  sox installed 14.4.2+git20190427-3.5
+  libsox-fmt-all installed 14.4.2+git20190427-3.5
+  Extended client for Evol Online and The Mana World
+   ManaPlus is an extended client for Evol Online, The Mana World, and similar
+  Would remove: manaplus
+Games and entertainment launchers in the applications menu:
+  manaplus.desktop
+
+Detail audit complete. Nothing was changed.
+
+---
+exit code: 0
