@@ -1,0 +1,13 @@
+script:    20261211_230443_997688_mint21-disable-directory-indexes_89af919b79e54f8988f5f80d63981732.sh
+timestamp: 2026-12-11T23:04:57Z
+host:      mint
+user:      root
+---
+
+Private recovery file: /root/mint21-apache-indexes.8Y8wbiwd/apache2.conf
+OK      Removed Indexes from the /var/www Options rule and validated Apache after reload.
+OK      Wiki home and /docs/ return HTTP 200 without auto-generated directory listings.
+LOCAL   Open a document from the portal to verify its download.
+
+---
+exit code: 0
