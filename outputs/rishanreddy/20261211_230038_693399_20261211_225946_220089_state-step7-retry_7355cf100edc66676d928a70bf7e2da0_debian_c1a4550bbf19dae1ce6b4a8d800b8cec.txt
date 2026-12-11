@@ -1,0 +1,16 @@
+script:    20261211_225946_220089_state-step7-retry_7355cf100edc66676d928a70bf7e2da0.sh
+timestamp: 2026-12-11T23:00:06Z
+host:      debian
+user:      root
+---
+
+Private backup directory: /root/afa-state-step7.v9mhQS6J
+Units found: avahi-daemon.service avahi-daemon.socket cups-browsed.service
+Stopped and disabled: avahi-daemon.service avahi-daemon.socket cups-browsed.service. The local print service (cups) is unchanged.
+Diagnostics (state only):
+  avahi-daemon.service: enabled=disabled active=inactive triggered-by=avahi-daemon.socket
+  avahi-daemon.socket: enabled=disabled active=inactive triggered-by=
+  cups-browsed.service: enabled=disabled active=inactive triggered-by=
+
+---
+exit code: 1
