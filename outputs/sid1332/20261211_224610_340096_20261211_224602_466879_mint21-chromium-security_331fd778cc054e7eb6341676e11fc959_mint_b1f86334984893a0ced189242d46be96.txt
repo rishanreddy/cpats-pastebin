@@ -1,0 +1,15 @@
+script:    20261211_224602_466879_mint21-chromium-security_331fd778cc054e7eb6341676e11fc959.sh
+timestamp: 2026-12-11T22:46:09Z
+host:      mint
+user:      root
+---
+
+Private policy manifests: /root/mint21-chromium-security.SRJuU2Us
+OK      Chromium policy files verified under /etc/chromium/policies.
+Installed policy: /etc/chromium/policies/managed/90-afa-browser-security.json
+Installed policy: /etc/chromium/policies/recommended/90-afa-safe-browsing.json
+OK      Wiki returned HTTP 200 after installing the files.
+LOCAL   Open chrome://policy and click Reload policies to verify the browser applied all four settings.
+
+---
+exit code: 0
