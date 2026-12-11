@@ -1,0 +1,21 @@
+script:    20261211_223902_162962_state-verify-ipv4-source-validation_21955f0fd9e9e7222430e9595c7ab63d.sh
+timestamp: 2026-12-11T22:39:19Z
+host:      debian
+user:      root
+---
+
+All current IPv4 interfaces and the defaults reject source routing and use strict reverse-path filtering.
+The settings persist through the Debian sysctl boot configuration.
+ssh.service is active.
+postfix@-.service is active.
+gdm.service is active.
+ccsclient.service is active.
+UFW is active.
+Verification failures: 0
+
+===== SSH LOGIN LIMITS =====
+logingracetime 120
+maxauthtries 6
+
+---
+exit code: 0
