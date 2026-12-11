@@ -1,0 +1,39 @@
+script:    20261211_235126_210662_state-recover-and-finish_aa593860f0afa3e5519fa728d4df9ca4.sh
+timestamp: 2026-12-11T23:56:58Z
+host:      debian
+user:      root
+---
+
+===== STEP 1: FIND AND SAFELY END THE STUCK PROCESS =====
+Found apt-get pid 78839, state T
+OK: stuck process ended.
+
+===== STEP 2: PRESEED GRUB-PC SO IT DOES NOT PROMPT =====
+Using existing boot disk: /dev/sda
+OK: grub-pc debconf answers preseeded to the current boot disk.
+OK: grub-pc held (won't be touched by future upgrades).
+
+===== STEP 3: REPAIR DPKG STATE =====
+OK: dpkg --configure -a completed.
+OK: dpkg --audit clean.
+
+===== STEP 4: FINISH REMAINING UPGRADES (grub-pc excluded) =====
+Packages still eligible for upgrade: 0 (grub-pc on hold; kernel intentionally held back)
+OK: required services active after upgrade pass.
+
+===== STEP 5: INSTALL CLAMAV =====
+OK: clamav already installed.
+
+===== FINAL VERIFICATION =====
+OK: package database clean.
+OK: gdm/postfix/ssh/ccsclient/ufw all healthy.
+OK: TCP 22 listening.
+OK: TCP 25 listening.
+installed
+installed
+Packages still upgradable (grub-pc/kernel excluded by design): 0
+
+Recovery and ClamAV pass complete.
+
+---
+exit code: 0
