@@ -1,0 +1,12 @@
+script:    20261211_214840_927161_state-backup-hhogan_b3bf2be3fcd2bd468caf974fead9f30e.sh
+timestamp: 2026-12-11T21:48:45Z
+host:      debian
+user:      root
+---
+
+Restoration backup ready: /root/afa-state-hhogan.vIADuhnL
+hhogan remains an authorized administrator. No password or aging field was changed.
+Next: enter the temporary hhogan password locally using the VM terminal.
+
+---
+exit code: 0
