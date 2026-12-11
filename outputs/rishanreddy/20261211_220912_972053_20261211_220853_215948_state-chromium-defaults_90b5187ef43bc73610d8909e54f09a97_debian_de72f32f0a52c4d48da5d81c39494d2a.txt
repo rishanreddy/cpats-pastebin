@@ -1,0 +1,17 @@
+script:    20261211_220853_215948_state-chromium-defaults_90b5187ef43bc73610d8909e54f09a97.sh
+timestamp: 2026-12-11T22:09:08Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== SYSTEM-WIDE DEFAULTS =====
+Private backup: /root/afa-state-browser.5GsgaIC8
+
+===== CHECK USER DEFAULTS AND CORRECT OVERRIDES IF NEEDED =====
+Chromium handles HTTP, HTTPS and HTML for all 20 authorized accounts. User-specific overrides corrected: 0.
+Undo: the previous alternative and backed-up MIME files (with their original paths) are in /root/afa-state-browser.5GsgaIC8.
+
+---
+exit code: 0
