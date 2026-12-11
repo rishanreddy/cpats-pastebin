@@ -1,0 +1,19 @@
+script:    20261211_235059_885241_mint21-disable-print-discovery_e437e4a494b947abb9f52cf8a7b190cb.sh
+timestamp: 2026-12-11T23:51:29Z
+host:      mint
+user:      root
+---
+
+cups-browsed.service enabled=masked active=inactive
+cups.service enabled=masked active=inactive
+cups.socket enabled=masked active=inactive
+avahi-daemon.service enabled=masked active=inactive
+avahi-daemon.socket enabled=masked active=inactive
+OK Printing/discovery units masked and inactive; ports 631 and 5353 have no listeners.
+OK Wiki hostname resolves and home/docs return HTTP 200; Apache and LightDM active.
+Root-only prior state and recovery logs: /root/mint21-print-discovery.VyPAcTC3
+Undo as root: systemctl unmask cups-browsed.service cups.service cups.socket avahi-daemon.service avahi-daemon.socket
+Then: systemctl enable --now cups.socket avahi-daemon.socket cups.service avahi-daemon.service cups-browsed.service
+
+---
+exit code: 0
