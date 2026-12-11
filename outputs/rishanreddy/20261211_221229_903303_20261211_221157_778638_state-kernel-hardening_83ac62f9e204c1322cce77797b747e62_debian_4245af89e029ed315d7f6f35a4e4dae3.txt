@@ -1,0 +1,18 @@
+script:    20261211_221157_778638_state-kernel-hardening_83ac62f9e204c1322cce77797b747e62.sh
+timestamp: 2026-12-11T22:12:29Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP AND STAGE THE PERSISTENT SETTINGS =====
+Private backup: /root/afa-state-kernel.e8FZXj50
+
+===== APPLY AND VERIFY ONLY THE APPROVED SETTINGS =====
+TCP SYN cookies are enabled, kernel pointers are restricted, and IPv4 redirect sending is disabled for current and new interfaces.
+SSH, Postfix, UFW, GDM and CCS Client are active. Defaults persist via the Debian sysctl.conf boot link.
+Undo: restore sysctl.conf.before and load runtime.before from /root/afa-state-kernel.e8FZXj50.
+
+---
+exit code: 0
