@@ -1,0 +1,44 @@
+script:    20261211_223250_931858_state-verify-telnet-mail-preflight_a905f14b58b73ea3b7804ceacbdd8e82.sh
+timestamp: 2026-12-11T22:32:57Z
+host:      debian
+user:      root
+---
+
+===== TELNET REMOVAL VERIFICATION =====
+inetutils-telnet is no longer installed.
+The private rollback package checksum matches.
+ssh.service is active.
+postfix@-.service is active.
+gdm.service is active.
+ccsclient.service is active.
+Verification failures: 0
+
+===== POSTFIX TRANSPORT AND AUTHENTICATION =====
+smtpd_tls_security_level: none
+smtpd_tls_auth_only: no
+smtpd_sasl_auth_enable: yes
+smtpd_helo_required: no
+disable_vrfy_command: yes
+smtpd_reject_unlisted_sender: no
+smtpd_reject_unlisted_recipient: yes
+smtpd_delay_reject: yes
+smtpd_enforce_tls: no
+smtpd_tls_received_header: no
+Configured SMTP certificate is readable and has not expired.
+Configured SMTP private-key file metadata: root:ssl-cert 640
+No SMTP service override of these policy settings.
+
+===== OTHER CHECKLIST ITEMS =====
+avahi-daemon installed
+cups-browsed installed
+logingracetime 120
+maxauthtries 6
+net.ipv4.conf.all.rp_filter = 0
+net.ipv4.conf.default.rp_filter = 0
+net.ipv4.conf.default.accept_redirects = 0
+net.ipv6.conf.default.accept_redirects = 0
+net.ipv4.conf.default.accept_source_route = 1
+net.ipv6.conf.default.accept_source_route = 0
+
+---
+exit code: 0
