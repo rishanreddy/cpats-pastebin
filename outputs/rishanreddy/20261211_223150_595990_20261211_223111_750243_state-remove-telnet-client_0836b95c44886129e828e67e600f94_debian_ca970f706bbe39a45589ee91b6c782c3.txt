@@ -1,0 +1,13 @@
+script:    20261211_223111_750243_state-remove-telnet-client_0836b95c44886129e828e67e600f945c.sh
+timestamp: 2026-12-11T22:31:38Z
+host:      debian
+user:      root
+---
+
+Private backup: /root/afa-state-telnet.Fvbnsz2g
+Saved original inetutils-telnet 2:2.4-2 for rollback.
+Removed only inetutils-telnet. SSH, Postfix, GDM, and the CCS Client remain active.
+Undo: reinstall the verified .deb in /root/afa-state-telnet.Fvbnsz2g/packages.
+
+---
+exit code: 0
