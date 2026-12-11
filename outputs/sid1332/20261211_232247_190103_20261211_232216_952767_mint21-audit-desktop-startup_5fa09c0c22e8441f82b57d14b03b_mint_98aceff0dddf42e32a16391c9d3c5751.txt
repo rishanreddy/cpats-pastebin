@@ -1,0 +1,45 @@
+script:    20261211_232216_952767_mint21-audit-desktop-startup_5fa09c0c22e8441f82b57d14b03b4ae6.sh
+timestamp: 2026-12-11T23:22:37Z
+host:      mint
+user:      root
+---
+
+=== Desktop autostart inventory ===
+at-spi-dbus-bus.desktop scope=system package=at-spi2-core integrity=unavailable review=none
+blueman.desktop scope=system package=blueman integrity=unavailable review=none
+geoclue-demo-agent.desktop scope=system package=geoclue-2.0 integrity=unavailable review=none
+gnome-keyring-pkcs11.desktop scope=system package=gnome-keyring integrity=unavailable review=none
+gnome-keyring-secrets.desktop scope=system package=gnome-keyring integrity=unavailable review=none
+gnome-keyring-ssh.desktop scope=system package=gnome-keyring integrity=unavailable review=none
+im-launch.desktop scope=system package=im-config integrity=unavailable review=wrapper-or-interpreter;
+mate-power-manager.desktop scope=system package=mate-power-manager integrity=unavailable review=none
+mate-screensaver.desktop scope=system package=mate-screensaver-common integrity=unavailable review=none
+mate-settings-daemon.desktop scope=system package=mate-settings-daemon integrity=unavailable review=none
+mate-volume-control-status-icon.desktop scope=system package=mate-media-common integrity=unavailable review=none
+mintreport.desktop scope=system package=mintreport integrity=unavailable review=none
+mintupdate.desktop scope=system package=mintupdate integrity=unavailable review=none
+mintwelcome.desktop scope=system package=mintwelcome integrity=unavailable review=none
+nm-applet.desktop scope=system package=network-manager-gnome integrity=unavailable review=none
+nvidia-prime.desktop scope=system package=nvidia-prime-applet integrity=unavailable review=none
+onboard-autostart.desktop scope=system package=onboard integrity=unavailable review=none
+orca-autostart.desktop scope=system package=orca integrity=unavailable review=none
+org.gnome.Evolution-alarm-notify.desktop scope=system package=evolution-data-server integrity=unavailable review=none
+org.gnome.SettingsDaemon.DiskUtilityNotify.desktop scope=system package=gnome-disk-utility integrity=unavailable review=none
+polkit-gnome-authentication-agent-1.desktop scope=system package=policykit-1-gnome integrity=unavailable review=none
+polkit-mate-authentication-agent-1.desktop scope=system package=mate-polkit-common integrity=unavailable review=none
+print-applet.desktop scope=system package=system-config-printer integrity=unavailable review=none
+pulseaudio.desktop scope=system package=pulseaudio integrity=unavailable review=none
+sticky.desktop scope=system package=sticky integrity=unavailable review=none
+user-dirs-update-gtk.desktop scope=system package=xdg-user-dirs-gtk integrity=unavailable review=none
+vmware-user.desktop scope=system package=open-vm-tools-desktop integrity=unavailable review=none
+warpinator-autostart.desktop scope=system package=warpinator integrity=unavailable review=none
+xapp-sn-watcher.desktop scope=system package=xapps-common integrity=unavailable review=none
+xdg-user-dirs.desktop scope=system package=xdg-user-dirs integrity=unavailable review=none
+private-entry-31 scope=user package=unowned integrity=unavailable review=no-package;
+Total entries: 31; per-user entries: 1; review leads: 2
+=== Custom user service inventory ===
+Non-symlink user service files reviewed: 0
+Audit complete. Review leads require interpretation; no entries changed.
+
+---
+exit code: 0
