@@ -1,0 +1,15 @@
+script:    20261211_235602_105985_mint21-ipv4-checklist_7ed16cd72135490391b39e0f12565000.sh
+timestamp: 2026-12-11T23:56:20Z
+host:      mint
+user:      root
+---
+
+OK IPv4 send redirects disabled on all/default/current interfaces; strict rp_filter=1 verified.
+OK IPv4 forwarding/source routing remain off; SYN backlog=2048, SYN-ACK retries=2, SYN retries=5, syncookies=1.
+OK Wiki home/docs and GitHub relay HTTP 200; Apache and LightDM active. IPv6 unchanged.
+Persistent policy: /etc/sysctl.d/99-zz-mint21-ipv4-checklist.conf
+Root-only runtime recovery: /root/mint21-ipv4-checklist.ZD80Ve3d/runtime.before
+Undo as root: remove this exact policy file, then run sysctl -p against the saved runtime.before file.
+
+---
+exit code: 0
