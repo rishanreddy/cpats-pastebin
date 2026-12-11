@@ -1,0 +1,17 @@
+script:    20261211_215340_318266_state-verify-hhogan-aging_e291870acebc813e396ed57884302ec9.sh
+timestamp: 2026-12-11T21:53:43Z
+host:      debian
+user:      root
+---
+
+hhogan has a password and must change it at next login.
+hhogan retains administrator policy.
+Authorized accounts with passwords: 20
+Account aging min/max/warn 0/99999/7: 20 account(s)
+Default: PASS_MAX_DAYS 99999
+Default: PASS_MIN_DAYS 0
+Default: PASS_WARN_AGE 7
+Postfix, GDM, and CCS Client remain active.
+
+---
+exit code: 0
