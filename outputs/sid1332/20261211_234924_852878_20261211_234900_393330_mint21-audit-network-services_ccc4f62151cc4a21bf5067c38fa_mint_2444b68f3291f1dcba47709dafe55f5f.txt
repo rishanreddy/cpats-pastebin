@@ -1,0 +1,52 @@
+script:    20261211_234900_393330_mint21-audit-network-services_ccc4f62151cc4a21bf5067c38fa023c7.sh
+timestamp: 2026-12-11T23:49:22Z
+host:      mint
+user:      root
+---
+
+=== Listener exposure and executable ownership ===
+Port 53 protocol=udp scope=loopback
+Port 53 protocol=tcp scope=loopback
+Process: systemd-resolve
+systemd-resolved.service
+Port 123 protocol=udp scope=network-address
+Port 123 protocol=udp scope=loopback
+Port 123 protocol=udp scope=all-interfaces
+Port 123 protocol=udp scope=network-address
+Port 123 protocol=udp scope=loopback
+Port 123 protocol=udp scope=all-interfaces
+Process: ntpd
+Package: ntp
+ntp.service
+Port 631 protocol=udp scope=all-interfaces
+Port 631 protocol=tcp scope=loopback
+Port 631 protocol=tcp scope=loopback
+Process: cups-browsed
+Package: cups-browsed
+cups-browsed.service
+Process: cupsd
+Package: cups-daemon
+cups.service
+Port 5353 protocol=udp scope=all-interfaces
+Port 5353 protocol=udp scope=all-interfaces
+Process: avahi-daemon
+Package: avahi-daemon
+avahi-daemon.service
+=== Candidate service status ===
+cups.service active=active enabled=enabled
+cups.socket active=active enabled=enabled
+cups-browsed.service active=active enabled=enabled
+avahi-daemon.service active=active enabled=enabled
+avahi-daemon.socket active=active enabled=enabled
+ntp.service active=active enabled=enabled
+=== Time and printing indicators ===
+Timezone=Etc/UTC
+NTP=no
+NTPSynchronized=yes
+Configured printer queues: 0
+=== Wiki health ===
+Wiki HTTP 200
+Audit complete. Configuration details remain in the VM terminal.
+
+---
+exit code: 0
