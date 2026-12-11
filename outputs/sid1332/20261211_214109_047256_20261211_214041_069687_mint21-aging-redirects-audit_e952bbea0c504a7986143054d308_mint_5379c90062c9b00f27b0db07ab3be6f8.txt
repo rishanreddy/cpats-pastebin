@@ -1,0 +1,13 @@
+script:    20261211_214041_069687_mint21-aging-redirects-audit_e952bbea0c504a7986143054d3088d45.sh
+timestamp: 2026-12-11T21:41:07Z
+host:      mint
+user:      root
+---
+
+Private recovery and audit files: /root/mint21-aging-and-audit.cvun0YP0
+Password aging: 20 updated and verified, 0 need individual review.
+Verified ICMP redirect acceptance is disabled on current interfaces and defaults.
+Audit details are local to the VM at /root/mint21-aging-and-audit.cvun0YP0/audit.txt.
+
+---
+exit code: 0
