@@ -1,0 +1,29 @@
+script:    20261211_221539_691502_state-update-openssh_5679452f5e900a1da7ab3944ae6aaf22.sh
+timestamp: 2026-12-11T22:15:45Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP SSH CONFIGURATION AND ORIGINAL PACKAGES =====
+Private backup: /root/afa-state-openssh.RDg3bEzo
+Saved rollback archive for openssh-server 1:9.2p1-2.
+Saved rollback archive for openssh-client 1:9.2p1-2.
+Saved rollback archive for openssh-sftp-server 1:9.2p1-2.
+Saved rollback archive for openssl 3.0.9-1.
+Saved rollback archive for libssl3 3.0.9-1.
+
+===== UPGRADE THE APPROVED PACKAGES =====
+
+===== VERIFY UPDATED VERSIONS, SSH POLICY AND REQUIRED SERVICES =====
+openssh-server: 1:9.2p1-2+deb12u10
+openssh-client: 1:9.2p1-2+deb12u10
+openssh-sftp-server: 1:9.2p1-2+deb12u10
+openssl: 3.0.22-1~deb12u2
+libssl3: 3.0.22-1~deb12u2
+Hardened SSH settings are preserved, SSH is listening on TCP 22, and Postfix remains active on TCP 25.
+Private rollback packages and SSH configuration backups: /root/afa-state-openssh.RDg3bEzo
+
+---
+exit code: 0
