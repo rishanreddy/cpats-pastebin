@@ -1,0 +1,14 @@
+script:    20261211_222540_250133_mint21-jammy-kernel-sized_e329be8bd3ce467c876f2f1b2c1c844c.sh
+timestamp: 2026-12-11T22:25:53Z
+host:      mint
+user:      root
+---
+
+Available KiB: root 12331172, boot 302572
+Private boot recovery records and package logs: /root/mint21-kernel.b6q7zsLX
+Estimated KiB needed: root 814698, boot 316922
+Read-only estimate of APT archive cache: 20 KiB
+STOP: Free space is below the package-based estimate. No package install attempted.
+
+---
+exit code: 1
