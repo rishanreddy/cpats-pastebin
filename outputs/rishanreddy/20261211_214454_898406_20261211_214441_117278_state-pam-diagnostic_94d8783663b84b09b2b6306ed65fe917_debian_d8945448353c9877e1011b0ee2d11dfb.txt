@@ -1,0 +1,35 @@
+script:    20261211_214441_117278_state-pam-diagnostic_94d8783663b84b09b2b6306ed65fe917.sh
+timestamp: 2026-12-11T21:44:54Z
+host:      debian
+user:      root
+---
+
+===== ROLLBACK AND PACKAGE STATE =====
+common-auth: matches original backup.
+common-account: matches original backup.
+common-password: matches original backup.
+common-session: matches original backup.
+common-session-noninteractive: matches original backup.
+libpam-pwquality installed 1.4.5-1+b1
+libpam-runtime installed 1.5.2-6
+Current profile selection: unix, systemd, gnome-keyring
+
+===== SAFE PAM-AUTH-UPDATE DIAGNOSTICS =====
+apt-install.log: local-modifications=0, option-error=0, conflict=0, error-lines-present=0, lines=16
+pam-auth-update.log: local-modifications=0, option-error=0, conflict=0, error-lines-present=0, lines=0
+rollback.log: local-modifications=0, option-error=0, conflict=0, error-lines-present=0, lines=0
+
+===== PAM PACKAGE BASELINES =====
+common-auth: saved managed lines=2, active bounded lines=3, exact comparison=different.
+common-account: saved managed lines=2, active bounded lines=3, exact comparison=different.
+common-password: saved managed lines=4, active bounded lines=4, exact comparison=different.
+common-session: saved managed lines=6, active bounded lines=5, exact comparison=different.
+common-password line 25: pam_unix.so
+  obscure
+  yescrypt
+common-password line 27: pam_deny.so
+common-password line 31: pam_permit.so
+common-password line 33: pam_gnome_keyring.so
+
+---
+exit code: 0
