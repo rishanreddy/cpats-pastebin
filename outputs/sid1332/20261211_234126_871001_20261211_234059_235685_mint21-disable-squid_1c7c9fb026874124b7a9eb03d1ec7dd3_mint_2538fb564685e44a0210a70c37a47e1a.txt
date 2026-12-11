@@ -1,0 +1,10 @@
+script:    20261211_234059_235685_mint21-disable-squid_1c7c9fb026874124b7a9eb03d1ec7dd3.sh
+timestamp: 2026-12-11T23:41:12Z
+host:      mint
+user:      root
+---
+
+Change or verification failed; recovery attempted. Review root-only rollback.log.
+
+---
+exit code: 1
