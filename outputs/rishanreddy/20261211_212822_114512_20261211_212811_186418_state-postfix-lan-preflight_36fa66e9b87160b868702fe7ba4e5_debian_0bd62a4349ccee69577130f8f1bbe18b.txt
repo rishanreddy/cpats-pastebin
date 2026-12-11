@@ -1,0 +1,23 @@
+script:    20261211_212811_186418_state-postfix-lan-preflight_36fa66e9b87160b868702fe7ba4e5e23.sh
+timestamp: 2026-12-11T21:28:21Z
+host:      debian
+user:      root
+---
+
+===== SMTP SERVICE POLICY =====
+Standard Postfix smtp/inet service is configured.
+No SMTP-specific override of the inspected policy settings.
+Explicit Postfix parameter: disable_vrfy_command
+Explicit Postfix parameter: mynetworks
+Explicit Postfix parameter: smtpd_relay_restrictions
+
+===== DIRECTLY CONNECTED NETWORKS =====
+Directly connected private IPv4 network; prefix length /24.
+IPv4 networks: private=1, other=0.
+IPv6 networks: unique local=0, other non-link-local=0.
+
+===== SSH PORTS TO PRESERVE IF UFW IS ENABLED =====
+SSH TCP port: 22
+
+---
+exit code: 0
