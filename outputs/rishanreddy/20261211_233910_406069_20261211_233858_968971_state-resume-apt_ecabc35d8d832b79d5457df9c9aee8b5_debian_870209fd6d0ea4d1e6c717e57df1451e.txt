@@ -1,0 +1,12 @@
+script:    20261211_233858_968971_state-resume-apt_ecabc35d8d832b79d5457df9c9aee8b5.sh
+timestamp: 2026-12-11T23:39:07Z
+host:      debian
+user:      root
+---
+
+Resuming pid 34034 (was state T).
+New state: T
+ERROR: The process is still stopped after SIGCONT; do not retry blindly, investigate the owning terminal/job control.
+
+---
+exit code: 1
