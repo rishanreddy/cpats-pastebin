@@ -1,0 +1,20 @@
+script:    20261211_234049_157637_state-progress-check_9636bdaca9a974b6a6ac6b531f95d897.sh
+timestamp: 2026-12-11T23:41:18Z
+host:      debian
+user:      root
+---
+
+===== APT-GET PROCESS STATE =====
+  34034    1447 T    apt-get
+dpkg lock held: yes
+
+===== LOG PROGRESS =====
+log: /root/afa-state-apt-upgrade.UkuFkpXS/apt-upgrade.log size=203711 mtime=2026-12-11 23:28:38.779625669 +0000
+last line: Processing triggers for libgdk-pixbuf-2.0-0:amd64 (2.42.10+dfsg-1+deb12u4) ...
+dpkg status counts:    1586 ii        3 rc  
+
+===== REQUIRED SERVICES =====
+gdm.service=active postfix@-.service=active ccsclient.service=active ssh.service=active 
+
+---
+exit code: 0
