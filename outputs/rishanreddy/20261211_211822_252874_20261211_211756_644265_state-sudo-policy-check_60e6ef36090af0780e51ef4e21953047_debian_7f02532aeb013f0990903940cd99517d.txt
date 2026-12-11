@@ -1,0 +1,41 @@
+script:    20261211_211756_644265_state-sudo-policy-check_60e6ef36090af0780e51ef4e21953047.sh
+timestamp: 2026-12-11T21:18:21Z
+host:      debian
+user:      root
+---
+
+sudo path: /usr/bin/sudo
+Debian sudo package: installed 1.9.13p3-1
+
+===== pparker =====
+Groups: pparker adm dialout cdrom floppy sudo audio dip video plugdev users netdev lpadmin scanner
+Policy listing exit status: 0
+Entries: 1; privileges header: yes; explicit denial: no; Defaults listed: yes
+Policy permits the harmless test command as root (listing only).
+
+===== slang =====
+Groups: slang adm dialout cdrom floppy audio dip video plugdev users netdev lpadmin scanner
+Policy listing exit status: 0
+Entries: 0; privileges header: no; explicit denial: yes; Defaults listed: no
+Policy does not permit the harmless test command as root (listing only).
+
+===== elensherr =====
+Groups: elensherr adm dialout cdrom floppy audio dip video plugdev users netdev lpadmin scanner
+Policy listing exit status: 0
+Entries: 0; privileges header: no; explicit denial: yes; Defaults listed: no
+Policy does not permit the harmless test command as root (listing only).
+
+===== vfontaine =====
+Groups: vfontaine dialout cdrom floppy audio dip video plugdev users netdev scanner
+Policy listing exit status: 0
+Entries: 0; privileges header: no; explicit denial: yes; Defaults listed: no
+Policy does not permit the harmless test command as root (listing only).
+
+===== ekillmonger =====
+Groups: ekillmonger dialout cdrom floppy audio dip video plugdev users netdev scanner
+Policy listing exit status: 0
+Entries: 0; privileges header: no; explicit denial: yes; Defaults listed: no
+Policy does not permit the harmless test command as root (listing only).
+
+---
+exit code: 0
