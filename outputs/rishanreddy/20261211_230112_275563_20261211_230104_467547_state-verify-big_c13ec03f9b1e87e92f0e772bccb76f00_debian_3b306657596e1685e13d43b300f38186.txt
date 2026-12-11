@@ -1,0 +1,39 @@
+script:    20261211_230104_467547_state-verify-big_c13ec03f9b1e87e92f0e772bccb76f00.sh
+timestamp: 2026-12-11T23:01:11Z
+host:      debian
+user:      root
+---
+
+PASS: Root has no authorized_keys file.
+PASS: GDM AllowRoot=false.
+PASS: pparker automatic login is unchanged.
+PASS: ManaPlus is not installed.
+PASS: Postfix requires HELO.
+PASS: Relay restrictions and VRFY setting preserved.
+mynetworks: 127.0.0.0/8, [::1]/128, [::ffff:127.0.0.0]/104, 192.168.70.0/24
+PASS: slang is outside adm, lpadmin and sudo.
+PASS: elensherr is outside adm, lpadmin and sudo.
+PASS: The sudo group is exactly the seven authorized administrators.
+PASS: LOG_UNKFAIL_ENAB is yes.
+PASS: avahi-daemon.service is stopped and disabled.
+PASS: avahi-daemon.socket is stopped and disabled.
+PASS: cups-browsed.service is stopped and disabled.
+PASS: gdm.service is active.
+PASS: postfix@-.service is active.
+PASS: ccsclient.service is active.
+PASS: ssh.service is active.
+PASS: cups.service is active.
+PASS: TCP 22 is listening.
+PASS: TCP 25 is listening.
+PASS: UFW is active.
+PASS: Package database is clean.
+Verification failures: 0
+
+===== TLS KEY ACCESS FOR POSTFIX (state only) =====
+Key: root:ssl-cert 640
+Certificate: root:root 644
+postfix groups: postfix
+ssl-cert group members: none
+
+---
+exit code: 0
