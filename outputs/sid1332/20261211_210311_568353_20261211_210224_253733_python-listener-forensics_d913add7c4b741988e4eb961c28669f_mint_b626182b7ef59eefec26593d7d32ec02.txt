@@ -1,0 +1,11 @@
+script:    20261211_210224_253733_python-listener-forensics_d913add7c4b741988e4eb961c28669f5.sh
+timestamp: 2026-12-11T21:03:11Z
+host:      mint
+user:      root
+---
+
+Listener PID 1274, tcp port 11762
+Source unavailable or unsupported; inspect this PID locally.
+
+---
+exit code: 0
