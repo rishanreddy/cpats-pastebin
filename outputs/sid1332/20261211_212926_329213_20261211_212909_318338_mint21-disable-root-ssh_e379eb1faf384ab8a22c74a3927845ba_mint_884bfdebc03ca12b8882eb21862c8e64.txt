@@ -1,0 +1,11 @@
+script:    20261211_212909_318338_mint21-disable-root-ssh_e379eb1faf384ab8a22c74a3927845ba.sh
+timestamp: 2026-12-11T21:29:25Z
+host:      mint
+user:      root
+---
+
+Private backup: /root/mint21-root-ssh.O5S00xVv/sshd_config
+Verified ssh.service is active after reload and PermitRootLogin is no.
+
+---
+exit code: 0
