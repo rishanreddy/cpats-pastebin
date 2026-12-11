@@ -1,0 +1,15 @@
+script:    20261211_222635_136579_mint21-jammy-kernel-final_abd552de135a4d6e899fddea072f1b73.sh
+timestamp: 2026-12-11T22:27:01Z
+host:      mint
+user:      root
+---
+
+Available KiB: root 12258188, boot 302572
+Private boot recovery records and package logs: /root/mint21-kernel.xCPPzokl
+Estimated KiB needed: root 814698, boot 284154
+Installing 5.15.0-208-generic. Keeping 5.15.0-41-generic as the fallback.
+OK      Installed 5.15.0-208-generic. GRUB still has the running fallback 5.15.0-41-generic.
+LOCAL   Reboot separately when ready, then verify uname -r and test the wiki.
+
+---
+exit code: 0
