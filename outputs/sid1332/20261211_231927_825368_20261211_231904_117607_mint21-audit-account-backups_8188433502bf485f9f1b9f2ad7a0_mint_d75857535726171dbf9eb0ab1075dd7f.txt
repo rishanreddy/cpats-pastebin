@@ -1,0 +1,23 @@
+script:    20261211_231904_117607_mint21-audit-account-backups_8188433502bf485f9f1b9f2ad7a0e85c.sh
+timestamp: 2026-12-11T23:19:27Z
+host:      mint
+user:      root
+---
+
+=== Verify approved group change ===
+rlebeau is absent from adm.
+=== Account backup protection ===
+/etc/shadow- owner=root:shadow mode=640
+/etc/gshadow- owner=root:shadow mode=640
+/etc/passwd- owner=root:root mode=644
+/etc/group- owner=root:root mode=644
+/etc/security/opasswd owner=root:root mode=600
+=== Recovery directory protection ===
+Recovery directories checked: 2; group/other access: 0
+=== Root home traversal protection ===
+/root owner=root:root mode=700
+=== Wiki availability ===
+Wiki HTTP 200
+
+---
+exit code: 0
