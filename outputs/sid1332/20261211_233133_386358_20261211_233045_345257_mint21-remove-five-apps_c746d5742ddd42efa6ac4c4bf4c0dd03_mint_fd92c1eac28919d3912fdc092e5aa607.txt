@@ -1,0 +1,16 @@
+script:    20261211_233045_345257_mint21-remove-five-apps_c746d5742ddd42efa6ac4c4bf4c0dd03.sh
+timestamp: 2026-12-11T23:31:01Z
+host:      mint
+user:      root
+---
+
+Private removal plans, logs, and recovery packages: /root/mint21-app-removal.vqmHeAOV
+OK      Removed transmission-gtk. The wiki, Apache, and LightDM still verify.
+OK      Removed hexchat. The wiki, Apache, and LightDM still verify.
+OK      Removed telnet. The wiki, Apache, and LightDM still verify.
+OK      Removed netcat-openbsd. The wiki, Apache, and LightDM still verify.
+OK      Removed tcpdump. The wiki, Apache, and LightDM still verify.
+No automatic dependency cleanup was requested. Recovery packages are in /root/mint21-app-removal.vqmHeAOV
+
+---
+exit code: 0
