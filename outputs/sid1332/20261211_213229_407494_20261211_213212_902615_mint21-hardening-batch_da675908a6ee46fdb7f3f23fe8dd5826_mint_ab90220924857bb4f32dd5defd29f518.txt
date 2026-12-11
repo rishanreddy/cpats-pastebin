@@ -1,0 +1,40 @@
+script:    20261211_213212_902615_mint21-hardening-batch_da675908a6ee46fdb7f3f23fe8dd5826.sh
+timestamp: 2026-12-11T21:32:28Z
+host:      mint
+user:      root
+---
+
+Private backups and diagnostics: /root/mint21-checklist.7JO3oPsh
+
+== Shadow permissions ==
+OK      Verified shadow ownership and mode.
+
+== Password aging defaults ==
+OK      Set password aging defaults for new accounts to 90/10/7.
+
+== LightDM guest login ==
+REVIEW  LightDM has another guest setting or validation failed. Inspect locally.
+
+== Kernel protections ==
+OK      Verified live ASLR, dmesg and pointer restrictions, dump policy, and SYN cookies. Check overrides after the next boot.
+
+== UFW and the internal wiki ==
+REVIEW  Firewall or wiki validation failed. Restored the prior inactive configuration.
+
+== System browser alternative ==
+REVIEW  Official Chromium is not registered in the system browser alternatives.
+
+== Final checks ==
+OK      Root password locked.
+OK      Global root SSH login denied.
+OK      Apache active.
+OK      LightDM active.
+Automated steps requiring review: 3
+LOCAL   Verify the desktop scoring report, account access, and a wiki document.
+LOCAL   Inspect the Python listener's persistence and the two unlisted accounts before containment or removal.
+LOCAL   Review services and scheduled tasks, prohibited files and packages, and any evidence still needed.
+LOCAL   Confirm official APT origins, the Chromium upgrade plan, desktop browser defaults, and automatic updates.
+LOCAL   Review existing-account aging, password resets, PAM, firewall exceptions, and routing on the VM.
+
+---
+exit code: 0
