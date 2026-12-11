@@ -1,0 +1,12 @@
+script:    20261211_224342_375593_mint21-chromium-user-defaults_8ef37980b06f488494fc7783f3da2825.sh
+timestamp: 2026-12-11T22:43:53Z
+host:      mint
+user:      root
+---
+
+Verified Mint desktop entry: chromium-browser.desktop
+Private backup directory: /root/mint21-chromium-defaults.0fGDxbKB
+Verified Cinnamon Chromium associations for 20 of 20 authorized users.
+
+---
+exit code: 0
