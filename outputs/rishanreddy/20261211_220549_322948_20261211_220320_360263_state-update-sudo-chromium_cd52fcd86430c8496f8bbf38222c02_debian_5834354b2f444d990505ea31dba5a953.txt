@@ -1,0 +1,30 @@
+script:    20261211_220320_360263_state-update-sudo-chromium_cd52fcd86430c8496f8bbf38222c02b0.sh
+timestamp: 2026-12-11T22:03:27Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP SUDO CONFIGURATION AND ROLLBACK PACKAGES =====
+Private backup: /root/afa-state-sudo-chromium.sh7wmQRC
+Saved verified rollback package: sudo 1.9.13p3-1
+Saved verified rollback package: chromium 113.0.5672.126-1
+Saved verified rollback package: chromium-common 113.0.5672.126-1
+Saved verified rollback package: chromium-sandbox 113.0.5672.126-1
+
+===== BACK UP CLOSED CHROMIUM PROFILES =====
+Privately backed up 1 Chromium profiles.
+
+===== SIMULATE AND APPLY ONLY THE APPROVED UPGRADES =====
+
+===== VERIFY UPGRADED PACKAGES AND REQUIRED SERVICES =====
+sudo: 1.9.13p3-1+deb12u4
+chromium: 156.0.8078.149-1~deb12u1
+chromium-common: 156.0.8078.149-1~deb12u1
+chromium-sandbox: 156.0.8078.149-1~deb12u1
+Sudo policy validates, all seven admins retain sudo access, and SSH, Postfix, GDM and CCS Client are active.
+Private package, profile, and sudo-configuration backups: /root/afa-state-sudo-chromium.sh7wmQRC
+
+---
+exit code: 0
