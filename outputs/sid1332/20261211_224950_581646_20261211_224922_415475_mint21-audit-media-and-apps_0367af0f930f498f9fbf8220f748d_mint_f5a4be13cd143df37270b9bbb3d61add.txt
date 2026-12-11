@@ -1,0 +1,12 @@
+script:    20261211_224922_415475_mint21-audit-media-and-apps_0367af0f930f498f9fbf8220f748d1d9.sh
+timestamp: 2026-12-11T22:49:49Z
+host:      mint
+user:      root
+---
+
+Media with matching file type: 0. Extension-only leads: 0.
+Additional media by file type: 0.
+Audit complete. Candidate names and paths are displayed only in the VM terminal.
+
+---
+exit code: 0
