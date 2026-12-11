@@ -1,0 +1,24 @@
+script:    20261211_233612_248112_mint21-audit-port3128_f97872e592da41e1b42fe59059019919.sh
+timestamp: 2026-12-11T23:36:28Z
+host:      mint
+user:      root
+---
+
+=== Port 3128 process ownership ===
+Process name: squid
+Executable: /usr/sbin/squid
+Package: squid
+squid.service
+=== Proxy package and service status ===
+squid version=5.2-1ubuntu4
+squid-common version=5.2-1ubuntu4
+squid.service active=active enabled=enabled
+=== Local proxy dependency indicators ===
+APT has no explicit local-port-3128 proxy reference.
+Runner environment has no local-port-3128 proxy reference.
+=== Squid configuration classification ===
+=== Scenario proxy keyword indicators ===
+Audit complete. No proxy configuration or service changed.
+
+---
+exit code: 0
