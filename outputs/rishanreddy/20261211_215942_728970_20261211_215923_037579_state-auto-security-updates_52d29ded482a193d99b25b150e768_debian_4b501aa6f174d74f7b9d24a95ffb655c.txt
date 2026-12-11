@@ -1,0 +1,22 @@
+script:    20261211_215923_037579_state-auto-security-updates_52d29ded482a193d99b25b150e768baf.sh
+timestamp: 2026-12-11T21:59:33Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP APT SETTINGS AND PREPARE SECURITY-ONLY POLICY =====
+Private backup: /root/afa-state-autoupdate.8OQM06rc
+
+===== INSTALL ONLY THE APPROVED UPDATE TOOLS =====
+
+===== ENABLE DAILY SECURITY UPDATES =====
+
+===== VERIFY THE EFFECTIVE POLICY =====
+Daily package index refreshes and unattended upgrades are enabled; automatic installations are limited to bookworm-security.
+Automatic reboot is disabled. No upgrade was launched. Postfix, SSH, GDM and CCS Client remain active.
+Undo: restore the saved files in /root/afa-state-autoupdate.8OQM06rc, or remove the two overrides if they did not previously exist.
+
+---
+exit code: 0
