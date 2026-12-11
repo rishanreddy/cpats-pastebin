@@ -1,0 +1,52 @@
+script:    20261211_232845_046806_mint21-software-removal-preflight_407df77750d8402db1c9f3eef3fc0b77.sh
+timestamp: 2026-12-11T23:29:02Z
+host:      mint
+user:      root
+---
+
+=== Candidate removal plans ===
+
+Package transmission-gtk
+Installed version: 3.00-2ubuntu2
+Simulation exit: 0
+Remv transmission-gtk [3.00-2ubuntu2]
+Installed version has an indexed archive filename.
+
+Package hexchat
+Installed version: 2.16.0-4build1
+Simulation exit: 0
+Remv hexchat [2.16.0-4build1]
+Installed version has an indexed archive filename.
+
+Package telnet
+Installed version: 0.17-44build1
+Simulation exit: 0
+Remv telnet [0.17-44build1]
+Installed version has an indexed archive filename.
+
+Package netcat-openbsd
+Installed version: 1.218-4ubuntu1
+Simulation exit: 0
+Remv netcat-openbsd [1.218-4ubuntu1]
+Installed version has an indexed archive filename.
+
+Package tcpdump
+Installed version: 4.99.1-3build2
+Simulation exit: 0
+Remv tcpdump [4.99.1-3build2]
+Installed version has an indexed archive filename.
+
+Package gamemode-daemon
+Installed version: 1.6.1-1build2
+Simulation exit: 0
+Remv libgamemode0 [1.6.1-1build2]
+Remv gamemode-daemon [1.6.1-1build2]
+Installed version has an indexed archive filename.
+=== Scenario text review on VM only ===
+Scenario text candidates examined locally: 1
+=== Autostart safety: no changes ===
+CyberPatriot SetUniqueIdAuto launcher remains enabled.
+Preflight complete. No software removed.
+
+---
+exit code: 0
