@@ -1,0 +1,32 @@
+script:    20261211_212134_548918_state-verify-accounts_13bf2a6a9628aff536391a97033677ac.sh
+timestamp: 2026-12-11T21:22:05Z
+host:      debian
+user:      root
+---
+
+===== ACCOUNT CLEANUP =====
+PASS: vfontaine is absent from the account database.
+PASS: /home/vfontaine is preserved with its original owner UID.
+PASS: ekillmonger is absent from the account database.
+PASS: /home/ekillmonger is preserved with its original owner UID.
+PASS: gdm.service is active.
+PASS: postfix@-.service is active.
+PASS: ccsclient.service is active.
+PASS: SMTP is listening on TCP 25.
+Account verification failures: 0
+
+===== PACKAGE AND SOURCE CANDIDATES =====
+Package database audit is clean.
+ncat: installed 7.93+dfsg1-1
+netcat-traditional: installed 1.10-47
+ufw: not-installed 
+chromium: installed 113.0.5672.126-1
+/etc/apt/sources.list references a Debian snapshot.
+The package cache does not show bookworm-security.
+
+===== SIMULATED NETCAT PACKAGE REMOVAL =====
+Would remove: ncat
+Would remove: netcat-traditional
+
+---
+exit code: 0
