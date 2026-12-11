@@ -1,0 +1,17 @@
+script:    20261211_230303_831615_mint21-directory-audit_f7bb119cb0e24f8187190529e855c008.sh
+timestamp: 2026-12-11T23:03:21Z
+host:      mint
+user:      root
+---
+
+Directory listing rule at /etc/apache2/apache2.conf:171
+Context: standard /var/www directory
+Options: Indexes FollowSymLinks
+Wiki path / HTTP 200; auto-generated directory listing: no
+Wiki path /docs/ HTTP 200; auto-generated directory listing: no
+Wiki path /documents/ HTTP 404; auto-generated directory listing: no
+Wiki path /uploads/ HTTP 404; auto-generated directory listing: no
+Wiki path /files/ HTTP 404; auto-generated directory listing: no
+
+---
+exit code: 0
