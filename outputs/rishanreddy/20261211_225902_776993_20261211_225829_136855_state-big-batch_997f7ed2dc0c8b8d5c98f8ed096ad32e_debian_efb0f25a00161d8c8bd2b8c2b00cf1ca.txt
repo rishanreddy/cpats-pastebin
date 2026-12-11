@@ -1,0 +1,50 @@
+script:    20261211_225829_136855_state-big-batch_997f7ed2dc0c8b8d5c98f8ed096ad32e.sh
+timestamp: 2026-12-11T22:58:42Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+Private backup directory: /root/afa-state-bigbatch.dXUAmQjC
+
+===== STEP 1: Remove root authorized_keys =====
+Removed root authorized_keys (3 keys labelled matt, harrison and kali@kali). SSH root login was already disabled.
+
+===== STEP 2: GDM AllowRoot=false =====
+GDM AllowRoot=false. pparker automatic login is unchanged. GDM was not restarted.
+
+===== STEP 3: Remove the ManaPlus game client =====
+Removed ManaPlus (rollback package saved).
+
+===== STEP 4: Postfix HELO and TLS settings =====
+The postfix user cannot read the TLS key; the TLS settings are skipped.
+Postfix: HELO required. Relay settings and the same listener preserved.
+
+===== STEP 5: Remove slang and elensherr from adm and lpadmin =====
+slang and elensherr are no longer in adm or lpadmin. The seven administrators keep sudo.
+
+===== STEP 6: LOG_UNKFAIL_ENAB yes =====
+LOG_UNKFAIL_ENAB is yes.
+
+===== STEP 7: Disable cups-browsed and avahi =====
+ERROR: avahi-daemon.socket is still active.
+Step 7 failed (change status 1, service check status 1). Rolling back only this change.
+Created symlink /etc/systemd/system/sockets.target.wants/avahi-daemon.socket -> /lib/systemd/system/avahi-daemon.socket.
+Created symlink /etc/systemd/system/dbus-org.freedesktop.Avahi.service -> /lib/systemd/system/avahi-daemon.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/avahi-daemon.service -> /lib/systemd/system/avahi-daemon.service.
+Synchronizing state of cups-browsed.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable cups-browsed
+Created symlink /etc/systemd/system/multi-user.target.wants/cups-browsed.service -> /lib/systemd/system/cups-browsed.service.
+
+===== SUMMARY =====
+Step 1: applied
+Step 2: applied
+Step 3: applied
+Step 4: applied
+Step 5: applied
+Step 6: applied
+Step 7: FAILED and rolled back
+Private backups for every step: /root/afa-state-bigbatch.dXUAmQjC
+
+---
+exit code: 1
