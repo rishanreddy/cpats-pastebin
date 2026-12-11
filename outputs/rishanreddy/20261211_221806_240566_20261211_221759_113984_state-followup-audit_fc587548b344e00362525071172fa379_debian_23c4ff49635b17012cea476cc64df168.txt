@@ -1,0 +1,44 @@
+script:    20261211_221759_113984_state-followup-audit_fc587548b344e00362525071172fa379.sh
+timestamp: 2026-12-11T22:18:02Z
+host:      debian
+user:      root
+---
+
+===== PROHIBITED SOFTWARE CANDIDATES =====
+aircrack-ng
+hashcat
+hashcat-data
+inetutils-telnet
+Telnet removal simulation: Remv inetutils-telnet
+
+===== NON-WORK MEDIA CANDIDATES =====
+opt/wav 5
+home/ogg 11
+
+===== STARTUP AND SCHEDULED TASK LEADS =====
+avahi-daemon.service enabled
+cups-browsed.service enabled
+cups.service enabled
+unattended-upgrades.service enabled
+apt-daily-upgrade.timer enabled
+apt-daily.timer enabled
+
+===== REMAINING AUTHENTICATION AND POSTFIX POLICY =====
+logingracetime 120
+maxauthtries 6
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication yes
+x11forwarding no
+permitemptypasswords no
+usedns no
+Active common-auth pam_faillock rules: 0
+smtpd_helo_required: no
+disable_vrfy_command: yes
+smtpd_tls_security_level: none
+smtpd_sasl_auth_enable: yes
+smtpd_reject_unlisted_recipient: yes
+smtpd_reject_unlisted_sender: no
+
+---
+exit code: 0
