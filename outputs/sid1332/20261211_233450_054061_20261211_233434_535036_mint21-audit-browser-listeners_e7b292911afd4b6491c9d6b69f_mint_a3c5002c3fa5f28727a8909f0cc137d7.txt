@@ -1,0 +1,66 @@
+script:    20261211_233434_535036_mint21-audit-browser-listeners_e7b292911afd4b6491c9d6b69f22cdcd.sh
+timestamp: 2026-12-11T23:34:49Z
+host:      mint
+user:      root
+---
+
+=== Chromium profile extension inventory ===
+Profile 1: extension version manifests=0
+Profiles examined: 1; total extension version manifests: 0
+=== External extension registration metadata ===
+External registration files: 0
+=== Listening Internet ports, without addresses or process arguments ===
+tcp port=3128
+tcp port=53
+tcp port=631
+tcp port=80
+udp port=123
+udp port=33681
+udp port=37183
+udp port=42195
+udp port=46072
+udp port=53
+udp port=5353
+udp port=631
+=== Socket activation unit names ===
+acpid.service
+acpid.socket
+avahi-daemon.service
+avahi-daemon.socket
+cups.service
+cups.socket
+dbus.service
+dbus.socket
+dm-event.service
+dm-event.socket
+lvm2-lvmpolld.service
+lvm2-lvmpolld.socket
+rsyslog.service
+syslog.socket
+systemd-coredump.socket
+systemd-fsckd.service
+systemd-fsckd.socket
+systemd-initctl.service
+systemd-initctl.socket
+systemd-journald-audit.socket
+systemd-journald-dev-log.socket
+systemd-journald.service
+systemd-journald.socket
+systemd-networkd.service
+systemd-networkd.socket
+systemd-rfkill.service
+systemd-rfkill.socket
+systemd-udevd-control.socket
+systemd-udevd-kernel.socket
+systemd-udevd.service
+uuidd.service
+uuidd.socket
+=== Disabled remote access verification ===
+ssh.service active=inactive
+ssh.socket active=inactive
+xrdp.service active=inactive
+xrdp-sesman.service active=inactive
+Audit complete. Browser profile and extension details remain in the VM terminal.
+
+---
+exit code: 0
