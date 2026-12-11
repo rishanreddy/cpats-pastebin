@@ -1,0 +1,70 @@
+script:    20261211_235400_420051_mint21-audit-sysctl-checklist_a4b200a76a2844f282a75e8837bfce4a.sh
+timestamp: 2026-12-11T23:54:14Z
+host:      mint
+user:      root
+---
+
+=== Requested live values ===
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.ip_forward = 0
+net.ipv4.conf.all.send_redirects = 1
+net.ipv4.conf.default.send_redirects = 1
+net.ipv4.conf.all.rp_filter = 2
+net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.tcp_max_syn_backlog = 256
+net.ipv4.tcp_synack_retries = 5
+net.ipv4.tcp_syn_retries = 6
+net.ipv4.tcp_syncookies = 1
+net.ipv6.conf.all.disable_ipv6 = 0
+net.ipv6.conf.default.disable_ipv6 = 0
+net.ipv6.conf.lo.disable_ipv6 = 0
+=== Per-interface effective policy ===
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.conf.default.accept_redirects = 0
+net.ipv4.conf.ens33.accept_redirects = 0
+net.ipv4.conf.lo.accept_redirects = 0
+net.ipv4.conf.all.send_redirects = 1
+net.ipv4.conf.default.send_redirects = 1
+net.ipv4.conf.ens33.send_redirects = 1
+net.ipv4.conf.lo.send_redirects = 1
+net.ipv4.conf.all.rp_filter = 2
+net.ipv4.conf.default.rp_filter = 2
+net.ipv4.conf.ens33.rp_filter = 2
+net.ipv4.conf.lo.rp_filter = 2
+net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.conf.default.accept_source_route = 0
+net.ipv4.conf.ens33.accept_source_route = 0
+net.ipv4.conf.lo.accept_source_route = 0
+=== Persistent matching configuration ===
+/usr/lib/sysctl.d/50-default.conf: net.ipv4.conf.default.rp_filter=2
+/usr/lib/sysctl.d/50-default.conf: net.ipv4.conf.*.rp_filter=2
+/usr/lib/sysctl.d/50-default.conf: net.ipv4.conf.default.accept_source_route=0
+/usr/lib/sysctl.d/50-default.conf: net.ipv4.conf.*.accept_source_route=0
+/lib/sysctl.d/50-default.conf: net.ipv4.conf.default.rp_filter=2
+/lib/sysctl.d/50-default.conf: net.ipv4.conf.*.rp_filter=2
+/lib/sysctl.d/50-default.conf: net.ipv4.conf.default.accept_source_route=0
+/lib/sysctl.d/50-default.conf: net.ipv4.conf.*.accept_source_route=0
+/etc/sysctl.d/10-network-security.conf: net.ipv4.conf.default.rp_filter=2
+/etc/sysctl.d/10-network-security.conf: net.ipv4.conf.all.rp_filter=2
+/etc/sysctl.d/10-network-security.conf: net.ipv4.conf.all.send_redirects=1
+/etc/sysctl.d/10-network-security.conf: net.ipv4.conf.default.send_redirects=1
+/etc/sysctl.d/99-mint21-checklist.conf: net.ipv4.tcp_syncookies=1
+/etc/sysctl.d/99-mint21-no-redirects.conf: net.ipv4.conf.all.accept_redirects=0
+/etc/sysctl.d/99-mint21-no-redirects.conf: net.ipv4.conf.default.accept_redirects=0
+/etc/sysctl.d/99-mint21-no-redirects.conf: net.ipv4.conf.ens33.accept_redirects=0
+/etc/sysctl.d/99-mint21-no-redirects.conf: net.ipv4.conf.lo.accept_redirects=0
+/etc/ufw/sysctl.conf: net.ipv4.conf.all.accept_redirects=0
+/etc/ufw/sysctl.conf: net.ipv4.conf.default.accept_redirects=0
+=== Network dependency counts, no addresses ===
+Non-loopback interface count: 1
+IPv4 default route count: 1
+IPv6 default route count: 0
+Global IPv6 address count: 0
+Established IPv6 TCP connection count: 0
+IPv6 listening socket count: 4
+=== Wiki hostname verification ===
+Wiki HTTP 200
+No sysctl values were applied or reloaded.
+
+---
+exit code: 0
