@@ -1,0 +1,25 @@
+script:    20261211_233223_130452_mint21-verify-five-apps_214262f798d34d6da4c6695338d68bee.sh
+timestamp: 2026-12-11T23:32:43Z
+host:      mint
+user:      root
+---
+
+=== Package verification ===
+OK transmission-gtk state=config-files
+OK hexchat state=not-installed
+OK telnet state=config-files
+OK netcat-openbsd state=absent
+OK tcpdump state=config-files
+=== Required service verification ===
+OK apache2.service active
+OK lightdm.service active
+Wiki HTTP 200
+=== Scoring totals only ===
+Report modified: 2026-12-11 23:31:56.890592835 +0000
+75 out of 100 points received
+0 penalties assessed
+loss of 0 points
+28 out of 37 scored checks passed
+
+---
+exit code: 0
