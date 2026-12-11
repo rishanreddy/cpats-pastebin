@@ -1,0 +1,27 @@
+script:    20261211_235824_813637_state-clamav-finish_2bcd021cd3206a46bb04e51e19739ed4.sh
+timestamp: 2026-12-11T23:58:39Z
+host:      debian
+user:      root
+---
+
+clamav installed 1.4.6+dfsg-0+deb12u1
+clamav-daemon installed 1.4.6+dfsg-0+deb12u1
+Fri Dec 11 23:58:39 2026 -> ClamAV update process started at Fri Dec 11 23:58:39 2026
+WARNING: Fri Dec 11 23:58:39 2026 -> Your ClamAV installation is OUTDATED!
+WARNING: Fri Dec 11 23:58:39 2026 -> Local version: 1.4.6 Recommended version: 1.4.7
+Fri Dec 11 23:58:39 2026 -> DON'T PANIC! Read https://docs.clamav.net/manual/Installing.html
+Fri Dec 11 23:58:39 2026 -> daily.cvd database is up-to-date (version: 28208, sigs: 355835, f-level: 90, builder: svc.clamav-publisher)
+Fri Dec 11 23:58:39 2026 -> main.cvd database is up-to-date (version: 63, sigs: 3287027, f-level: 90, builder: tomjudge)
+Fri Dec 11 23:58:39 2026 -> bytecode.cvd database is up-to-date (version: 339, sigs: 80, f-level: 90, builder: nrandolp)
+freshclam service: active
+-rw-r--r-- 1 clamav clamav   281702 Dec 11 23:53 /var/lib/clamav/bytecode.cvd
+-rw-r--r-- 1 clamav clamav 23445566 Dec 11 23:52 /var/lib/clamav/daily.cvd
+-rw-r--r-- 1 clamav clamav 89072577 Dec 11 23:53 /var/lib/clamav/main.cvd
+gdm.service active
+postfix@-.service active
+ccsclient.service active
+ssh.service active
+done
+
+---
+exit code: 0
