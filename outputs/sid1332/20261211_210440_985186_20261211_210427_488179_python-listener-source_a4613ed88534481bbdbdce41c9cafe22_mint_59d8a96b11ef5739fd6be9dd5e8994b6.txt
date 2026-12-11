@@ -1,0 +1,12 @@
+script:    20261211_210427_488179_python-listener-source_a4613ed88534481bbdbdce41c9cafe22.sh
+timestamp: 2026-12-11T21:04:40Z
+host:      mint
+user:      root
+---
+
+Listener PID 1274, tcp port 11762
+Literal environment-write candidates:
+HISTFILE (putenv call)
+
+---
+exit code: 0
