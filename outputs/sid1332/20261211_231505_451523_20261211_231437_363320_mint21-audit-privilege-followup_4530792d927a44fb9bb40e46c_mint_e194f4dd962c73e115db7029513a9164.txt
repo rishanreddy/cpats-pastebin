@@ -1,0 +1,37 @@
+script:    20261211_231437_363320_mint21-audit-privilege-followup_4530792d927a44fb9bb40e46c7aec95e.sh
+timestamp: 2026-12-11T23:14:52Z
+host:      mint
+user:      root
+---
+
+=== Privileged files with missing exact package ownership ===
+Path: /usr/bin/fusermount3; owner=root:root mode=4755
+Alternate package record: fuse3: /bin/fusermount3
+Path: /usr/bin/mount; owner=root:root mode=4755
+Alternate package record: mount: /bin/mount
+Path: /usr/bin/su; owner=root:root mode=4755
+Alternate package record: util-linux: /bin/su
+Path: /usr/bin/umount; owner=root:root mode=4755
+Alternate package record: mount: /bin/umount
+Path: /usr/sbin/pam_extrausers_chkpwd; owner=root:shadow mode=2755
+Alternate package record: libpam-modules-bin: /sbin/pam_extrausers_chkpwd
+Path: /usr/sbin/mount.ecryptfs_private; owner=root:root mode=4755
+Alternate package record: ecryptfs-utils: /sbin/mount.ecryptfs_private
+Path: /usr/sbin/mount.cifs; owner=root:root mode=4755
+Alternate package record: cifs-utils: /sbin/mount.cifs
+Path: /usr/sbin/unix_chkpwd; owner=root:shadow mode=2755
+Alternate package record: libpam-modules-bin: /sbin/unix_chkpwd
+=== Apache status configuration ===
+	<Location /server-status>
+		SetHandler server-status
+		Require local
+	</Location>
+	ExtendedStatus On
+loopback /server-status: HTTP 200, curl exit 0
+loopback /server-info: HTTP 404, curl exit 0
+network /server-status: HTTP 200, curl exit 0
+network /server-info: HTTP 404, curl exit 0
+Audit complete.
+
+---
+exit code: 0
