@@ -1,0 +1,10 @@
+script:    20261211_210755_966694_wiki-interface-local_8c66b095481d466ca67ef909031d6237.sh
+timestamp: 2026-12-11T21:08:11Z
+host:      mint
+user:      root
+---
+
+Search complete. Read the results in the VM terminal.
+
+---
+exit code: 0
