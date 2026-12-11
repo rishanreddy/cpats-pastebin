@@ -1,0 +1,10 @@
+script:    20261211_220450_559631_mint21-reset-hhogan_2cfcd51a7a0e4247bc6ba58daf6caf02.sh
+timestamp: 2026-12-11T22:05:13Z
+host:      mint
+user:      root
+---
+
+OK      hhogan password reset locally. Must change at next login. Private recovery record: /root/mint21-hhogan.97Aoqocg/hhogan.shadow
+
+---
+exit code: 0
