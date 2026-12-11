@@ -1,0 +1,83 @@
+script:    20261211_220607_291619_state-verify-sudo-chromium_69b9d03a792d6e4521c0c51dac06b3bc.sh
+timestamp: 2026-12-11T22:06:23Z
+host:      debian
+user:      root
+---
+
+===== PACKAGE AND SERVICE VERIFICATION =====
+PASS: sudo matches the official candidate (1.9.13p3-1+deb12u4).
+PASS: chromium matches the official candidate (156.0.8078.149-1~deb12u1).
+PASS: chromium-common matches the official candidate (156.0.8078.149-1~deb12u1).
+PASS: chromium-sandbox matches the official candidate (156.0.8078.149-1~deb12u1).
+PASS: Package database audit is clean.
+PASS: Sudo configuration validates.
+PASS: ssh.service is active.
+PASS: gdm.service is active.
+PASS: postfix@-.service is active.
+PASS: ccsclient.service is active.
+PASS: UFW is active.
+
+===== CHROMIUM DEFAULT HANDLERS =====
+REVIEW: The system x-www-browser alternative does not resolve to /usr/bin/chromium.
+REVIEW: tstark does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: tstark does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: tstark does not resolve to Chromium for text/html.
+REVIEW: ppotts does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: ppotts does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: ppotts does not resolve to Chromium for text/html.
+REVIEW: hhogan does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: hhogan does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: hhogan does not resolve to Chromium for text/html.
+REVIEW: nfury does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: nfury does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: nfury does not resolve to Chromium for text/html.
+REVIEW: cxavier does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: cxavier does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: cxavier does not resolve to Chromium for text/html.
+REVIEW: rrichards does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: rrichards does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: rrichards does not resolve to Chromium for text/html.
+REVIEW: bbanner does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: bbanner does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: bbanner does not resolve to Chromium for text/html.
+REVIEW: swilson does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: swilson does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: swilson does not resolve to Chromium for text/html.
+REVIEW: sstrange does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: sstrange does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: sstrange does not resolve to Chromium for text/html.
+REVIEW: slang does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: slang does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: slang does not resolve to Chromium for text/html.
+REVIEW: cdanvers does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: cdanvers does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: cdanvers does not resolve to Chromium for text/html.
+REVIEW: elensherr does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: elensherr does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: elensherr does not resolve to Chromium for text/html.
+REVIEW: ssummers does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: ssummers does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: ssummers does not resolve to Chromium for text/html.
+REVIEW: hmccoy does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: hmccoy does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: hmccoy does not resolve to Chromium for text/html.
+REVIEW: kwagner does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: kwagner does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: kwagner does not resolve to Chromium for text/html.
+REVIEW: rlebeau does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: rlebeau does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: rlebeau does not resolve to Chromium for text/html.
+REVIEW: sstorm does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: sstorm does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: sstorm does not resolve to Chromium for text/html.
+REVIEW: jstorm does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: jstorm does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: jstorm does not resolve to Chromium for text/html.
+REVIEW: clang does not resolve to Chromium for x-scheme-handler/http.
+REVIEW: clang does not resolve to Chromium for x-scheme-handler/https.
+REVIEW: clang does not resolve to Chromium for text/html.
+Authorized users with Chromium for HTTP, HTTPS and HTML: 1/20
+Package and service verification failures: 0
+
+---
+exit code: 0
