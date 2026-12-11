@@ -1,0 +1,20 @@
+script:    20261211_225206_204733_mint21-remove-nonwork-apps_c46bdc3447984367875630e95421d291.sh
+timestamp: 2026-12-11T22:52:26Z
+host:      mint
+user:      root
+---
+
+Private removal plans, logs, and recovery packages: /root/mint21-app-removal.SbtgyPPV
+OK      Removed aisleriot. The wiki, Apache, and LightDM still verify.
+OK      Removed gamemode. The wiki, Apache, and LightDM still verify.
+OK      Removed hypnotix. The wiki, Apache, and LightDM still verify.
+Local wrapper ownership:
+apt: package mintsystem, no dpkg integrity difference reported for this entry.
+highlight-mint: package mintsystem, no dpkg integrity difference reported for this entry.
+mint-sha256sum: package mintsystem, no dpkg integrity difference reported for this entry.
+search: package mintsystem, no dpkg integrity difference reported for this entry.
+yelp: package ubuntu-system-adjustments, no dpkg integrity difference reported for this entry.
+gnome-help: package ubuntu-system-adjustments, no dpkg integrity difference reported for this entry.
+
+---
+exit code: 0
