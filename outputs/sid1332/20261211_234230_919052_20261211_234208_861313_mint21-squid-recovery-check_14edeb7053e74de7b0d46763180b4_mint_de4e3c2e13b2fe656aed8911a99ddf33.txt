@@ -1,0 +1,45 @@
+script:    20261211_234208_861313_mint21-squid-recovery-check_14edeb7053e74de7b0d46763180b4ba8.sh
+timestamp: 2026-12-11T23:42:30Z
+host:      mint
+user:      root
+---
+
+=== Squid current state ===
+Result=success
+ExecMainStatus=0
+LoadState=loaded
+ActiveState=active
+SubState=running
+FragmentPath=/lib/systemd/system/squid.service
+UnitFileState=enabled
+TCP 3128 listener present.
+=== Our saved systemctl command output ===
+
+enabled.before
+enabled$
+
+active.before
+active$
+
+change.log
+Synchronizing state of squid.service with SysV service script with /l\
+ib/systemd/systemd-sysv-install.$
+Executing: /lib/systemd/systemd-sysv-install disable squid$
+Removed /etc/systemd/system/multi-user.target.wants/squid.service.$
+Created symlink /etc/systemd/system/squid.service -> /dev/null.$
+
+rollback.log
+Removed /etc/systemd/system/squid.service.$
+Synchronizing state of squid.service with SysV service script with /l\
+ib/systemd/systemd-sysv-install.$
+Executing: /lib/systemd/systemd-sysv-install enable squid$
+Created symlink /etc/systemd/system/multi-user.target.wants/squid.ser\
+vice -> /lib/systemd/system/squid.service.$
+=== Critical service health ===
+apache2.service active
+lightdm.service active
+Wiki / HTTP 200
+Wiki /docs/ HTTP 200
+
+---
+exit code: 0
