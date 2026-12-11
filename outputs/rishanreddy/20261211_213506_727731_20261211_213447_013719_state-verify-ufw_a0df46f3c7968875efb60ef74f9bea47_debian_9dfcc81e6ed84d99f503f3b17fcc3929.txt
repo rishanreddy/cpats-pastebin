@@ -1,0 +1,36 @@
+script:    20261211_213447_013719_state-verify-ufw_a0df46f3c7968875efb60ef74f9bea47.sh
+timestamp: 2026-12-11T21:35:05Z
+host:      debian
+user:      root
+---
+
+===== FIREWALL VERIFICATION =====
+PASS: UFW is enabled at boot.
+PASS: UFW is active with the approved defaults and only the expected inbound SSH and SMTP allow rules.
+PASS: postfix@-.service is active.
+PASS: ssh.service is active.
+PASS: gdm.service is active.
+PASS: ccsclient.service is active.
+PASS: TCP 22 is listening.
+PASS: TCP 25 is listening.
+PASS: Package database audit is clean.
+Firewall verification failures: 0
+
+===== CHROMIUM UPGRADE PREFLIGHT =====
+chromium:
+  Installed: 113.0.5672.126-1
+  Candidate: 156.0.8078.149-1~deb12u1
+chromium-common:
+  Installed: 113.0.5672.126-1
+  Candidate: 156.0.8078.149-1~deb12u1
+chromium-sandbox:
+  Installed: 113.0.5672.126-1
+  Candidate: 156.0.8078.149-1~deb12u1
+Would upgrade: chromium
+Would upgrade: chromium-sandbox
+Would upgrade: chromium-common
+Would install: libharfbuzz-subset0
+Chromium processes: 14
+
+---
+exit code: 0
