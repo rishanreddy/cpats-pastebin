@@ -1,0 +1,57 @@
+script:    20261211_214003_096734_state-verify-ssh-checklist_22b7f2539d9ba2f04076fa670ec61aed.sh
+timestamp: 2026-12-11T21:40:28Z
+host:      debian
+user:      root
+---
+
+===== SSH AND REQUIRED SERVICES =====
+PASS: SSH config validates.
+PASS: Expected SSH policy applies to root.
+PASS: Expected SSH policy applies to pparker.
+PASS: Expected SSH policy applies to slang.
+PASS: ssh.service is active.
+PASS: postfix@-.service is active.
+PASS: gdm.service is active.
+PASS: ccsclient.service is active.
+PASS: TCP 22 is listening.
+PASS: TCP 25 is listening.
+PASS: UFW is active.
+SSH verification failures: 0
+
+===== CHECKLIST: ACCOUNT FILES, GROUPS, AND LOGGING =====
+/etc/passwd root:root 644
+/etc/group root:root 644
+/etc/shadow root:shadow 640
+/etc/gshadow root:shadow 640
+/etc/sudoers root:root 440
+Accounts with UID 0: 1
+Members of disk: none
+Members of adm: pparker,tstark,ppotts,slang,rrichards,cxavier,hhogan,nfury,elensherr
+systemd-journald.service is active.
+rsyslog.service is not active.
+
+===== CHECKLIST: PASSWORD QUALITY AND AUTOMATIC UPDATES =====
+pam_pwhistory.so is available.
+pam_faillock.so is available.
+apt-daily.timer: enabled
+apt-daily-upgrade.timer: enabled
+Would install: libpam-pwquality
+
+===== CHECKLIST: EFFECTIVE KERNEL SETTINGS =====
+net.ipv4.ip_forward = 0
+net.ipv6.conf.all.forwarding = 0
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv6.conf.all.accept_redirects = 0
+net.ipv4.conf.all.send_redirects = 1
+net.ipv4.conf.all.accept_source_route = 0
+net.ipv4.conf.all.rp_filter = 0
+net.ipv4.tcp_syncookies = 0
+kernel.randomize_va_space = 2
+kernel.dmesg_restrict = 1
+kernel.kptr_restrict = 0
+fs.suid_dumpable = 0
+fs.protected_hardlinks = 1
+fs.protected_symlinks = 1
+
+---
+exit code: 0
