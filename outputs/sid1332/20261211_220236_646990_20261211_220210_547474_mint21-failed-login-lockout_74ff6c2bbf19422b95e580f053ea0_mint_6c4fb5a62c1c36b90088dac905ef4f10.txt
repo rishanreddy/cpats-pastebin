@@ -1,0 +1,12 @@
+script:    20261211_220210_547474_mint21-failed-login-lockout_74ff6c2bbf19422b95e580f053ea040e.sh
+timestamp: 2026-12-11T22:02:36Z
+host:      mint
+user:      root
+---
+
+Private rollback files: /root/mint21-faillock.L2WAUThn
+OK      Installed and verified the configured policy: five failed attempts in 15 minutes, 30-minute unlock.
+LOCAL   Keep the current terminal open and check that the correct pparker password still works in a second terminal.
+
+---
+exit code: 0
