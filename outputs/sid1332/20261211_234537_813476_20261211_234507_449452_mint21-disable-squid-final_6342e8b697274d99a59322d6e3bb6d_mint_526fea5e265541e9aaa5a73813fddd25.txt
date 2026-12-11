@@ -1,0 +1,15 @@
+script:    20261211_234507_449452_mint21-disable-squid-final_6342e8b697274d99a59322d6e3bb6d39.sh
+timestamp: 2026-12-11T23:45:25Z
+host:      mint
+user:      root
+---
+
+Verification: Squid enabled=masked active=inactive TCP3128=absent
+Squid state verified; checking critical services.
+OK Squid stopped, disabled and persistently masked; TCP 3128 listener absent.
+OK Wiki home and docs HTTP 200; Apache and LightDM active.
+Prior service state and configuration saved privately in /root/mint21-squid-service.Yphsb3mz
+Undo as root: systemctl unmask squid.service && systemctl enable --now squid.service
+
+---
+exit code: 0
