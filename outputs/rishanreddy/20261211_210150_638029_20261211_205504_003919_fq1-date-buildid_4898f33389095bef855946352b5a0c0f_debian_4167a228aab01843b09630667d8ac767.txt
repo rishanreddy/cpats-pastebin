@@ -1,0 +1,32 @@
+script:    20261211_205504_003919_fq1-date-buildid_4898f33389095bef855946352b5a0c0f.sh
+timestamp: 2026-12-11T21:01:50Z
+host:      debian
+user:      root
+---
+
+===== WHICH DATE =====
+root runner PATH: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+which date (runner): /usr/bin/date
+which date (pparker login shell): /usr/bin/date
+tools present: file=/usr/bin/file readelf=/usr/bin/readelf
+
+===== EVERY "date" ON COMMON PATHS =====
+
+--- /usr/bin/date ---
+mode=755 owner=root:root size=121904 mtime=2022-09-20 15:27:27.000000000 +0000
+/usr/bin/date: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=c89b11207f6479603b0d49bf291c092c2b719293, for GNU/Linux 3.2.0, stripped
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: c89b11207f6479603b0d49bf291c092c2b719293
+od-parsed BuildID: c89b11207f6479603b0d49bf291c092c2b719293
+dpkg owner: none (not from a package)
+
+(/bin/date is the same file as /usr/bin/date)
+
+===== PACKAGE INTEGRITY OF coreutils date =====
+coreutils 9.1-1
+dpkg --verify: /usr/bin/date matches package checksum (no output = unchanged)
+
+Read-only Q1 check complete. Nothing was changed.
+
+---
+exit code: 0
