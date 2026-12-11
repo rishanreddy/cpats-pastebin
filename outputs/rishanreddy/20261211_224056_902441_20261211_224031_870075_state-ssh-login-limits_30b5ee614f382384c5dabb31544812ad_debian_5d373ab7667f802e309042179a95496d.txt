@@ -1,0 +1,18 @@
+script:    20261211_224031_870075_state-ssh-login-limits_30b5ee614f382384c5dabb31544812ad.sh
+timestamp: 2026-12-11T22:40:56Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP AND VALIDATE SSH CONFIGURATION =====
+Private backups: /root/afa-state-ssh-limits.ErLKbAY4
+
+===== RELOAD AND VERIFY THE RUNNING SERVICE =====
+SSH now allows 60 seconds and four authentication attempts per connection. All other effective SSH settings were preserved.
+SSH is listening on TCP 22; Postfix is listening on TCP 25. UFW, GDM and the CCS Client remain active.
+Undo: restore /root/afa-state-ssh-limits.ErLKbAY4/sshd_config.before, validate with sshd -t, and reload ssh.service.
+
+---
+exit code: 0
