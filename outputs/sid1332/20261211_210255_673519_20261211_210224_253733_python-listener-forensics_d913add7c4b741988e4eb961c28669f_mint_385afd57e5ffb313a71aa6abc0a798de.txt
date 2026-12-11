@@ -1,0 +1,10 @@
+script:    20261211_210224_253733_python-listener-forensics_d913add7c4b741988e4eb961c28669f5.sh
+timestamp: 2026-12-11T21:02:55Z
+host:      mint
+user:      pparker
+---
+
+Run this check as root so socket ownership is visible.
+
+---
+exit code: 2
