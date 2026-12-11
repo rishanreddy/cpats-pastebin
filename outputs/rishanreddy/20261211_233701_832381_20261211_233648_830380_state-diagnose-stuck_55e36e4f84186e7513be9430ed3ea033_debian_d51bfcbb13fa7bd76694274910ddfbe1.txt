@@ -1,0 +1,59 @@
+script:    20261211_233648_830380_state-diagnose-stuck_55e36e4f84186e7513be9430ed3ea033.sh
+timestamp: 2026-12-11T23:37:00Z
+host:      debian
+user:      root
+---
+
+===== GUARD FILE =====
+mode=755 owner=root:root size=432 mtime=2026-12-11 23:17:10.460624873 +0000
+First 3 content lines (safe; no secrets in this file):
+  #!/bin/sh
+  if [ "$(date -u +%s)" -ge 1797033430 ]; then exit 0; fi
+  case "${1##*/}" in
+Self-expiry epoch embedded in guard: 1797033430 (now: 1797032220)
+
+===== APT/DPKG PROCESS STATE =====
+    PID    PPID ELAPSED STAT COMMAND
+  15826       1    5839 Ssl  unattended-upgr
+  34034   34033    1190 T    apt-get
+dpkg lock held: yes
+dpkg --audit:
+(empty above = clean)
+
+===== PACKAGE COUNTS =====
+   1586 ii 
+      3 rc 
+Packages not fully configured (half-configured, unpacked, etc.):
+  gnome-accessibility-themes config-files
+  lightdm-gtk-greeter config-files
+  pulseaudio config-files
+
+===== REQUIRED SERVICES =====
+gdm.service: active=active
+postfix@-.service: active=active
+ccsclient.service: active=active
+ssh.service: active=active
+  listening: 0.0.0.0:25
+  listening: 0.0.0.0:22
+  listening: [::]:25
+  listening: [::]:22
+Status: active
+
+===== MOST RECENT BACKUP DIRECTORIES =====
+/root/afa-state-apt-upgrade.UkuFkpXS
+  planned upgrade count: 525
+  apt-upgrade.log size=203711 mtime=2026-12-11 23:28:38.779625669 +0000 last-line=Processing triggers for libgdk-pixbuf-2.0-0:amd64 (2.42.10+dfsg-1+deb12u4) ...
+  guard-probe.log present
+
+===== RUNNER PROCESS (name only, no arguments) =====
+   2941    2909    9933 bash
+  14113   14112    6264 bash
+  33872   14113    1203 bash
+  49367    2909     687 bash
+  76778   76777     166 bash
+  77195   76778       1 bash
+
+Diagnostic complete. Nothing was changed, killed, or removed.
+
+---
+exit code: 0
