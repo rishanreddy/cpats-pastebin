@@ -1,0 +1,16 @@
+script:    20261211_211418_242862_mint21-account-privileges_af01e70785934590882e14f039fbc7a0.sh
+timestamp: 2026-12-11T21:15:35Z
+host:      mint
+user:      root
+---
+
+Private backups for targeted undo: /root/mint21-account-privileges.Dmsg0baV
+Quarantined the unauthorized UID 0 login. Root is the only local UID 0 identity.
+Removed rlebeau from the local sudo group.
+REVIEW: rlebeau still has an effective sudo rule. Inspect sudoers locally.
+Verified authorized admin sudo access and active Apache and LightDM.
+Undo the group change with sudo gpasswd -a rlebeau sudo if needed.
+To undo the quarantine, use sudo vipw and restore only the quarantined login record from the private passwd backup.
+
+---
+exit code: 0
