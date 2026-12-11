@@ -1,0 +1,30 @@
+script:    20261211_225807_190779_mint21-audit-remaining-config_c4a0de8195ae4f6da4544226d032430e.sh
+timestamp: 2026-12-11T22:58:35Z
+host:      mint
+user:      root
+---
+
+=== Apache configuration ===
+TraceEnable directives: off=0 on=1 extended=0
+Options entries allowing directory indexes: 1; explicitly disabling indexes: 1
+AllowOverride entries requiring review: 0
+World-writable files and directories under /var/www: 0
+Wiki HTTP response: 200
+=== Firewall and SSH ===
+Status: active
+Exact SSH port 22 allow rules: 1
+SSH service state: inactive
+=== Scheduled tasks and services ===
+cron state: active
+rsyslog state: active
+Active service for review: openvpn.service
+Active service for review: cups.service
+Active service for review: cups-browsed.service
+Active service for review: avahi-daemon.service
+Active system crontab job lines: 4
+Regular files in /etc/cron.d: 4
+Regular files in /var/spool/cron/crontabs: 0
+Audit complete.
+
+---
+exit code: 0
