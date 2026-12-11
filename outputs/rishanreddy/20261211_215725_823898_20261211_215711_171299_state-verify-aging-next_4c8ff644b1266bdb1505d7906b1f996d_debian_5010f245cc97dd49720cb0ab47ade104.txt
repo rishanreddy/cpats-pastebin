@@ -1,0 +1,32 @@
+script:    20261211_215711_171299_state-verify-aging-next_4c8ff644b1266bdb1505d7906b1f996d.sh
+timestamp: 2026-12-11T21:57:24Z
+host:      debian
+user:      root
+---
+
+===== PASSWORD AGING VERIFICATION =====
+Defaults: 90-day maximum, 10-day minimum, 7-day warning.
+All 20 authorized accounts match the defaults and retain a password.
+hhogan is still required to change the temporary password.
+Verification failures: 0
+
+===== AUTOMATIC SECURITY UPDATE READINESS =====
+unattended-upgrades: not installed.
+No numeric daily package-list or unattended-upgrade setting was found.
+apt-daily.timer: enabled=enabled active=active
+apt-daily-upgrade.timer: enabled=enabled active=active
+Would install: python3-distro-info
+Would install: unattended-upgrades
+Chromium processes: 14
+
+===== NETWORK SERVICE AND KERNEL CANDIDATES =====
+Active: avahi-daemon.service
+Active: cups-browsed.service
+Active: cups.service
+net.ipv4.conf.all.send_redirects = 1
+net.ipv4.conf.default.send_redirects = 1
+net.ipv4.tcp_syncookies = 0
+kernel.kptr_restrict = 0
+
+---
+exit code: 0
