@@ -1,0 +1,14 @@
+script:    20261211_232341_197312_mint21-audit-startup-followup_449ed62a16d54cdc8cf4589776df277d.sh
+timestamp: 2026-12-11T23:23:54Z
+host:      mint
+user:      root
+---
+
+=== Packaged autostart integrity ===
+Checksummed: 30; modified: 0; metadata unavailable: 0
+=== Per-user entry classification ===
+User entry 1: system override=no; Exec matches system=unknown; Hidden=unspecified; enabled=unspecified
+Read-only classification complete; command contents remain on VM console.
+
+---
+exit code: 0
