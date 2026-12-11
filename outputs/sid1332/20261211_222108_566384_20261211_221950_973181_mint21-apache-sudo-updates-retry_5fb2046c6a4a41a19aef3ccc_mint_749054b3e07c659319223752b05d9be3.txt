@@ -1,0 +1,12 @@
+script:    20261211_221950_973181_mint21-apache-sudo-updates-retry_5fb2046c6a4a41a19aef3ccc1f6018d7.sh
+timestamp: 2026-12-11T22:20:50Z
+host:      mint
+user:      root
+---
+
+Private package files and logs: /root/mint21-security-updates.tk0m43dV
+OK      Verified apache security upgrade and its functional check.
+OK      Verified sudo security upgrade and its functional check.
+
+---
+exit code: 0
