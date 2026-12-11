@@ -1,0 +1,23 @@
+script:    20261211_222235_434336_state-verify-tools-music_815aa2115c12dfcc0c5320244e30869e.sh
+timestamp: 2026-12-11T22:22:42Z
+host:      debian
+user:      root
+---
+
+===== PACKAGE AND QUARANTINE VERIFICATION =====
+aircrack-ng is not installed.
+hashcat is not installed.
+hashcat-data is not installed.
+Private archive and rollback package checksums match.
+Verified all 11 original Music paths are absent.
+ssh.service is active.
+postfix@-.service is active.
+gdm.service is active.
+ccsclient.service is active.
+Verification failures: 0
+
+===== /OPT AUDIO CONTEXT =====
+competition-directory root-owned audio: 5
+
+---
+exit code: 0
