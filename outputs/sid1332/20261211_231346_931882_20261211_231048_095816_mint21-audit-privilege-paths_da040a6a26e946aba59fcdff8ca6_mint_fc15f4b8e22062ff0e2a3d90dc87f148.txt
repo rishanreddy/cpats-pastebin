@@ -1,0 +1,17 @@
+script:    20261211_231048_095816_mint21-audit-privilege-paths_da040a6a26e946aba59fcdff8ca6e773.sh
+timestamp: 2026-12-11T23:11:09Z
+host:      mint
+user:      root
+---
+
+=== Apache diagnostics ===
+Loopback /server-status HTTP 200, diagnostic content: yes
+Loopback /server-info HTTP 404, diagnostic content: no
+Network-address /server-info HTTP 404, diagnostic content: no
+=== Root execution file metadata ===
+Privileged execution locations needing ownership/write review: 0
+Setuid/setgid files needing package-ownership review: 8
+Audit complete. Review detailed findings in the VM terminal.
+
+---
+exit code: 0
