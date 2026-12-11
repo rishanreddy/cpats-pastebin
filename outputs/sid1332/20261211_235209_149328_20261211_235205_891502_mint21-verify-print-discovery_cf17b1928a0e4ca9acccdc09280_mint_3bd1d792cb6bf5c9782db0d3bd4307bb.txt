@@ -1,0 +1,28 @@
+script:    20261211_235205_891502_mint21-verify-print-discovery_cf17b1928a0e4ca9acccdc09280ddce6.sh
+timestamp: 2026-12-11T23:52:08Z
+host:      mint
+user:      root
+---
+
+=== Service persistence ===
+cups-browsed.service enabled=masked active=inactive
+cups.service enabled=masked active=inactive
+cups.socket enabled=masked active=inactive
+avahi-daemon.service enabled=masked active=inactive
+avahi-daemon.socket enabled=masked active=inactive
+squid.service enabled=masked active=inactive
+OK No listeners on 631, 5353, or 3128.
+=== Critical services and actual hostname access ===
+OK apache2.service active
+OK lightdm.service active
+Wiki / HTTP 200
+Wiki /docs/ HTTP 200
+=== Numeric scoring totals ===
+Report modified: 2026-12-11 23:51:56.256053498 +0000
+78 out of 100 points received
+0 penalties assessed
+loss of 0 points
+29 out of 37 scored checks passed
+
+---
+exit code: 0
