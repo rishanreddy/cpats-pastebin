@@ -1,0 +1,73 @@
+script:    20261211_224922_057448_state-remaining-checklist_4177cc43c953458a6ca91dd0e0947da9.sh
+timestamp: 2026-12-11T22:49:49Z
+host:      debian
+user:      root
+---
+
+===== LOGGING AND PRIVILEGED GROUPS =====
+systemd-journald.service: active
+rsyslog.service: inactive
+Persistent system journal exists.
+adm members: pparker,tstark,ppotts,slang,rrichards,cxavier,hhogan,nfury,elensherr
+systemd-journal members: none
+sudo members: pparker,tstark,ppotts,rrichards,cxavier,hhogan,nfury
+disk members: none
+shadow members: none
+UID 0 accounts: 1; duplicate UID values: 0.
+
+===== SYSTEM FILE HARDENING =====
+/etc/shadow root:shadow 640
+/etc/gshadow root:shadow 640
+/etc/sudoers root:root 440
+/etc/ssh/sshd_config root:root 644
+/etc/postfix/main.cf root:root 666
+/etc/postfix/master.cf root:root 644
+SSH private host keys with unexpected permissions: 0 of 3.
+/usr/local/bin set-ID files: 0.
+/usr/local/sbin set-ID files: 0.
+/opt set-ID files: 0.
+
+===== ENABLED LOCAL SERVICES AND DESKTOP STARTUP =====
+accounts-daemon.service
+anacron.service
+apparmor.service
+avahi-daemon.service
+bluetooth.service
+ccsclient.service
+console-setup.service
+cron.service
+cups-browsed.service
+cups.service
+e2scrub_reap.service
+getty@.service
+keyboard-setup.service
+ModemManager.service
+networking.service
+NetworkManager-dispatcher.service
+NetworkManager-wait-online.service
+NetworkManager.service
+open-vm-tools.service
+postfix.service
+power-profiles-daemon.service
+ssh.service
+switcheroo-control.service
+systemd-pstore.service
+systemd-timesyncd.service
+udisks2.service
+ufw.service
+unattended-upgrades.service
+vgauth.service
+wpa_supplicant.service
+Local service or timer definition: ccsclient.service
+
+===== CLAMAV READINESS =====
+clamav: absent
+clamav-freshclam: absent
+clamav-daemon: absent
+Would install: clamav-base
+Would install: libclamav12
+Would install: clamav-freshclam
+Would install: clamav
+
+---
+exit code: 0
