@@ -1,0 +1,15 @@
+script:    20261211_213631_335470_mint21-fix-ufw-lightdm-chromium_bd121675fa4749e6abc26aafc9101e49.sh
+timestamp: 2026-12-11T21:36:44Z
+host:      mint
+user:      root
+---
+
+Private backups and logs: /root/mint21-three-fixes.kft194K4
+OK      UFW active with deny incoming and allow outgoing. Allowed wiki and current SSH ports first. Local wiki returned HTTP 200.
+OK      Validated guest access disabled in LightDM. The setting takes effect at its next normal start.
+OK      Registered and verified Chromium as the system browser alternative.
+LOCAL   Verify desktop HTTP and HTTPS handlers for users with personal overrides.
+Steps requiring review: 0
+
+---
+exit code: 0
