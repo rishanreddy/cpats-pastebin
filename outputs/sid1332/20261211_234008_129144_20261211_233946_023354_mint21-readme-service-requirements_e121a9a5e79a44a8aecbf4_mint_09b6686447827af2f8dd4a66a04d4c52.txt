@@ -1,0 +1,23 @@
+script:    20261211_233946_023354_mint21-readme-service-requirements_e121a9a5e79a44a8aecbf4cc6782d3be.sh
+timestamp: 2026-12-11T23:40:08Z
+host:      mint
+user:      root
+---
+
+
+=== Scenario document 1 ===
+Source: /opt/CyberPatriot/readme.html
+NAT Service has stopped on the computer where VMware Workstation is installed.
+On that computer, open Services (services.msc), find VMware NAT Service, and
+This VM cannot reach the scoring server. For example, a school firewall or web
+The CCS Client service on this VM is not running.
+Do not stop or disable the CCS Client service or process.
+JavaScript is required for some error messages that appear on the Scoring
+No squid/proxy/caching wording in this scenario document.
+README launcher found; its target is displayed only on the VM.
+
+Scenario text documents examined: 1
+No service changed.
+
+---
+exit code: 0
