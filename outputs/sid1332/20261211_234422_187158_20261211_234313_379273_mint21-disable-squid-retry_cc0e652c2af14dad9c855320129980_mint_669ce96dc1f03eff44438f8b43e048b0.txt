@@ -1,0 +1,11 @@
+script:    20261211_234313_379273_mint21-disable-squid-retry_cc0e652c2af14dad9c855320129980d0.sh
+timestamp: 2026-12-11T23:43:34Z
+host:      mint
+user:      root
+---
+
+Verification: Squid enabled=masked active=failed TCP3128=absent
+Change or verification failed; recovery attempted. Review root-only rollback.log.
+
+---
+exit code: 1
