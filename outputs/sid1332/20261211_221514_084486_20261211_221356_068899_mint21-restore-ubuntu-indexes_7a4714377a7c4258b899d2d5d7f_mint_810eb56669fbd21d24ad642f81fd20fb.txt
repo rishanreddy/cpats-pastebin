@@ -1,0 +1,17 @@
+script:    20261211_221356_068899_mint21-restore-ubuntu-indexes_7a4714377a7c4258b899d2d5d7f3e451.sh
+timestamp: 2026-12-11T22:14:14Z
+host:      mint
+user:      root
+---
+
+Private APT logs: /root/mint21-ubuntu-indexes.3TgHx8MM
+OK      Official Ubuntu jammy-updates and jammy-security indexes are visible.
+Update available: apache2
+Update available: openssh-client
+Update available: openssl
+Update available: sudo
+Simulated upgrades: 771
+OK      This run refreshed indexes and simulated package changes.
+
+---
+exit code: 0
