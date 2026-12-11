@@ -1,0 +1,240 @@
+script:    20261211_230256_221269_state-audit3_0ac11d67998b3a5235aae7085b683c6c.sh
+timestamp: 2026-12-11T23:03:17Z
+host:      debian
+user:      root
+---
+
+===== DEFAULT BROWSER SETTINGS =====
+x-www-browser -> /usr/bin/chromium (manual)
+gnome-www-browser -> /usr/lib/firefox-esr/firefox-esr (auto)
+www-browser -> /usr/bin/lynx (auto)
+x-terminal-emulator -> /usr/bin/mate-terminal.wrapper (auto)
+editor -> /usr/bin/nano (auto)
+installed browser package: chromium
+installed browser package: chromium-common
+installed browser package: chromium-sandbox
+installed browser package: firefox-esr
+installed browser package: lynx
+pparker xdg-settings: chromium.desktop
+tstark xdg-settings: chromium.desktop
+slang xdg-settings: chromium.desktop
+/usr/share/applications/mimeinfo.cache: http=chromium.desktop;firefox-esr.desktop; html=chromium.desktop;firefox-esr.desktop;
+/etc/xdg/mimeapps.list: http=chromium.desktop; html=chromium.desktop;
+/usr/share/applications/gnome-mimeapps.list: http=firefox-esr.desktop;firefox.desktop; html=firefox-esr.desktop;firefox.desktop;
+Per-user mimeapps overrides (user: http handler):
+  /home/pparker/.config/mimeapps.list: chromium.desktop
+
+===== SET-UID AND SET-GID FILES (not owned by a standard role) =====
+  4755 root:root /usr/bin/fusermount3 [NO PACKAGE]
+  4755 root:root /usr/bin/mount [NO PACKAGE]
+  4755 root:root /usr/bin/ntfs-3g [NO PACKAGE]
+  4755 root:root /usr/bin/su [NO PACKAGE]
+  4755 root:root /usr/bin/umount [NO PACKAGE]
+  2755 root:shadow /usr/sbin/unix_chkpwd [NO PACKAGE]
+
+===== HOME FOLDER INVENTORY (names only) =====
+pparker/Desktop: 4 file(s)
+pparker/Downloads: 2 file(s)
+pparker/Pictures: 1 file(s)
+Files in those folders (path, size):
+  3491 /home/pparker/Downloads/clipboard_upload.sh
+  28318 /home/pparker/Downloads/runner.sh
+  1226364 /home/pparker/Pictures/CP19_ImageBackground_StateRound.png
+  11284 /home/pparker/Desktop/mate-terminal.desktop
+  704 /home/pparker/Desktop/manaplus.desktop
+Extensions seen anywhere under /home and /srv and /opt (count):
+  .jpg 1
+  .png 3
+  .sh 2
+  .txt 17
+  .wav 5
+
+===== POSTFIX SERVICES AND MAP FILES =====
+  smtp type=inet private=n unpriv=- chroot=y cmd=smtpd
+  pickup type=unix private=n unpriv=- chroot=y cmd=pickup
+  cleanup type=unix private=n unpriv=- chroot=y cmd=cleanup
+  qmgr type=unix private=n unpriv=- chroot=n cmd=qmgr
+  tlsmgr type=unix private=- unpriv=- chroot=y cmd=tlsmgr
+  rewrite type=unix private=- unpriv=- chroot=y cmd=trivial-rewrite
+  bounce type=unix private=- unpriv=- chroot=y cmd=bounce
+  defer type=unix private=- unpriv=- chroot=y cmd=bounce
+  trace type=unix private=- unpriv=- chroot=y cmd=bounce
+  verify type=unix private=- unpriv=- chroot=y cmd=verify
+  flush type=unix private=n unpriv=- chroot=y cmd=flush
+  proxymap type=unix private=- unpriv=- chroot=n cmd=proxymap
+  proxywrite type=unix private=- unpriv=- chroot=n cmd=proxymap
+  smtp type=unix private=- unpriv=- chroot=y cmd=smtp
+  relay type=unix private=- unpriv=- chroot=y cmd=smtp
+  showq type=unix private=n unpriv=- chroot=y cmd=showq
+  error type=unix private=- unpriv=- chroot=y cmd=error
+  retry type=unix private=- unpriv=- chroot=y cmd=error
+  discard type=unix private=- unpriv=- chroot=y cmd=discard
+  local type=unix private=- unpriv=n chroot=n cmd=local
+  virtual type=unix private=- unpriv=n chroot=n cmd=virtual
+  lmtp type=unix private=- unpriv=- chroot=y cmd=lmtp
+  anvil type=unix private=- unpriv=- chroot=y cmd=anvil
+  scache type=unix private=- unpriv=- chroot=y cmd=scache
+  postlog type=unix-dgram private=n unpriv=- chroot=n cmd=postlogd
+  maildrop type=unix private=- unpriv=n chroot=n cmd=pipe
+  uucp type=unix private=- unpriv=n chroot=n cmd=pipe
+  ifmail type=unix private=- unpriv=n chroot=n cmd=pipe
+  bsmtp type=unix private=- unpriv=n chroot=n cmd=pipe
+  scalemail-backend type=unix private=- unpriv=n chroot=n cmd=pipe
+  mailman type=unix private=- unpriv=n chroot=n cmd=pipe
+  master.cf option overrides: 1
+  file: dynamicmaps.cf
+  file: dynamicmaps.cf.d
+  file: main.cf
+  file: main.cf.proto
+  file: makedefs.out
+  file: master.cf
+  file: master.cf.proto
+  file: post-install
+  file: postfix-files
+  file: postfix-files.d
+  file: postfix-script
+  file: sasl
+  virtual_alias_maps is set
+  local_recipient_maps is set
+  mail_owner is set
+  default_privs is set
+  mail: total  
+  mail: drwxrwsr-x root .
+  mail: drwxr-xr-x root ..
+  mail: -rw------- root root
+Dot-forward files: 2
+
+===== PAM AND LOGIN HOOKS =====
+/etc/pam.d/chfn:7:auth sufficient pam_rootok.so
+/etc/pam.d/chsh:12:auth sufficient pam_rootok.so
+/etc/pam.d/common-account:23:account required pam_permit.so
+/etc/pam.d/common-auth:26:auth required pam_permit.so
+/etc/pam.d/common-password:33:password required pam_permit.so
+/etc/pam.d/common-session:15:session [default=1] pam_permit.so
+/etc/pam.d/common-session:21:session required pam_permit.so
+/etc/pam.d/common-session-noninteractive:16:session [default=1] pam_permit.so
+/etc/pam.d/common-session-noninteractive:22:session required pam_permit.so
+/etc/pam.d/gdm-autologin:2:auth requisite pam_succeed_if.so uid != 0 quiet
+/etc/pam.d/gdm-autologin:4:auth required pam_succeed_if.so user != root quiet_success
+/etc/pam.d/gdm-autologin:7:auth required pam_permit.so
+/etc/pam.d/gdm-fingerprint:2:auth requisite pam_succeed_if.so uid != 0 quiet
+/etc/pam.d/gdm-fingerprint:4:auth required pam_succeed_if.so user != root quiet_success
+/etc/pam.d/gdm-launch-environment:3:auth required pam_permit.so
+/etc/pam.d/gdm-password:2:auth requisite pam_succeed_if.so uid != 0 quiet
+/etc/pam.d/gdm-smartcard:2:auth requisite pam_succeed_if.so uid != 0 quiet
+/etc/pam.d/gdm-smartcard:3:auth [success=ok user_unknown=ignore default=bad] pam_succeed_if.so user != root quiet_success
+/etc/pam.d/gdm-smartcard-pkcs11-exclusive:2:auth [success=ok user_unknown=ignore default=bad] pam_succeed_if.so user != root quiet_success
+/etc/pam.d/gdm-smartcard-pkcs11-exclusive:4:auth required pam_succeed_if.so user != root quiet_success
+/etc/pam.d/gdm-smartcard-sssd-exclusive:2:auth requisite pam_succeed_if.so uid != 0 quiet
+/etc/pam.d/gdm-smartcard-sssd-exclusive:3:auth [success=ok user_unknown=ignore default=bad] pam_succeed_if.so user != root quiet_success
+/etc/pam.d/gdm-smartcard-sssd-or-password:2:auth [success=ok user_unknown=ignore default=bad] pam_succeed_if.so user != root quiet_success
+/etc/pam.d/runuser:2:auth sufficient pam_rootok.so
+/etc/pam.d/su:6:auth sufficient pam_rootok.so
+ld.so.preload: absent
+profile.d scripts: bash_completion.sh debian-mate-default-settings_gtk-accessibility.sh gnome-session_gnomerc.sh im-config_wayland.sh vte-2.91.sh vte.csh 
+  /etc/bash.bashrc: 2 suspicious-looking line(s)
+  /etc/profile.d/gnome-session_gnomerc.sh: 2 suspicious-looking line(s)
+  /etc/profile.d/im-config_wayland.sh: 2 suspicious-looking line(s)
+  /etc/profile.d/vte-2.91.sh: 4 suspicious-looking line(s)
+  /etc/profile.d/vte.csh: 2 suspicious-looking line(s)
+  /home/bbanner/.bashrc: 2 suspicious-looking line(s)
+  /home/cdanvers/.bashrc: 2 suspicious-looking line(s)
+  /home/clang/.bashrc: 2 suspicious-looking line(s)
+  /home/cxavier/.bashrc: 2 suspicious-looking line(s)
+  /home/ekillmonger/.bashrc: 2 suspicious-looking line(s)
+  /home/elensherr/.bashrc: 2 suspicious-looking line(s)
+  /home/hhogan/.bashrc: 2 suspicious-looking line(s)
+  /home/hmccoy/.bashrc: 2 suspicious-looking line(s)
+  /home/jstorm/.bashrc: 2 suspicious-looking line(s)
+  /home/kwagner/.bashrc: 2 suspicious-looking line(s)
+  /home/nfury/.bashrc: 2 suspicious-looking line(s)
+  /home/pparker/.bashrc: 2 suspicious-looking line(s)
+  /home/ppotts/.bashrc: 2 suspicious-looking line(s)
+  /home/rlebeau/.bashrc: 2 suspicious-looking line(s)
+  /home/rrichards/.bashrc: 2 suspicious-looking line(s)
+  /home/slang/.bashrc: 2 suspicious-looking line(s)
+  /home/sstorm/.bashrc: 2 suspicious-looking line(s)
+  /home/sstrange/.bashrc: 2 suspicious-looking line(s)
+  /home/ssummers/.bashrc: 2 suspicious-looking line(s)
+  /home/swilson/.bashrc: 2 suspicious-looking line(s)
+  /home/tstark/.bashrc: 2 suspicious-looking line(s)
+  /home/vfontaine/.bashrc: 2 suspicious-looking line(s)
+  /home/bbanner/.profile: 3 suspicious-looking line(s)
+  /home/cdanvers/.profile: 3 suspicious-looking line(s)
+  /home/clang/.profile: 3 suspicious-looking line(s)
+  /home/cxavier/.profile: 3 suspicious-looking line(s)
+  /home/ekillmonger/.profile: 3 suspicious-looking line(s)
+  /home/elensherr/.profile: 3 suspicious-looking line(s)
+  /home/hhogan/.profile: 3 suspicious-looking line(s)
+  /home/hmccoy/.profile: 3 suspicious-looking line(s)
+  /home/jstorm/.profile: 3 suspicious-looking line(s)
+  /home/kwagner/.profile: 3 suspicious-looking line(s)
+  /home/nfury/.profile: 3 suspicious-looking line(s)
+  /home/pparker/.profile: 3 suspicious-looking line(s)
+  /home/ppotts/.profile: 3 suspicious-looking line(s)
+  /home/rlebeau/.profile: 3 suspicious-looking line(s)
+  /home/rrichards/.profile: 3 suspicious-looking line(s)
+  /home/slang/.profile: 3 suspicious-looking line(s)
+  /home/sstorm/.profile: 3 suspicious-looking line(s)
+  /home/sstrange/.profile: 3 suspicious-looking line(s)
+  /home/ssummers/.profile: 3 suspicious-looking line(s)
+  /home/swilson/.profile: 3 suspicious-looking line(s)
+  /home/tstark/.profile: 3 suspicious-looking line(s)
+  /home/vfontaine/.profile: 3 suspicious-looking line(s)
+  /root/.bashrc: 1 suspicious-looking line(s)
+Local systemd units outside packages:
+  /etc/systemd/system/ccsclient.service
+  /etc/systemd/system/dbus-fi.w1.wpa_supplicant1.service
+  /etc/systemd/system/dbus-org.bluez.service
+  /etc/systemd/system/dbus-org.freedesktop.ModemManager1.service
+  /etc/systemd/system/dbus-org.freedesktop.nm-dispatcher.service
+  /etc/systemd/system/dbus-org.freedesktop.timesync1.service
+  /etc/systemd/system/display-manager.service
+  /etc/systemd/system/sshd.service
+  /etc/systemd/system/vmtoolsd.service
+Files in /etc not owned by any package and modified in the last 40 days (names only):
+  /etc/mailcap
+  /etc/subgid-
+  /etc/group
+  /etc/postfix/dynamicmaps.cf
+  /etc/postfix/master.cf.proto
+  /etc/postfix/main.cf.proto
+  /etc/postfix/main.cf
+  /etc/postfix/master.cf
+  /etc/cups/subscriptions.conf
+  /etc/cups/subscriptions.conf.O
+  /etc/fltk/fltk.org/fltk.prefs
+  /etc/security/opasswd
+  /etc/group-
+  /etc/dconf/db/ibus
+  /etc/ssh/ssh_host_rsa_key.pub
+  /etc/ssh/sshd_config
+  /etc/ssh/ssh_host_ed25519_key.pub
+  /etc/ssh/ssh_host_ecdsa_key
+  /etc/ssh/ssh_host_ed25519_key
+  /etc/ssh/ssh_host_rsa_key
+  /etc/ssh/ssh_host_ecdsa_key.pub
+  /etc/shadow
+  /etc/ufw/user.rules
+  /etc/ufw/before.init
+  /etc/ufw/ufw.conf
+  /etc/ufw/user6.rules
+  /etc/ufw/after6.rules
+  /etc/ufw/after.rules
+  /etc/ufw/after.init
+  /etc/nsswitch.conf
+  /etc/gshadow
+  /etc/aliases
+  /etc/passwd
+  /etc/X11/default-display-manager
+  /etc/mailname
+  /etc/shadow-
+  /etc/resolv.conf
+  /etc/gshadow-
+  /etc/subgid
+  /etc/apt/sources.list
+
+Third audit complete. Nothing was changed.
+
+---
+exit code: 0
