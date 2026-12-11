@@ -1,0 +1,26 @@
+script:    20261211_211434_654126_state-first-hardening-retry_ddb646e1451e6ca8e515d154f158dd13.sh
+timestamp: 2026-12-11T21:15:05Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+Private backups: /root/afa-state-first.mzb2cI7e
+
+===== DISABLE THE CONFIRMED CRON JOB AND LISTENER =====
+Removed exactly one root cron job.
+
+===== BLOCK ROOT LOGIN THROUGH GDM =====
+Root password is locked; GDM login stacks deny UID 0. Primary login was preserved.
+
+===== CORRECT SUDO MEMBERSHIPS =====
+Review separately: slang still has a sudo rule outside group membership.
+Review separately: elensherr still has a sudo rule outside group membership.
+
+===== VERIFY REQUIRED SERVICES AND THE NEXT CRON CYCLE =====
+TCP 7990 remains closed after a cron cycle. SMTP port 25 is listening.
+GDM, Postfix, CCS Client and cron remain active. All seven admins retain sudo.
+Undo if needed: restore individual GDM PAM files from /root/afa-state-first.mzb2cI7e; restore only the saved root credential fields or re-add an individual group member as appropriate.
+
+---
+exit code: 0
