@@ -1,0 +1,30 @@
+script:    20261211_220015_942183_state-verify-updates-preflight_f4e9575c1bf0ecfc46a8e250be3c4c51.sh
+timestamp: 2026-12-11T22:00:47Z
+host:      debian
+user:      root
+---
+
+===== VERIFY AUTOMATIC SECURITY UPDATES =====
+Unattended-upgrades is installed.
+Daily index and security-only upgrade settings are effective; automatic reboot is off.
+apt-daily.timer is active and enabled.
+apt-daily-upgrade.timer is active and enabled.
+Verification failures: 0
+
+===== SIMULATE UPGRADE: sudo =====
+Inst sudo
+
+===== SIMULATE UPGRADE: openssh-server =====
+Inst libssl3
+Inst openssh-sftp-server
+Inst openssh-server
+Inst openssh-client
+Inst openssl
+
+===== SIMULATE UPGRADE: postfix =====
+Inst postfix
+
+Chromium processes: 14
+
+---
+exit code: 0
