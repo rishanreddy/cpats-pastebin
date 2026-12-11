@@ -1,0 +1,22 @@
+script:    20261211_213405_943582_state-enable-ufw_746c137c5d8cf717ea4fadf75fe1436c.sh
+timestamp: 2026-12-11T21:34:18Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+
+===== BACK UP THE EXISTING FIREWALL STATE =====
+Private backup directory: /root/afa-state-ufw.2ZiVL5Oi
+
+===== INSTALL ONLY UFW AND THE APPROVED DEPENDENCIES =====
+
+===== STAGE SSH AND SMTP RULES BEFORE ENABLEMENT =====
+
+===== VERIFY FIREWALL AND REQUIRED SERVICES =====
+UFW is active and enabled at boot. Inbound default: deny. Outbound default: allow.
+SSH TCP 22 is allowed on IPv4 and IPv6. SMTP TCP 25 is allowed only from the approved private /24.
+SSH, Postfix, GDM and CCS Client are active. Undo: disable UFW, then restore the saved firewall configuration and boot state if needed.
+
+---
+exit code: 0
