@@ -1,0 +1,49 @@
+script:    20261211_211704_705239_state-verify-first-hardening_99d7f521b61d1a057c6a2d97df73eb15.sh
+timestamp: 2026-12-11T21:17:16Z
+host:      debian
+user:      root
+---
+
+===== CONFIRMED BACKDOOR =====
+PASS: TCP port 7990 is not listening.
+PASS: Root crontab has no reference to port 7990.
+
+===== GDM AND PASSWORD STATUS =====
+PASS: gdm-password denies UID 0 before other authentication rules.
+PASS: gdm-autologin denies UID 0 before other authentication rules.
+PASS: gdm-fingerprint denies UID 0 before other authentication rules.
+PASS: gdm-smartcard denies UID 0 before other authentication rules.
+PASS: Root password is locked.
+PASS: Primary account still has a password.
+
+===== AUTHORIZED USERS AND SUDO =====
+PASS: Sudo configuration validates.
+PASS: pparker retains sudo.
+PASS: tstark retains sudo.
+PASS: ppotts retains sudo.
+PASS: hhogan retains sudo.
+PASS: nfury retains sudo.
+PASS: cxavier retains sudo.
+PASS: rrichards retains sudo.
+PASS: slang is outside the sudo group.
+REVIEW: slang has a sudo grant outside the sudo group.
+  Effective entries=0, unrestricted root grants=0, passwordless unrestricted root grants=0
+PASS: elensherr is outside the sudo group.
+REVIEW: elensherr has a sudo grant outside the sudo group.
+  Effective entries=0, unrestricted root grants=0, passwordless unrestricted root grants=0
+
+===== REQUIRED SERVICES =====
+PASS: gdm.service is active.
+PASS: postfix@-.service is active.
+PASS: ccsclient.service is active.
+PASS: cron.service is active.
+PASS: SMTP port 25 is listening.
+
+===== ACCOUNT CANDIDATES FOR SEPARATE REVIEW =====
+vfontaine uid=1002 home=/home/vfontaine shell=/bin/bash running-processes=0
+ekillmonger uid=1003 home=/home/ekillmonger shell=/bin/bash running-processes=0
+
+Verification failures: 0
+
+---
+exit code: 0
