@@ -1,0 +1,47 @@
+script:    20261211_212655_226839_state-verify-sources-netcat_dcd9b2dacf1ecb76b8da2a4fddcd39e0.sh
+timestamp: 2026-12-11T21:27:16Z
+host:      debian
+user:      root
+---
+
+===== SOURCES, PACKAGES, AND SERVICES =====
+PASS: Official bookworm/main index is loaded.
+PASS: Official bookworm-updates/main index is loaded.
+PASS: Official bookworm-security/main index is loaded.
+PASS: ncat is no longer installed.
+PASS: netcat-traditional is no longer installed.
+PASS: Package database audit is clean.
+PASS: gdm.service is active.
+PASS: postfix@-.service is active.
+PASS: ccsclient.service is active.
+PASS: SMTP is listening on TCP 25.
+
+===== POSTFIX AND FIREWALL PREFLIGHT =====
+inet_interfaces: all
+inet_protocols: all
+mynetworks_style: custom setting present
+disable_vrfy_command: no
+smtpd_helo_required: no
+smtpd_tls_security_level: none
+Postfix trusted networks: any-address=2, loopback=2, other entries=0
+smtpd_relay_restrictions: permit_mynetworks permit_sasl_authenticated defer_unauth_destination (other tokens: 0)
+smtpd_recipient_restrictions: (other tokens: 0)
+UFW package: not-installed
+SSH is active.
+chromium:
+  Installed: 113.0.5672.126-1
+  Candidate: 156.0.8078.149-1~deb12u1
+sudo:
+  Installed: 1.9.13p3-1
+  Candidate: 1.9.13p3-1+deb12u4
+postfix:
+  Installed: 3.7.5-2
+  Candidate: 3.7.11-0+deb12u1
+ufw:
+  Installed: (none)
+  Candidate: 0.36.2-1
+
+Verification failures: 0
+
+---
+exit code: 0
