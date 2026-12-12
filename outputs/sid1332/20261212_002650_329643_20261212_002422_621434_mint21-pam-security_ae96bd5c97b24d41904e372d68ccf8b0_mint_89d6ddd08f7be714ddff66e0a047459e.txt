@@ -1,0 +1,9 @@
+script:    20261212_002422_621434_mint21-pam-security_ae96bd5c97b24d41904e372d68ccf8b0.sh
+timestamp: 2026-12-12T00:24:29Z
+host:      mint
+user:      root
+---
+
+
+---
+exit code: 100
