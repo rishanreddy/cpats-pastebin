@@ -1,0 +1,10 @@
+script:    20261212_003533_966647_state-kernel-install_b7db803fe1ddb6d41408c1fef9fed41f.sh
+timestamp: 2026-12-12T00:41:29Z
+host:      debian
+user:      root
+---
+
+ERROR: dpkg lock is held; retry later.
+
+---
+exit code: 1
