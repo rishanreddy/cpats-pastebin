@@ -1,0 +1,12 @@
+script:    20261212_001903_798305_mint21-openssl-security_dc6c12fc5013457296b6cb2266adcb2d.sh
+timestamp: 2026-12-12T00:19:19Z
+host:      mint
+user:      root
+---
+
+OK OpenSSL and libssl3 updated to 3.0.2-0ubuntu1.31; package database clean.
+OK Apache restarted; wiki home/docs and GitHub HTTPS HTTP 200; OpenSSL digest self-test passed.
+Exact checksum-verified recovery archives and private configuration backups: /root/mint21-openssl-security.eZvT1bf4
+
+---
+exit code: 0
