@@ -1,0 +1,29 @@
+script:    20261212_003751_512154_mint21-verify-mate-lock_54fb679f662346c191be7f022a642a8a.sh
+timestamp: 2026-12-12T00:38:09Z
+host:      mint
+user:      root
+---
+
+=== MATE screen-lock verification ===
+org.mate.screensaver lock-enabled=true
+org.mate.screensaver idle-activation-enabled=true
+org.mate.screensaver lock-delay=0
+org.mate.session idle-delay=5
+Screensaver daemon responds.
+=== PAM package and lock state ===
+libpam-modules:amd64 1.4.0-11ubuntu2.8
+libpam-modules-bin 1.4.0-11ubuntu2.8
+libpam-runtime 1.4.0-11ubuntu2.8
+libpam0g:amd64 1.4.0-11ubuntu2.8
+  25229       13:22 apt-get
+=== Wiki health and numeric scoring totals ===
+Wiki HTTP 200
+Report modified: 2026-12-12 00:37:57.834871242 +0000
+82 out of 100 points received
+0 penalties assessed
+loss of 0 points
+31 out of 37 scored checks passed
+No desktop, package, or service changed.
+
+---
+exit code: 0
