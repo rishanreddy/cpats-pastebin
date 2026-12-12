@@ -1,0 +1,83 @@
+script:    20261212_000045_862601_mint21-audit-privileged-programs_4291d4bddbe3491d959969c1f3eeff9f.sh
+timestamp: 2026-12-12T00:01:09Z
+host:      mint
+user:      root
+---
+
+=== All system setuid/setgid programs, including package-owned files ===
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper owner=root:messagebus mode=4754
+  package=dbus
+/usr/lib/xorg/Xorg.wrap owner=root:root mode=6755
+  package=xserver-xorg-legacy
+/usr/lib/chromium/chrome-sandbox owner=root:root mode=4555
+  package=chromium
+/usr/lib/openssh/ssh-keysign owner=root:root mode=4755
+  package=openssh-client
+/usr/bin/passwd owner=root:root mode=4755
+  package=passwd
+/usr/bin/fusermount3 owner=root:root mode=4755
+  package=fuse3
+/usr/bin/sudo owner=root:root mode=4755
+  package=sudo
+/usr/bin/plocate owner=root:plocate mode=2755
+  package=plocate
+/usr/bin/chage owner=root:shadow mode=2755
+  package=passwd
+/usr/bin/chsh owner=root:root mode=4755
+  package=passwd
+/usr/bin/mount owner=root:root mode=4755
+  package=mount
+/usr/bin/crontab owner=root:crontab mode=2755
+  package=cron
+/usr/bin/expiry owner=root:shadow mode=2755
+  package=passwd
+/usr/bin/pkexec owner=root:root mode=4755
+  package=pkexec
+/usr/bin/vmware-user-suid-wrapper owner=root:root mode=4755
+  package=open-vm-tools-desktop
+/usr/bin/chfn owner=root:root mode=4755
+  package=passwd
+/usr/bin/su owner=root:root mode=4755
+  package=util-linux
+/usr/bin/ssh-agent owner=root:_ssh mode=2755
+  package=openssh-client
+/usr/bin/wall owner=root:tty mode=2755
+  package=bsdutils
+/usr/bin/write.ul owner=root:tty mode=2755
+  package=bsdextrautils
+/usr/bin/gpasswd owner=root:root mode=4755
+  package=passwd
+/usr/bin/newgrp owner=root:root mode=4755
+  package=login
+/usr/bin/umount owner=root:root mode=4755
+  package=mount
+/usr/sbin/pppd owner=root:dip mode=4754
+  package=ppp
+/usr/sbin/pam_extrausers_chkpwd owner=root:shadow mode=2755
+  package=libpam-modules-bin
+/usr/sbin/mount.ecryptfs_private owner=root:root mode=4755
+  package=ecryptfs-utils
+/usr/sbin/mount.cifs owner=root:root mode=4755
+  package=cifs-utils
+/usr/sbin/unix_chkpwd owner=root:shadow mode=2755
+  package=libpam-modules-bin
+/usr/libexec/polkit-agent-helper-1 owner=root:root mode=4755
+  package=polkitd
+/usr/libexec/camel-lock-helper-1.2 owner=root:mail mode=2755
+  package=evolution-data-server
+=== System file capabilities ===
+/usr/lib/squid/pinger cap_net_raw=ep
+/usr/lib/x86_64-linux-gnu/gstreamer1.0/gstreamer-1.0/gst-ptp-helper cap_net_bind_service,cap_net_admin=ep
+/usr/bin/arping cap_net_raw=ep
+/usr/bin/mtr-packet cap_net_raw=ep
+/usr/bin/ping cap_net_raw=ep
+=== Local Polkit authorization metadata ===
+/etc/polkit-1/localauthority.conf.d/50-localauthority.conf package=polkitd
+/etc/polkit-1/localauthority.conf.d/51-ubuntu-admin.conf package=polkitd
+Local Polkit configuration files reviewed: 2
+=== Critical service health ===
+Wiki HTTP 200
+No permissions, capabilities, or authorization rules changed.
+
+---
+exit code: 0
