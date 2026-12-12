@@ -1,0 +1,18 @@
+script:    20261212_003438_520284_state-sysctl-extra_78fe0f678152ded326ae906f63ddc1f2.sh
+timestamp: 2026-12-12T00:34:57Z
+host:      debian
+user:      root
+---
+
+Private backup: /root/afa-state-sysctl-extra.uzcORjOa
+Applied and persisted:
+  net.ipv4.conf.all.secure_redirects = 0 (was 1)
+  net.ipv4.conf.default.secure_redirects = 0 (was 1)
+  net.ipv4.conf.all.log_martians = 1 (was 0)
+  net.ipv4.conf.default.log_martians = 1 (was 0)
+  kernel.yama.ptrace_scope = 1 (was 0)
+  net.ipv4.tcp_rfc1337 = 1 (was 0)
+Required services and UFW remain active. Undo: restore /root/afa-state-sysctl-extra.uzcORjOa/sysctl.conf.before and run sysctl -p /root/afa-state-sysctl-extra.uzcORjOa/runtime.before
+
+---
+exit code: 0
