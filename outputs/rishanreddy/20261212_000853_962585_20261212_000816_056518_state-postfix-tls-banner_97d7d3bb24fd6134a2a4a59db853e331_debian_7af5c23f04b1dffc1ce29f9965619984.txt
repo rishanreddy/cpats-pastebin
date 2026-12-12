@@ -1,0 +1,22 @@
+script:    20261212_000816_056518_state-postfix-tls-banner_97d7d3bb24fd6134a2a4a59db853e331.sh
+timestamp: 2026-12-12T00:08:45Z
+host:      debian
+user:      root
+---
+
+===== PREFLIGHT =====
+Private backup: /root/afa-state-postfix-tls.CcZRJMDW
+
+===== LET POSTFIX READ ITS TLS KEY =====
+postfix can now read the TLS key and certificate.
+
+===== STAGE AND APPLY POSTFIX SETTINGS =====
+
+===== VERIFY =====
+Greeting now: 220 mail.afa.local ESMTP Postfix
+STARTTLS is offered and a real TLS handshake succeeded; authentication is allowed only over TLS.
+The same Postfix master and listeners stayed up; relay, HELO and VRFY settings are unchanged.
+Undo: restore /root/afa-state-postfix-tls.CcZRJMDW/main.cf.before, reload Postfix, and run: gpasswd -d postfix ssl-cert
+
+---
+exit code: 0
