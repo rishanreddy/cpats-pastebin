@@ -1,0 +1,19 @@
+script:    20261212_001247_810485_mint21-final-cron-integrity_26b41149b6e64b8dbecc5c4342e05569.sh
+timestamp: 2026-12-12T00:13:14Z
+host:      mint
+user:      root
+---
+
+Modified cron source: /etc/crontab
+Cron files checksummed=18 modified=1 unavailable=0
+=== Active main crontab classification ===
+Standard periodic jobs=4; other active jobs=0; environment directives=1
+=== Current numeric score ===
+81 out of 100 points received
+0 penalties assessed
+loss of 0 points
+30 out of 37 scored checks passed
+No cron jobs, files, or services changed.
+
+---
+exit code: 0
