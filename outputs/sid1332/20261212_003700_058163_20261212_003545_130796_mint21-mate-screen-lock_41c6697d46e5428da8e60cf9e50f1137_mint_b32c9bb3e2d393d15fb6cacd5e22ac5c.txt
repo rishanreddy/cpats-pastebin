@@ -1,0 +1,13 @@
+script:    20261212_003545_130796_mint21-mate-screen-lock_41c6697d46e5428da8e60cf9e50f1137.sh
+timestamp: 2026-12-12T00:35:51Z
+host:      mint
+user:      root
+---
+
+Primary-account password authentication verified privately.
+OK MATE lock enabled; idle activation enabled; idle timeout=5 minutes for primary account.
+OK Screensaver daemon responds; wiki HTTP 200. No immediate lock command was sent.
+Root-only prior dconf values and recovery logs: /root/mint21-mate-lock.OdXiUxzM
+
+---
+exit code: 0
