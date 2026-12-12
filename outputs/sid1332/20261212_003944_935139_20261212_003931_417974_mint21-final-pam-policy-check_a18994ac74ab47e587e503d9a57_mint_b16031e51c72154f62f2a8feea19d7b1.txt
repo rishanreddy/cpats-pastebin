@@ -1,0 +1,33 @@
+script:    20261212_003931_417974_mint21-final-pam-policy-check_a18994ac74ab47e587e503d9a573a28a.sh
+timestamp: 2026-12-12T00:39:44Z
+host:      mint
+user:      root
+---
+
+=== Current PAM package versions ===
+libpam-modules:amd64 1.4.0-11ubuntu2.8 installed
+libpam-modules-bin 1.4.0-11ubuntu2.8 installed
+libpam-runtime 1.4.0-11ubuntu2.8 installed
+libpam0g:amd64 1.4.0-11ubuntu2.8 installed
+Pre-update PAM policy files compared=30; changed=0
+=== Authentication module presence ===
+pam_faillock present in common-auth
+pam_pwquality present in common-password
+pam_pwhistory present in common-password
+Sudoers syntax validates.
+Primary administrator root policy verifies.
+Package database reports pending operations.
+=== Package manager activity ===
+  25229       14:56 apt-get
+  33690       00:00 dpkg
+=== Selected passed scoring labels ===
+An account lockout policy is configured - 3 pts
+Linux kernel has been updated - 1 pts
+Systemd has been updated - 1 pts
+Chromium has been updated - 1 pts
+Apache has been updated - 1 pts
+Wiki HTTP 200
+No package or authentication policy changed by this check.
+
+---
+exit code: 0
