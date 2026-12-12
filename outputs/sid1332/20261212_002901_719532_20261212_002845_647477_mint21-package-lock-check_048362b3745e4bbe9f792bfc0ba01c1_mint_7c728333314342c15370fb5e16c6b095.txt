@@ -1,0 +1,26 @@
+script:    20261212_002845_647477_mint21-package-lock-check_048362b3745e4bbe9f792bfc0ba01c10.sh
+timestamp: 2026-12-12T00:29:00Z
+host:      mint
+user:      root
+---
+
+=== Package manager lock owners ===
+/var/lib/dpkg/lock-frontend owner:   25229       04:12 apt-get
+/var/lib/dpkg/lock owner:   25229       04:13 apt-get
+/var/cache/apt/archives/lock owner:   25229       04:13 apt-get
+=== Current authentication package versions ===
+libpam-modules:amd64 1.4.0-11ubuntu2 installed
+libpam-modules-bin 1.4.0-11ubuntu2 installed
+libpam-runtime 1.4.0-11ubuntu2 installed
+libpam0g:amd64 1.4.0-11ubuntu2 installed
+=== Package database state ===
+No pending package inconsistency reported.
+=== Numeric scoring totals ===
+81 out of 100 points received
+0 penalties assessed
+loss of 0 points
+30 out of 37 scored checks passed
+No process stopped, lock removed, or package changed.
+
+---
+exit code: 0
