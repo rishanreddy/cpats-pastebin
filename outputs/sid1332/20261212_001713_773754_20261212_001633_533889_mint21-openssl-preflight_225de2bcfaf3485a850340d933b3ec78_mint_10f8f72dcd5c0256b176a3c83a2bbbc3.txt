@@ -1,0 +1,34 @@
+script:    20261212_001633_533889_mint21-openssl-preflight_225de2bcfaf3485a850340d933b3ec78.sh
+timestamp: 2026-12-12T00:17:02Z
+host:      mint
+user:      root
+---
+
+=== Current package versions and candidates ===
+openssl 3.0.2-0ubuntu1.6 amd64
+  Installed: 3.0.2-0ubuntu1.6
+  Candidate: 3.0.2-0ubuntu1.31
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+libssl3:amd64 3.0.2-0ubuntu1.6 amd64
+  Installed: 3.0.2-0ubuntu1.6
+  Candidate: 3.0.2-0ubuntu1.31
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+=== Exact two-package simulation ===
+Simulation exit: 0
+Inst libssl3 [3.0.2-0ubuntu1.6] (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libssl3 (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst openssl [3.0.2-0ubuntu1.6] (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf openssl (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+=== Official historical recovery artifact availability ===
+openssl exact recovery archive HTTP 200
+libssl3 exact recovery archive HTTP 200
+=== Baseline services and TLS connectivity ===
+Apache config validates.
+Wiki / HTTP 200
+Wiki /docs/ HTTP 200
+GitHub HTTPS HTTP 200
+Root filesystem free KiB: 11638032
+No source, package, or service changed.
+
+---
+exit code: 0
