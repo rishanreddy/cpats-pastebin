@@ -1,0 +1,77 @@
+script:    20261212_001017_821788_state-install-history_f665a89ac0756cad19fa6e4d7cdfb861.sh
+timestamp: 2026-12-12T00:10:31Z
+host:      debian
+user:      root
+---
+
+===== APT HISTORY: COMMANDS AND PACKAGE NAMES INSTALLED (names only) =====
+--- /var/log/apt/history.log ---
+--- /var/log/apt/history.log.1.gz ---
+2026-12-11 21:34:24 | apt-get -o DPkg::Lock::Timeout=120 -o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 --no-install-recommends --no-remove -y install ufw
+   manually requested: ufw
+2026-12-11 21:43:46 | apt-get -o DPkg::Lock::Timeout=120 -o Acquire::Retries=1 -o Acquire::https::Timeout=25 --no-install-recommends --no-remove -y install libpam-pwquality
+   manually requested: libpam-pwquality
+2026-12-11 21:59:37 | apt-get -o DPkg::Lock::Timeout=120 -o Acquire::Retries=1 -o Acquire::https::Timeout=25 --no-install-recommends --no-remove -y install unattended-upgrades
+   manually requested: unattended-upgrades
+2026-12-11 22:05:33 | apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=25 -o Acquire::https::Timeout=25 -o Acquire::AllowInsecureRepositories=false -o Acquire::AllowDowngradeToInsecureRepositories=false -o APT::Get::AllowUnauthenticated=false -o APT::Update::Error-Mode=any -o DPkg::Lock::Timeout=120 -o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold --no-install-recommend
+   manually requested:
+2026-12-11 23:52:02 | apt-get -o DPkg::Lock::Timeout=60 --no-install-recommends -y install clamav clamav-daemon
+   manually requested: clamav clamav-daemon
+
+===== DPKG.LOG: NEWEST INSTALL DATES (name only, newest 40) =====
+2026-12-11 21:34:24 iptables
+2026-12-11 21:34:24 libip6tc2
+2026-12-11 21:34:24 ufw
+2026-12-11 21:43:46 libpam-pwquality
+2026-12-11 21:59:37 python3-distro-info
+2026-12-11 21:59:37 unattended-upgrades
+2026-12-11 22:05:46 libharfbuzz-subset0
+2026-12-11 23:52:09 clamav-base
+2026-12-11 23:52:09 libclamav12
+2026-12-11 23:52:10 clamav-daemon
+2026-12-11 23:52:10 clamav-freshclam
+2026-12-11 23:52:10 clamav
+
+===== NON-APT SOFTWARE =====
+total 8
+drwxr-xr-x 2 root root 4096 Sep 29 02:20 .
+drwxr-xr-x 3 root root 4096 Sep 29 02:20 ..
+/opt:
+drwxr-xr-x  3 root root 4096 Nov  7 15:40 .
+drwxr-xr-x 19 root root 4096 Dec 11 23:22 ..
+drwxr-xr-x  2 root root 4096 Dec 12 00:09 CyberPatriot
+
+/usr/local/bin:
+drwxr-xr-x  2 root root 4096 Sep 29 02:18 .
+drwxr-xr-x 10 root root 4096 Sep 29 02:18 ..
+
+/usr/local/sbin:
+drwxr-xr-x  2 root root 4096 Sep 29 02:18 .
+drwxr-xr-x 10 root root 4096 Sep 29 02:18 ..
+  1031708 /var/cache/apparmor/201d1af9.0/usr.lib.libreoffice.program.soffice.bin
+  40725344 /var/cache/apt/pkgcache.bin
+  40684057 /var/cache/apt/srcpkgcache.bin
+  10694 /etc/apparmor.d/usr.lib.libreoffice.program.soffice.bin
+  0 /etc/apparmor.d/local/usr.lib.libreoffice.program.soffice.bin
+  230 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/settings/data.safe.bin
+  182 /home/pparker/.mozilla/firefox/2bp3kg4f.default-esr/datareporting/glean/db/data.safe.bin
+  7928141 /home/pparker/.config/chromium/OnDeviceHeadSuggestModel/20251024.824731831.14/cr_en-us_500000_index.bin
+
+===== FULL MANUAL PACKAGE LIST, NON-LIBRARY (names only) =====
+  adduser amd64-microcode apt apt-listchanges apt-utils base-files base-passwd bash bash-completion bind9-dnsutils 
+  bind9-host bsdutils busybox bzip2 chromium chromium-common chromium-sandbox clamav clamav-daemon console-setup 
+  coreutils cpio cron cron-daemon-common dash dbus debconf debconf-i18n debian-archive-keyring debian-faq debianutils 
+  diffutils discover dmidecode dmsetup doc-debian dpkg e2fsprogs eject fdisk file findutils gcc-12-base gdm3 gettext-base 
+  gimp gpgv grep groff-base grub-common grub-pc gzip hostname ifupdown init init-system-helpers initramfs-tools 
+  installation-report iproute2 iputils-ping isc-dhcp-client isc-dhcp-common keyboard-configuration kmod krb5-locales 
+  laptop-detect less login logrotate logsave lsof man-db manpages mawk media-types mime-support mount nano ncurses-base 
+  ncurses-bin ncurses-term netbase network-manager-gnome nftables open-vm-tools-desktop openssh-client openssh-server 
+  openssh-sftp-server openssl orca os-prober passwd pciutils perl perl-base plocate postfix procps readline-common 
+  reportbug sed sensible-utils sox sudo synaptic systemd systemd-sysv systemd-timesyncd sysvinit-utils tar tasksel 
+  tasksel-data traceroute tzdata ucf udev ufw unattended-upgrades usbutils usr-is-merged util-linux util-linux-extra vim 
+  vim-common vim-tiny wamerican wget whiptail xz-utils zlib1g zstd 
+
+Done. Nothing was changed.
+
+---
+exit code: 0
