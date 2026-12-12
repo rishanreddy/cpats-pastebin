@@ -1,0 +1,26 @@
+script:    20261212_000132_404402_state-chromium-policy-audit_fe964039fd856b56ee0776607620223f.sh
+timestamp: 2026-12-12T00:01:48Z
+host:      debian
+user:      root
+---
+
+===== EXISTING CHROMIUM POLICY FILES =====
+/etc/chromium/policies/managed: absent
+/etc/chromium/policies/recommended: absent
+/etc/opt/chrome/policies/managed: absent
+
+===== PPARKER PROFILE: KEY PREFERENCE VALUES =====
+credentials_enable_service: False
+safebrowsing.enabled: False
+profile.default_content_setting_values.popups: None
+extensions.ui.developer_mode: None
+installed extension ids: ['ahfgeienlihckogmohjhadlkjgocpleb', 'mhjfbmdgcfjbbpaeojofohoefgiehjai']
+
+===== INSTALLED CHROMIUM EXTENSIONS ON DISK (any user) =====
+
+===== CHROMIUM VERSION =====
+156.0.8078.149-1~deb12u1
+done
+
+---
+exit code: 0
