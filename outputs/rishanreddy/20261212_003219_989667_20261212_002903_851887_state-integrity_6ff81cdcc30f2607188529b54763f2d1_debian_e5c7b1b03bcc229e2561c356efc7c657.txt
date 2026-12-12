@@ -1,0 +1,86 @@
+script:    20261212_002903_851887_state-integrity_6ff81cdcc30f2607188529b54763f2d1.sh
+timestamp: 2026-12-12T00:29:28Z
+host:      debian
+user:      root
+---
+
+===== APT: HOLDS, PINS, SOURCES, KEYS =====
+Held packages: grub-pc 
+Sources:
+--- /etc/apt/sources.list ---
+  deb [signed-by=/usr/share/keyrings/debian-archive-keyring.gpg] https://deb.debian.org/debian bookworm main contrib non-free non-free-firmware
+  deb [signed-by=/usr/share/keyrings/debian-archive-keyring.gpg] https://deb.debian.org/debian bookworm-updates main contrib non-free non-free-firmware
+  deb [signed-by=/usr/share/keyrings/debian-archive-keyring.gpg] https://security.debian.org/debian-security bookworm-security main contrib non-free non-free-firmware
+Trusted keyring files: /etc/apt/keyrings:  /etc/apt/trusted.gpg.d: debian-archive-bookworm-automatic.asc debian-archive-bookworm-security-automatic.asc debian-archive-bookworm-stable.asc debian-archive-bullseye-automatic.asc debian-archive-bullseye-security-automatic.asc debian-archive-bullseye-stable.asc debian-archive-trixie-automatic.asc debian-archive-trixie-security-automatic.asc debian-archive-trixie-stable.asc 
+apt.conf.d files not owned by a package (with active lines):
+--- /etc/apt/apt.conf.d/00CDMountPoint ---
+  Acquire::cdrom {
+    mount "/media/cdrom";
+  };
+  Dir::Media::MountPath "/media/cdrom";
+--- /etc/apt/apt.conf.d/00aptitude ---
+  Aptitude::Get-Root-Command "sudo:/usr/bin/sudo";
+--- /etc/apt/apt.conf.d/00trustcdrom ---
+  APT::Authentication::TrustCDROM "true";
+--- /etc/apt/apt.conf.d/20auto-upgrades ---
+  APT::Periodic::Update-Package-Lists "1";
+  APT::Periodic::Unattended-Upgrade "1";
+--- /etc/apt/apt.conf.d/50unattended-upgrades ---
+  Unattended-Upgrade::Origins-Pattern {
+          "origin=Debian,codename=${distro_codename},label=Debian";
+          "origin=Debian,codename=${distro_codename},label=Debian-Security";
+          "origin=Debian,codename=${distro_codename}-security,label=Debian-Security";
+  };
+  Unattended-Upgrade::Package-Blacklist {
+  };
+--- /etc/apt/apt.conf.d/99zz-afa-security-policy ---
+  Unattended-Upgrade::Origins-Pattern {
+      "origin=Debian,codename=bookworm-security,label=Debian-Security";
+  };
+  Unattended-Upgrade::Automatic-Reboot "false";
+  APT::Periodic::Update-Package-Lists "1";
+  APT::Periodic::Unattended-Upgrade "1";
+  Acquire::AllowInsecureRepositories "0";
+  Acquire::AllowDowngradeToInsecureRepositories "0";
+
+===== BOOT AND KERNEL COMMAND LINE =====
+--- /etc/default/grub ---
+  GRUB_DEFAULT=0
+  GRUB_TIMEOUT=5
+  GRUB_DISTRIBUTOR=`lsb_release -i -s 2> /dev/null || echo Debian`
+  GRUB_CMDLINE_LINUX_DEFAULT="quiet"
+  GRUB_CMDLINE_LINUX=""
+00_header 05_debian_theme 10_linux 20_linux_xen 30_os-prober 30_uefi-firmware 40_custom 41_custom README 
+Running kernel command line (words only): ro quiet 
+--- /etc/modprobe.d/amd64-microcode-blacklist.conf ---
+  blacklist microcode
+--- /etc/shells ---
+  /bin/sh
+  /bin/bash
+  /usr/bin/bash
+  /bin/rbash
+  /usr/bin/rbash
+  /bin/dash
+  /usr/bin/dash
+  /usr/bin/sh
+--- /etc/security/pam_env.conf ---
+
+===== SSH CLIENT DEFAULTS =====
+--- /etc/ssh/ssh_config ---
+  Include /etc/ssh/ssh_config.d/*.conf
+  Host *
+      SendEnv LANG LC_*
+      HashKnownHosts yes
+      GSSAPIAuthentication yes
+
+===== PACKAGE INTEGRITY (dpkg --verify; changed non-config files) =====
+verify exit=124, total changed entries=2
+Changed files that are NOT configuration files (the important ones):
+Changed configuration files (path only, flags shown):
+  ??5?????? c /etc/security/pwquality.conf
+  ??5?????? c /etc/security/faillock.conf
+
+Integrity audit complete. Nothing was changed.
+
+---
+exit code: 0
