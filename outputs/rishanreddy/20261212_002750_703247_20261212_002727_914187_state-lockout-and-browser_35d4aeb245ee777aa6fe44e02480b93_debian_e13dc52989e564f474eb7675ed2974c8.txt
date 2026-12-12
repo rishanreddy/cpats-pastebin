@@ -1,0 +1,25 @@
+script:    20261212_002727_914187_state-lockout-and-browser_35d4aeb245ee777aa6fe44e02480b936.sh
+timestamp: 2026-12-12T00:27:49Z
+host:      debian
+user:      root
+---
+
+Private backup: /root/afa-state-lockout-browser.3miUtWko
+
+===== 1: LOCKOUT OPTIONS ON THE PAM LINES =====
+common-auth faillock lines now:
+  auth requisite pam_faillock.so preauth silent deny=5 unlock_time=1800 fail_interval=900
+  auth [default=die] pam_faillock.so authfail deny=5 unlock_time=1800 fail_interval=900
+  auth [success=1 default=die] pam_faillock.so authsucc
+
+===== 2: gnome-www-browser ALTERNATIVE =====
+
+===== SUMMARY =====
+1 lockout options on the PAM lines: applied
+2 gnome-www-browser now Chromium: applied
+Alternatives now: x-www-browser=/usr/bin/chromium gnome-www-browser=/usr/bin/chromium
+Required services and UFW are all active.
+Undo 1: copy /root/afa-state-lockout-browser.3miUtWko/common-auth.before back to /etc/pam.d/common-auth. Undo 2: update-alternatives --auto gnome-www-browser
+
+---
+exit code: 0
