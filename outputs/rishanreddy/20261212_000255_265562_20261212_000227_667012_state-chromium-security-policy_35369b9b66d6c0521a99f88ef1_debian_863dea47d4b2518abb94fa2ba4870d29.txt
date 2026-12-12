@@ -1,0 +1,21 @@
+script:    20261212_000227_667012_state-chromium-security-policy_35369b9b66d6c0521a99f88ef14e624e.sh
+timestamp: 2026-12-12T00:02:54Z
+host:      debian
+user:      root
+---
+
+valid JSON
+policy file written
+{
+  "SafeBrowsingProtectionLevel": 1,
+  "DefaultPopupsSetting": 2,
+  "DownloadRestrictions": 3
+}
+gdm.service active
+postfix@-.service active
+ccsclient.service active
+ssh.service active
+done
+
+---
+exit code: 0
