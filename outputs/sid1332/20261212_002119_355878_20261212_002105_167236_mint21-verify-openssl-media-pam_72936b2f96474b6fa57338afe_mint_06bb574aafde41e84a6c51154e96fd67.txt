@@ -1,0 +1,41 @@
+script:    20261212_002105_167236_mint21-verify-openssl-media-pam_72936b2f96474b6fa57338afe23310dc.sh
+timestamp: 2026-12-12T00:21:16Z
+host:      mint
+user:      root
+---
+
+=== OpenSSL independent verification ===
+libssl3:amd64 3.0.2-0ubuntu1.31
+openssl 3.0.2-0ubuntu1.31
+OpenSSL 3.0.2 15 Mar 2022 (Library: OpenSSL 3.0.2 15 Mar 2022)
+Apache configuration validates.
+Wiki / HTTP 200
+Wiki /docs/ HTTP 200
+GitHub HTTPS HTTP 200
+=== Checklist media-match classification ===
+Matches in scoring resources=5; recovery directories=0; other locations=0
+Scoring resources are preserved.
+=== PAM-only security update simulation ===
+libpam0g:amd64 installed=1.4.0-11ubuntu2
+libpam-modules:amd64 installed=1.4.0-11ubuntu2
+libpam-modules-bin installed=1.4.0-11ubuntu2
+libpam-runtime installed=1.4.0-11ubuntu2
+PAM simulation exit: 0
+Inst libpam0g [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libpam0g (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libpam-modules-bin [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [libpam-modules:amd64 on libpam-modules-bin:amd64] [libpam-modules:amd64 ]
+Conf libpam-modules-bin (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [libpam-modules:amd64 ]
+Inst libpam-modules [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libpam-modules (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libpam-runtime [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [all])
+Conf libpam-runtime (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [all])
+=== Numeric scoring totals ===
+Report modified: 2026-12-12 00:20:56.353700823 +0000
+81 out of 100 points received
+0 penalties assessed
+loss of 0 points
+30 out of 37 scored checks passed
+No files, packages, services or scoring resources changed.
+
+---
+exit code: 0
