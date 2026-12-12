@@ -1,0 +1,50 @@
+script:    20261212_002749_233009_mint21-pam-update-diagnostics_2c77d070e0ea4521a06c91398eca0764.sh
+timestamp: 2026-12-12T00:27:54Z
+host:      mint
+user:      root
+---
+
+=== Current PAM package versions ===
+libpam-modules:amd64 1.4.0-11ubuntu2 installed
+libpam-modules-bin 1.4.0-11ubuntu2 installed
+libpam-runtime 1.4.0-11ubuntu2 installed
+libpam0g:amd64 1.4.0-11ubuntu2 installed
+
+=== plan ===
+Log bytes=1276
+
+=== download-old.log ===
+Log bytes=1393
+W: Download is performed unsandboxed as root as file '/root/mint21-pa\
+m-security.ZFfCiRuw/old/libpam0g_1.4.0-11ubuntu2_amd64.deb' couldn't \
+be accessed by user '_apt'. - pkgAcquire::Run (13: Permission denied)$
+W: Download is performed unsandboxed as root as file '/root/mint21-pa\
+m-security.ZFfCiRuw/old/libpam-modules_1.4.0-11ubuntu2_amd64.deb' cou\
+ldn't be accessed by user '_apt'. - pkgAcquire::Run (13: Permission d\
+enied)$
+W: Download is performed unsandboxed as root as file '/root/mint21-pa\
+m-security.ZFfCiRuw/old/libpam-modules-bin_1.4.0-11ubuntu2_amd64.deb'\
+ couldn't be accessed by user '_apt'. - pkgAcquire::Run (13: Permissi\
+on denied)$
+W: Download is performed unsandboxed as root as file '/root/mint21-pa\
+m-security.ZFfCiRuw/old/libpam-runtime_1.4.0-11ubuntu2_all.deb' could\
+n't be accessed by user '_apt'. - pkgAcquire::Run (13: Permission den\
+ied)$
+
+=== download-new.log ===
+Log bytes=13664
+E: Unable to acquire the dpkg frontend lock (/var/lib/dpkg/lock-front\
+end), is another process using it?$
+
+Saved PAM policy files unchanged: yes
+Package database audit clean.
+=== Required service health ===
+apache2.service active=active
+lightdm.service active=active
+polkit.service active=active
+Sudoers syntax validates.
+Wiki HTTP 200
+No package or configuration changed by this diagnostic.
+
+---
+exit code: 0
