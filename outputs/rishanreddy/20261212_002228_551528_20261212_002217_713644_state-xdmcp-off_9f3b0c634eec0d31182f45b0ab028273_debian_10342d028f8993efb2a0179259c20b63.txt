@@ -1,0 +1,15 @@
+script:    20261212_002217_713644_state-xdmcp-off_9f3b0c634eec0d31182f45b0ab028273.sh
+timestamp: 2026-12-12T00:22:28Z
+host:      debian
+user:      root
+---
+
+Private backup: /root/afa-state-xdmcp.PcYR5zSL
+Before: [xdmcp] section present: 1; Enable lines in it: 1
+Before value: Enable = true
+After: XDMCP Enable=false is set; AllowRoot=false and pparker auto-login are intact.
+GDM was NOT restarted. UDP 177 listener now: *:* (it closes when GDM next restarts).
+Undo: restore /root/afa-state-xdmcp.PcYR5zSL/daemon.conf.before to /etc/gdm3/daemon.conf.
+
+---
+exit code: 0
