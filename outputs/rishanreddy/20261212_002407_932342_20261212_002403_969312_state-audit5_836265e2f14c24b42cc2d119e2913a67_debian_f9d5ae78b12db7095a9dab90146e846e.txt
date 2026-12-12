@@ -1,0 +1,279 @@
+script:    20261212_002403_969312_state-audit5_836265e2f14c24b42cc2d119e2913a67.sh
+timestamp: 2026-12-12T00:24:06Z
+host:      debian
+user:      root
+---
+
+===== SYSCTL FILES (all active lines) =====
+--- /etc/sysctl.conf ---
+  net.ipv4.tcp_syncookies=0
+  net.ipv4.tcp_syncookies = 1
+  kernel.kptr_restrict = 2
+  net/ipv4/conf/all/send_redirects = 0
+  net/ipv4/conf/default/send_redirects = 0
+  net/ipv4/conf/ens33/send_redirects = 0
+  net/ipv4/conf/lo/send_redirects = 0
+  net/ipv4/conf/all/accept_source_route = 0
+  net/ipv4/conf/all/rp_filter = 1
+  net/ipv4/conf/default/accept_source_route = 0
+  net/ipv4/conf/default/rp_filter = 1
+  net/ipv4/conf/ens33/accept_source_route = 0
+  net/ipv4/conf/ens33/rp_filter = 1
+  net/ipv4/conf/lo/accept_source_route = 0
+  net/ipv4/conf/lo/rp_filter = 1
+--- /etc/sysctl.d/99-sysctl.conf ---
+  net.ipv4.tcp_syncookies=0
+  net.ipv4.tcp_syncookies = 1
+  kernel.kptr_restrict = 2
+  net/ipv4/conf/all/send_redirects = 0
+  net/ipv4/conf/default/send_redirects = 0
+  net/ipv4/conf/ens33/send_redirects = 0
+  net/ipv4/conf/lo/send_redirects = 0
+  net/ipv4/conf/all/accept_source_route = 0
+  net/ipv4/conf/all/rp_filter = 1
+  net/ipv4/conf/default/accept_source_route = 0
+  net/ipv4/conf/default/rp_filter = 1
+  net/ipv4/conf/ens33/accept_source_route = 0
+  net/ipv4/conf/ens33/rp_filter = 1
+  net/ipv4/conf/lo/accept_source_route = 0
+  net/ipv4/conf/lo/rp_filter = 1
+--- /usr/lib/sysctl.d/50-bubblewrap.conf ---
+  kernel.unprivileged_userns_clone=1
+--- /usr/lib/sysctl.d/50-pid-max.conf ---
+  kernel.pid_max = 4194304
+--- /usr/lib/sysctl.d/99-protect-links.conf ---
+  fs.protected_fifos = 1
+  fs.protected_hardlinks = 1
+  fs.protected_regular = 2
+  fs.protected_symlinks = 1
+Files in sysctl.d directories that are NOT package-owned:
+Live values of common hardening keys:
+  kernel.randomize_va_space = 2
+  kernel.sysrq = 438
+  kernel.core_pattern = core
+  kernel.dmesg_restrict = 1
+  kernel.kptr_restrict = 2
+  kernel.yama.ptrace_scope = 0
+  kernel.unprivileged_bpf_disabled = 2
+  fs.suid_dumpable = 0
+  fs.protected_hardlinks = 1
+  fs.protected_symlinks = 1
+  net.ipv4.icmp_echo_ignore_broadcasts = 1
+  net.ipv4.icmp_ignore_bogus_error_responses = 1
+  net.ipv4.conf.all.log_martians = 0
+  net.ipv4.conf.all.accept_redirects = 0
+  net.ipv4.conf.all.secure_redirects = 1
+  net.ipv4.conf.all.send_redirects = 0
+  net.ipv4.conf.all.accept_source_route = 0
+  net.ipv4.conf.all.rp_filter = 1
+  net.ipv4.ip_forward = 0
+  net.ipv6.conf.all.accept_redirects = 0
+  net.ipv6.conf.all.accept_ra = 1
+  net.ipv6.conf.all.forwarding = 0
+  net.ipv4.tcp_syncookies = 1
+  net.ipv4.tcp_rfc1337 = 0
+  net.ipv4.tcp_timestamps = 1
+
+===== FIREWALL DETAIL =====
+  Status: active
+  Logging: on (low)
+  Default: deny (incoming), allow (outgoing), disabled (routed)
+  New profiles: skip
+  
+  To                         Action      From
+  --                         ------      ----
+  22/tcp                     ALLOW IN    Anywhere                   # Preserve SSH
+  25/tcp                     ALLOW IN    192.168.70.0/24            # Internal SMTP
+  22/tcp (v6)                ALLOW IN    Anywhere (v6)              # Preserve SSH
+  
+--- /etc/default/ufw ---
+  IPV6=yes
+  DEFAULT_INPUT_POLICY="DROP"
+  DEFAULT_OUTPUT_POLICY="ACCEPT"
+  DEFAULT_FORWARD_POLICY="DROP"
+  DEFAULT_APPLICATION_POLICY="SKIP"
+  MANAGE_BUILTINS=no
+  IPT_SYSCTL=/etc/ufw/sysctl.conf
+  IPT_MODULES=""
+--- /etc/ufw/ufw.conf ---
+  ENABLED=yes
+  LOGLEVEL=low
+
+===== MOUNTS AND LIMITS =====
+--- /etc/fstab ---
+  UUID=3cdd71e1-af86-4867-9759-ee2493947e4f /               ext4    noatime,errors=remount-ro 0       1
+  UUID=8115e84d-b450-4b61-81de-b005e9d51d24 /boot           ext2    noatime         0       2
+  UUID=3e6b5d9c-016e-493e-af96-829a1385d44c none            swap    sw              0       0
+  /dev/sr0        /media/cdrom0   udf,iso9660 user,noauto     0       0
+--- /etc/security/limits.conf ---
+--- /etc/security/access.conf ---
+--- /etc/security/namespace.conf ---
+  limits.d: 95-pipewire.conf
+  mount: /dev/shm (rw,nosuid,nodev,inode64)
+
+===== CUPS =====
+--- /etc/cups/cupsd.conf ---
+  LogLevel warn
+  PageLogFormat
+  MaxLogSize 0
+  ErrorPolicy retry-job
+  Listen localhost:631
+  Listen /run/cups/cups.sock
+  Browsing Yes
+  BrowseLocalProtocols dnssd
+  DefaultAuthType Basic
+  WebInterface Yes
+  IdleExitTimeout 60
+  <Location />
+    Order allow,deny
+  </Location>
+  <Location /admin>
+    Order allow,deny
+  </Location>
+  <Location /admin/conf>
+    AuthType Default
+    Require user @SYSTEM
+    Order allow,deny
+  </Location>
+  <Location /admin/log>
+    AuthType Default
+    Require user @SYSTEM
+    Order allow,deny
+  </Location>
+  <Policy default>
+    JobPrivateAccess default
+    JobPrivateValues default
+    SubscriptionPrivateAccess default
+    SubscriptionPrivateValues default
+    <Limit Create-Job Print-Job Print-URI Validate-Job>
+      Order deny,allow
+    </Limit>
+    <Limit Send-Document Send-URI Hold-Job Release-Job Restart-Job Purge-Jobs Set-Job-Attributes Create-Job-Subscription Renew-Subscription Cancel-Subscription Get-Notifications Reprocess-Job Cancel-Current-Job Suspend-Current-Job Resume-Job Cancel-My-Jobs Close-Job CUPS-Move-Job CUPS-Get-Document>
+      Require user @OWNER @SYSTEM
+      Order deny,allow
+    </Limit>
+    <Limit CUPS-Add-Modify-Printer CUPS-Delete-Printer CUPS-Add-Modify-Class CUPS-Delete-Class CUPS-Set-Default CUPS-Get-Devices>
+      AuthType Default
+      Require user @SYSTEM
+      Order deny,allow
+    </Limit>
+    <Limit Pause-Printer Resume-Printer Enable-Printer Disable-Printer Pause-Printer-After-Current-Job Hold-New-Jobs Release-Held-New-Jobs Deactivate-Printer Activate-Printer Restart-Printer Shutdown-Printer Startup-Printer Promote-Job Schedule-Job-After Cancel-Jobs CUPS-Accept-Jobs CUPS-Reject-Jobs>
+      AuthType Default
+      Require user @SYSTEM
+      Order deny,allow
+    </Limit>
+    <Limit Cancel-Job CUPS-Authenticate-Job>
+      Require user @OWNER @SYSTEM
+      Order deny,allow
+    </Limit>
+    <Limit All>
+      Order deny,allow
+    </Limit>
+  </Policy>
+  <Policy authenticated>
+    JobPrivateAccess default
+    JobPrivateValues default
+--- /etc/cups/cups-browsed.conf ---
+  BrowseRemoteProtocols dnssd
+
+===== BANNERS AND LOGIN SCREEN =====
+  /etc/issue: 27 bytes
+  /etc/issue.net: 20 bytes
+  /etc/motd: 286 bytes
+--- /etc/gdm3/greeter.dconf-defaults ---
+  [org/gnome/desktop/interface]
+  [org/gnome/desktop/background]
+  [org/gnome/desktop/background]
+  [org/gnome/login-screen]
+  logo='/usr/share/images/vendor-logos/logo-text-version-64.png'
+  [org/gnome/settings-daemon/plugins/power]
+--- /etc/dconf/db/ibus.d/00-upstream-settings ---
+  [desktop/ibus/general]
+  dconf-preserve-name-prefixes=['/desktop/ibus/engine/pinyin', '/desktop/ibus/engine/bopomofo', '/desktop/ibus/engine/hangul']
+  embed-preedit-text=true
+  enable-by-default=false
+  engines-order=@as []
+  preload-engines=@as []
+  switcher-delay-time=400
+  use-global-engine=true
+  use-system-keyboard-layout=false
+  use-xmodmap=true
+  version=''
+  xkb-latin-layouts=['af', 'af(fa-olpc)', 'af(ps-olpc)', 'af(ps)', 'af(uz)', 'af(uz-olpc)', 'am', 'am(eastern)', 'am(eastern-alt)', 'am(phonetic)', 'am(phonetic-alt)', 'am(western)', 'ara', 'ara(azerty)', 'ara(azerty_digits)', 'ara(buckwalter)', 'ara(digits)', 'ara(qwerty)', 'ara(qwerty_digits)', 'az(cyrillic)', 'bd', 'bd(probhat)', 'bg', 'bg(bas_phonetic)', 'bg(phonetic)', 'brai', 'brai(left_hand)', 'brai(right_hand)', 'bt', 'by', 'by(legacy)', 'ca(ike)', 'ca(multi-2gr)', 'cn(tib)', 'cn(tib_asciinum)', 'cn(ug)', 'cz', 'cz(ucw)', 'de(ru)', 'dev', 'et', 'fr(geo)', 'ge', 'ge(os)', 'gr', 'gr(extended)', 'gr(nodeadkeys)', 'gr(polytonic)', 'gr(simple)', 'gur', 'il', 'il(biblical)', 'il(lyx)', 'il(phonetic)', 'in', 'in(ben)', 'in(ben_baishakhi)', 'in(ben_bornona)', 'in(ben_gitanjali)', 'in(ben_inscript)', 'in(ben_probhat)', 'in(bolnagri)', 'in(deva)', 'in(guj)', 'in(guru)', 'in(hin-kagapa)', 'in(hin-wx)', 'in(jhelum)', 'in(kan)', 'in(kan-kagapa)', 'in(mal)', 'in(mal_enhanced)', 'in(mal_lalitha)', 'in(mar-kagapa)', 'in(ori)', 'in(san-kagapa)', 'in(tam)', 'in(tam_tamilnet)', 'in(tam_tamilnet_TAB)', 'in(tam_tamilnet_TSCII)', 'in(tam_tamilnet_with_tam_nums)', 'in(tel)', 'in(tel-kagapa)', 'in(urd-phonetic)', 'in(urd-phonetic3)', 'in(urd-winkeys)', 'iq', 'ir', 'ir(pes_keypad)', 'jp(kana)', 'jp(mac)', 'kg', 'kg(phonetic)', 'kh', 'kz', 'kz(kazrus)', 'kz(ruskaz)', 'la', 'la(stea)', 'lk', 'lk(tam_TAB)', 'lk(tam_unicode)', 'ma', 'ma(tifinagh)', 'ma(tifinagh-alt)', 'ma(tifinagh-alt-phonetic)', 'ma(tifinagh-extended)', 'ma(tifinagh-extended-phonetic)', 'ma(tifinagh-phonetic)', 'me(cyrillic)', 'me(cyrillicalternatequotes)', 'me(cyrillicyz)', 'mk', 'mk(nodeadkeys)', 'mm', 'mn', 'mv', 'np', 'ph(capewell-dvorak-bay)', 'ph(capewell-qwerf2k6-bay)', 'ph(colemak-bay)', 'ph(dvorak-bay)', 'ph(qwerty-bay)', 'pk', 'pk(ara)', 'pk(snd)', 'pk(urd-crulp)', 'pk(urd-nla)', 'pl(ru_phonetic_dvorak)', 'rs', 'rs(alternatequotes)', 'rs(rue)', 'rs(yz)', 'ru', 'ru(bak)', 'ru(chm)', 'ru(cv)', 'ru(dos)', 'ru(kom)', 'ru(legacy)', 'ru(mac)', 'ru(os_legacy)', 'ru(os_winkeys)', 'ru(phonetic)', 'ru(phonetic_winkeys)', 'ru(sah)', 'ru(srp)', 'ru(tt)', 'ru(typewriter)', 'ru(typewriter-legacy)', 'ru(udm)', 'ru(xal)', 'se(rus)', 'se(rus_nodeadkeys)', 'se(swl)', 'sy', 'sy(syc)', 'sy(syc_phonetic)', 'th', 'th(pat)', 'th(tis)', 'tj', 'tj(legacy)', 'tz', 'ua', 'ua(homophonic)', 'ua(legacy)', 'ua(phonetic)', 'ua(rstu)', 'ua(rstu_ru)', 'ua(typewriter)', 'ua(winkeys)', 'us(chr)', 'us(rus)', 'uz']
+  [desktop/ibus/general/hotkey]
+  disable-unconditional=@as []
+  enable-unconditional=@as []
+  next-engine=['Alt+Shift_L']
+  next-engine-in-menu=['Alt+Shift_L']
+  prev-engine=@as []
+  previous-engine=@as []
+  trigger=['Control+space', 'Zenkaku_Hankaku', 'Alt+Kanji', 'Alt+grave', 'Hangul', 'Alt+Release+Alt_R']
+  triggers=['<Super>space']
+  [desktop/ibus/panel]
+  auto-hide-timeout=10000
+  custom-font='Sans 10'
+  custom-icon='Adwaita'
+  custom-theme='Adwaita'
+  follow-input-cursor-when-always-shown=false
+  lookup-table-orientation=1
+  property-icon-delay-time=500
+  show=0
+--- /etc/dconf/profile/ibus ---
+  user-db:user
+  system-db:ibus
+--- /etc/gdm3/daemon.conf ---
+  [daemon]
+  AutomaticLoginEnable = true
+  AutomaticLogin = pparker
+  [security]
+  AllowRoot=false
+  [xdmcp]
+  Enable=false
+  [chooser]
+  [debug]
+
+===== NETWORK CONFIG (names only for connection files) =====
+  connection: Wired connection 1
+--- /etc/NetworkManager/NetworkManager.conf ---
+  [main]
+  plugins=ifupdown,keyfile
+  [ifupdown]
+  managed=false
+--- /etc/network/interfaces ---
+  source /etc/network/interfaces.d/*
+  auto lo
+  iface lo inet loopback
+--- /etc/host.conf ---
+  multi on
+--- /etc/nsswitch.conf ---
+  passwd:         files systemd
+  group:          files systemd
+  shadow:         files systemd
+  gshadow:        files systemd
+  hosts:          files mdns4_minimal [NOTFOUND=return] dns myhostname
+  networks:       files
+  protocols:      db files
+  services:       db files
+  ethers:         db files
+  rpc:            db files
+  netgroup:       nis
+--- /etc/hostname ---
+  debian
+
+===== ENABLED UNITS WORTH A LOOK =====
+  bluetooth: enabled=enabled active=inactive
+  ModemManager: enabled=enabled active=active
+  wpa_supplicant: enabled=enabled active=active
+  power-profiles-daemon: enabled=enabled active=active
+  switcheroo-control: enabled=enabled active=active
+  accounts-daemon: enabled=enabled active=active
+  udisks2: enabled=enabled active=active
+  saned: enabled=masked active=inactive
+  speech-dispatcher: enabled=disabled active=inactive
+  open-vm-tools: enabled=enabled active=active
+  vgauth: enabled=enabled active=active
+
+Audit 5 complete. Nothing was changed.
+
+---
+exit code: 0
