@@ -1,0 +1,205 @@
+script:    20261212_002051_356268_state-persistence-audit_dcd256c7722841df0a89660c59efcb1e.sh
+timestamp: 2026-12-12T00:21:06Z
+host:      debian
+user:      root
+---
+
+===== SCHEDULED JOBS BEYOND CRON =====
+at jobs queued: 0
+  present: /etc/anacrontab
+--- cron.d and cron.* (indicator counts) ---
+  /etc/cron.d/anacron [package-owned, root 644, indicators=0]
+  /etc/cron.d/e2scrub_all [package-owned, root 644, indicators=0]
+  /etc/cron.daily/0anacron [package-owned, root 755, indicators=0]
+  /etc/cron.daily/apt-compat [package-owned, root 755, indicators=0]
+  /etc/cron.daily/dpkg [package-owned, root 755, indicators=0]
+  /etc/cron.daily/logrotate [package-owned, root 755, indicators=0]
+  /etc/cron.daily/man-db [package-owned, root 755, indicators=0]
+  /etc/cron.daily/plocate [package-owned, root 755, indicators=0]
+  /etc/cron.weekly/0anacron [package-owned, root 755, indicators=0]
+  /etc/cron.weekly/man-db [package-owned, root 755, indicators=0]
+  /etc/cron.monthly/0anacron [package-owned, root 755, indicators=0]
+systemd timers (all, names only):
+  anacron.timer enabled
+  apt-daily-upgrade.timer enabled
+  apt-daily.timer enabled
+  clamav-freshclam-once.timer disabled
+  dpkg-db-backup.timer enabled
+  e2scrub_all.timer enabled
+  fstrim.timer enabled
+  logrotate.timer enabled
+  man-db.timer enabled
+  plocate-updatedb.timer enabled
+  systemd-tmpfiles-clean.timer static
+
+===== EVENT-DRIVEN HOOKS =====
+--- NetworkManager dispatcher ---
+  /etc/NetworkManager/dispatcher.d/01-ifupdown [package-owned, root 755, indicators=0]
+--- ifupdown hooks ---
+  /etc/network/if-up.d/clamav-freshclam-ifupdown [package-owned, root 755, indicators=0]
+  /etc/network/if-up.d/ethtool [package-owned, root 755, indicators=0]
+  /etc/network/if-up.d/postfix [package-owned, root 755, indicators=0]
+  /etc/network/if-up.d/resolved [package-owned, root 755, indicators=0]
+  /etc/network/if-up.d/wpasupplicant [package-owned, root 755, indicators=0]
+  /etc/network/if-pre-up.d/ethtool [package-owned, root 755, indicators=0]
+  /etc/network/if-pre-up.d/wireless-tools [package-owned, root 755, indicators=0]
+  /etc/network/if-pre-up.d/wpasupplicant [package-owned, root 755, indicators=0]
+  /etc/network/if-down.d/clamav-freshclam-ifupdown [package-owned, root 755, indicators=0]
+  /etc/network/if-down.d/postfix [package-owned, root 755, indicators=0]
+  /etc/network/if-down.d/resolved [package-owned, root 755, indicators=0]
+  /etc/network/if-down.d/wpasupplicant [package-owned, root 755, indicators=0]
+  /etc/network/if-post-down.d/wireless-tools [package-owned, root 755, indicators=0]
+  /etc/network/if-post-down.d/wpasupplicant [package-owned, root 755, indicators=0]
+--- udev rules (custom) ---
+--- MOTD / login banner scripts ---
+  /etc/update-motd.d/10-uname [package-owned, root 755, indicators=0]
+  /etc/update-motd.d/92-unattended-upgrades [package-owned, root 755, indicators=0]
+--- profile.d ---
+  /etc/profile.d/bash_completion.sh [package-owned, root 644, indicators=0]
+  /etc/profile.d/debian-mate-default-settings_gtk-accessibility.sh [package-owned, root 644, indicators=0]
+  /etc/profile.d/gnome-session_gnomerc.sh [package-owned, root 644, indicators=0]
+  /etc/profile.d/im-config_wayland.sh [package-owned, root 644, indicators=0]
+  /etc/profile.d/vte-2.91.sh [package-owned, root 644, indicators=0]
+  /etc/profile.d/vte.csh [package-owned, root 644, indicators=0]
+--- init.d ---
+  /etc/init.d/alsa-utils [package-owned, root 755, indicators=0]
+  /etc/init.d/anacron [package-owned, root 755, indicators=0]
+  /etc/init.d/apparmor [package-owned, root 755, indicators=0]
+  /etc/init.d/bluetooth [package-owned, root 755, indicators=0]
+  /etc/init.d/clamav-daemon [package-owned, root 755, indicators=0]
+  /etc/init.d/clamav-freshclam [package-owned, root 755, indicators=0]
+  /etc/init.d/console-setup.sh [package-owned, root 755, indicators=0]
+  /etc/init.d/cron [package-owned, root 755, indicators=0]
+  /etc/init.d/cups [package-owned, root 755, indicators=0]
+  /etc/init.d/cups-browsed [package-owned, root 755, indicators=0]
+  /etc/init.d/dbus [package-owned, root 755, indicators=0]
+  /etc/init.d/gdm3 [package-owned, root 755, indicators=0]
+  /etc/init.d/hwclock.sh [package-owned, root 755, indicators=0]
+  /etc/init.d/keyboard-setup.sh [package-owned, root 755, indicators=0]
+  /etc/init.d/kmod [package-owned, root 755, indicators=0]
+  /etc/init.d/networking [package-owned, root 755, indicators=0]
+  /etc/init.d/open-vm-tools [package-owned, root 755, indicators=0]
+  /etc/init.d/plymouth [package-owned, root 755, indicators=0]
+  /etc/init.d/plymouth-log [package-owned, root 755, indicators=0]
+  /etc/init.d/postfix [package-owned, root 755, indicators=0]
+  /etc/init.d/procps [package-owned, root 755, indicators=0]
+  /etc/init.d/pulseaudio-enable-autospawn [package-owned, root 644, indicators=0]
+  /etc/init.d/saned [package-owned, root 755, indicators=0]
+  /etc/init.d/speech-dispatcher [package-owned, root 755, indicators=0]
+  /etc/init.d/ssh [package-owned, root 755, indicators=0]
+  /etc/init.d/sudo [package-owned, root 755, indicators=0]
+  /etc/init.d/udev [package-owned, root 755, indicators=0]
+  /etc/init.d/ufw [package-owned, root 755, indicators=0]
+  /etc/init.d/unattended-upgrades [package-owned, root 755, indicators=0]
+  /etc/init.d/x11-common [package-owned, root 755, indicators=0]
+--- PM/ACPI/logrotate/exim-style postinst hooks ---
+  /etc/pm/sleep.d/10_unattended-upgrades-hibernate [package-owned, root 755, indicators=0]
+  /etc/logrotate.d/alternatives [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/apt [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/bootlog [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/btmp [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/clamav-daemon [NOT-package-owned, root 644, indicators=0]
+  /etc/logrotate.d/clamav-freshclam [NOT-package-owned, root 644, indicators=0]
+  /etc/logrotate.d/cups-daemon [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/dpkg [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/ppp [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/sane-utils [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/speech-dispatcher [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/ufw [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/unattended-upgrades [package-owned, root 644, indicators=0]
+  /etc/logrotate.d/wtmp [package-owned, root 644, indicators=0]
+  /etc/bash.bashrc: 0 indicator line(s), package-owned
+  /etc/profile: 0 indicator line(s), NOT-package-owned
+  /etc/environment: 0 indicator line(s), NOT-package-owned
+APT and dpkg hooks with commands:
+  /etc/apt/apt.conf.d/20listchanges [package-owned, indicators=0]
+  /etc/apt/apt.conf.d/70debconf [package-owned, indicators=0]
+  dpkg cfg: /etc/dpkg/dpkg.cfg
+  dpkg cfg: 
+  dpkg cfg: /etc/dpkg/dpkg.cfg.d:
+
+===== SYSTEMD EXTRAS =====
+System drop-in overrides (override.conf and *.d):
+  /etc/systemd/system/clamav-daemon.service.d/extend.conf [root]
+  local unit file: /etc/systemd/system/ccsclient.service [indicators=0]
+Units with ExecStart/ExecStartPost outside /usr and /lib (names only):
+  /etc/systemd/system/ccsclient.service
+Per-user systemd units and user timers:
+  /etc/systemd/user/dbus-org.bluez.obex.service [NOT-package-owned, indicators=0]
+Boot-time module loads: cups-filters.conf modules.conf 
+Loaded kernel modules not usually present on a desktop VM (names only): 
+
+===== USER-LEVEL PERSISTENCE =====
+  pparker autostart: SetUniqueIdAuto.desktop
+
+===== RUNNING PROCESSES THAT ARE NOT PACKAGE-OWNED (names/paths only) =====
+  pid 1079 exe deleted: /usr/bin/pipewire (deleted)
+  pid 1082 exe deleted: /usr/bin/pipewire (deleted)
+  pid 1084 exe deleted: /usr/bin/dbus-daemon (deleted)
+  pid 1094 exe deleted: /usr/lib/xorg/Xorg (deleted)
+  pid 14111 exe deleted: /usr/bin/sudo (deleted)
+  pid 14112 exe deleted: /usr/bin/sudo (deleted)
+  pid 14113 exe deleted: /usr/bin/bash (deleted)
+  pid 1419 exe deleted: /usr/lib/postfix/sbin/master (deleted)
+  pid 1427 exe deleted: /usr/bin/mate-session (deleted)
+  pid 1482 exe deleted: /usr/bin/ssh-agent (deleted)
+  pid 1502 exe deleted: /usr/libexec/gvfsd (deleted)
+  pid 1507 exe deleted: /usr/libexec/gvfsd-fuse (deleted)
+  pid 1544 exe deleted: /usr/bin/dbus-daemon (deleted)
+  pid 15826 exe deleted: /usr/bin/python3.11 (deleted)
+  pid 1614 exe deleted: /usr/bin/mate-settings-daemon (deleted)
+  pid 1618 exe deleted: /usr/bin/marco (deleted)
+  pid 1649 exe deleted: /usr/libexec/gvfs-udisks2-volume-monitor (deleted)
+  pid 1650 exe deleted: /usr/bin/caja (deleted)
+  pid 1655 exe deleted: /usr/libexec/gvfs-gphoto2-volume-monitor (deleted)
+  pid 1659 exe deleted: /usr/libexec/gvfs-goa-volume-monitor (deleted)
+  pid 1675 exe deleted: /usr/bin/mate-power-manager (deleted)
+  pid 1687 exe deleted: /usr/libexec/evolution-data-server/evolution-alarm-notify (deleted)
+  pid 1690 exe deleted: /usr/bin/python3.11 (deleted)
+  pid 1698 exe deleted: /usr/bin/mate-screensaver (deleted)
+  pid 1705 exe deleted: /usr/bin/vmtoolsd (deleted)
+  pid 1723 exe deleted: /usr/libexec/gvfs-mtp-volume-monitor (deleted)
+  pid 1749 exe deleted: /usr/libexec/gvfs-afc-volume-monitor (deleted)
+  pid 1816 exe deleted: /usr/libexec/gvfsd-trash (deleted)
+  pid 1896 exe deleted: /usr/libexec/evolution-source-registry (deleted)
+  pid 1967 exe deleted: /usr/libexec/evolution-calendar-factory (deleted)
+Processes whose binary was deleted after start (often upgrade leftovers; names only):
+      1   (sd-pam) /usr/lib/systemd/systemd
+      1   Xorg /usr/lib/xorg/Xorg
+      1   applet.py /usr/bin/python3.11
+      3   bash /usr/bin/bash
+      1   caja /usr/bin/caja
+      3   dbus-daemon /usr/bin/dbus-daemon
+      1   evolution-addre /usr/libexec/evolution-addressbook-factory
+      1   evolution-alarm /usr/libexec/evolution-data-server/evolution-alarm-notify
+      1   evolution-calen /usr/libexec/evolution-calendar-factory
+      1   evolution-sourc /usr/libexec/evolution-source-registry
+      1   gvfs-afc-volume /usr/libexec/gvfs-afc-volume-monitor
+      1   gvfs-goa-volume /usr/libexec/gvfs-goa-volume-monitor
+      1   gvfs-gphoto2-vo /usr/libexec/gvfs-gphoto2-volume-monitor
+      1   gvfs-mtp-volume /usr/libexec/gvfs-mtp-volume-monitor
+      1   gvfs-udisks2-vo /usr/libexec/gvfs-udisks2-volume-monitor
+      1   gvfsd /usr/libexec/gvfsd
+      1   gvfsd-fuse /usr/libexec/gvfsd-fuse
+      1   gvfsd-http /usr/libexec/gvfsd-http
+      1   gvfsd-metadata /usr/libexec/gvfsd-metadata
+      1   gvfsd-trash /usr/libexec/gvfsd-trash
+      1   marco /usr/bin/marco
+      1   master /usr/lib/postfix/sbin/master
+      1   mate-power-mana /usr/bin/mate-power-manager
+      1   mate-screensave /usr/bin/mate-screensaver
+      1   mate-session /usr/bin/mate-session
+
+===== NETWORK LISTENERS (process names only) =====
+tcp 0.0.0.0:22 sshd
+tcp 0.0.0.0:25 master
+tcp 127.0.0.1:631 cupsd
+tcp [::1]:631 cupsd
+tcp [::]:22 sshd
+tcp [::]:25 master
+udp *:177 gdm3
+
+Persistence audit complete. Nothing was changed.
+
+---
+exit code: 0
