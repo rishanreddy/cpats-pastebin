@@ -1,0 +1,37 @@
+script:    20261212_003033_464940_mint21-lock-and-desktop-audit_50a201591b7f4eebb4593b11e7613431.sh
+timestamp: 2026-12-12T00:30:37Z
+host:      mint
+user:      root
+---
+
+=== Package-lock activity classification ===
+  25229   24880       05:49 apt-get
+Recognized apt operation/flag: install
+Lock holder output is not one of our recognized PAM log paths.
+Immediate child process names:
+  25258   25229       05:43 http
+  25259   25229       05:43 https
+  25260   25229       05:43 https
+=== Active desktop session process names ===
+mate-session
+=== Desktop locking settings for primary account ===
+org.cinnamon.desktop.screensaver lock-enabled=true
+org.cinnamon.desktop.screensaver idle-activation-enabled=true
+org.cinnamon.desktop.session idle-delay=uint32 900
+org.cinnamon.desktop.lockdown disable-lock-screen=false
+org.mate.screensaver lock-enabled=false
+org.mate.screensaver idle-activation-enabled=false
+org.mate.session idle-delay=120
+org.mate.lockdown disable-lock-screen=false
+org.gnome.desktop.screensaver lock-enabled=true
+org.gnome.desktop.session idle-delay=uint32 300
+org.gnome.desktop.lockdown disable-lock-screen=false
+=== Current PAM versions ===
+libpam-modules:amd64 1.4.0-11ubuntu2
+libpam-modules-bin 1.4.0-11ubuntu2
+libpam-runtime 1.4.0-11ubuntu2
+libpam0g:amd64 1.4.0-11ubuntu2
+No processes stopped or desktop settings changed.
+
+---
+exit code: 0
