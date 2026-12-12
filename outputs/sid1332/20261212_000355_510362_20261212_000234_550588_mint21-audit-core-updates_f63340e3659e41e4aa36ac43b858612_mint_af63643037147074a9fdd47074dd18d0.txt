@@ -1,0 +1,140 @@
+script:    20261212_000234_550588_mint21-audit-core-updates_f63340e3659e41e4aa36ac43b8586124.sh
+timestamp: 2026-12-12T00:03:02Z
+host:      mint
+user:      root
+---
+
+=== Core security package candidates ===
+
+openssl installed=3.0.2-0ubuntu1.6 candidate=3.0.2-0ubuntu1.31
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version recovery archive needs separate verification.
+
+libssl3 installed=3.0.2-0ubuntu1.6 candidate=3.0.2-0ubuntu1.31
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version recovery archive needs separate verification.
+
+bash installed=5.1-6ubuntu1 candidate=5.1-6ubuntu1.1
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libc6 installed=2.35-0ubuntu3 candidate=2.35-0ubuntu3.19
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libc-bin installed=2.35-0ubuntu3 candidate=2.35-0ubuntu3.19
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libpam0g installed=1.4.0-11ubuntu2 candidate=1.4.0-11ubuntu2.8
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libpam-modules installed=1.4.0-11ubuntu2 candidate=1.4.0-11ubuntu2.8
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libpam-modules-bin installed=1.4.0-11ubuntu2 candidate=1.4.0-11ubuntu2.8
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libpam-runtime installed=1.4.0-11ubuntu2 candidate=1.4.0-11ubuntu2.8
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main i386 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main i386 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main i386 Packages
+Installed version has indexed recovery archive metadata.
+
+pkexec installed=0.105-33 candidate=0.105-33ubuntu0.2
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+polkitd installed=0.105-33 candidate=0.105-33ubuntu0.2
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+policykit-1 installed=0.105-33 candidate=0.105-33ubuntu0.2
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libpolkit-agent-1-0 installed=0.105-33 candidate=0.105-33ubuntu0.2
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+
+libpolkit-gobject-1-0 installed=0.105-33 candidate=0.105-33ubuntu0.2
+        500 https://archive.ubuntu.com/ubuntu jammy-updates/main amd64 Packages
+        500 https://security.ubuntu.com/ubuntu jammy-security/main amd64 Packages
+        500 http://archive.ubuntu.com/ubuntu jammy/main amd64 Packages
+Installed version has indexed recovery archive metadata.
+=== Combined upgrade simulation ===
+Simulation exit: 0
+Inst bash [5.1-6ubuntu1] (5.1-6ubuntu1.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf bash (5.1-6ubuntu1.1 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libc6-dbg [2.35-0ubuntu3] (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) []
+Inst libc6-dev [2.35-0ubuntu3] (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) []
+Inst libc-dev-bin [2.35-0ubuntu3] (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) []
+Inst libc6 [2.35-0ubuntu3] (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libc6 (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libc-bin [2.35-0ubuntu3] (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libc-bin (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libpam0g [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libpam0g (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libpam-modules-bin [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [libpam-modules:amd64 on libpam-modules-bin:amd64] [libpam-modules:amd64 ]
+Conf libpam-modules-bin (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [libpam-modules:amd64 ]
+Inst libpam-modules [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libpam-modules (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst libpam-runtime [1.4.0-11ubuntu2] (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [all])
+Conf libpam-runtime (1.4.0-11ubuntu2.8 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [all])
+Inst libssl3 [3.0.2-0ubuntu1.6] (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libssl3 (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst openssl [3.0.2-0ubuntu1.6] (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf openssl (3.0.2-0ubuntu1.31 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Inst gir1.2-polkit-1.0 [0.105-33] (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) []
+Inst libpolkit-gobject-1-0 [0.105-33] (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [libpolkit-agent-1-0:amd64 polkitd:amd64 pkexec:amd64 ]
+Conf libpolkit-gobject-1-0 (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [libpolkit-agent-1-0:amd64 polkitd:amd64 pkexec:amd64 ]
+Inst libpolkit-agent-1-0 [0.105-33] (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [polkitd:amd64 pkexec:amd64 ]
+Conf libpolkit-agent-1-0 (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [polkitd:amd64 pkexec:amd64 ]
+Inst polkitd [0.105-33] (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [pkexec:amd64 policykit-1:amd64 ]
+Conf polkitd (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [pkexec:amd64 policykit-1:amd64 ]
+Inst pkexec [0.105-33] (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [policykit-1:amd64 ]
+Conf pkexec (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64]) [policykit-1:amd64 ]
+Inst policykit-1 [0.105-33] (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf policykit-1 (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libc6-dbg (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libc6-dev (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf libc-dev-bin (2.35-0ubuntu3.19 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Conf gir1.2-polkit-1.0 (0.105-33ubuntu0.2 Ubuntu:22.04/jammy-updates, Ubuntu:22.04/jammy-security [amd64])
+Packages proposed for installation/update: 18
+Packages proposed for removal: 0
+=== Package database consistency ===
+No pending dpkg inconsistency reported.
+No package, source, or configuration changed.
+
+---
+exit code: 0
