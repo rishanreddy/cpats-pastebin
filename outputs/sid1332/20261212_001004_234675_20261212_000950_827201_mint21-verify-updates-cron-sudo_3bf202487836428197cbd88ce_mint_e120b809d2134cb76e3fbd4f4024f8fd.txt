@@ -1,0 +1,97 @@
+script:    20261212_000950_827201_mint21-verify-updates-cron-sudo_3bf202487836428197cbd88ce067cf6e.sh
+timestamp: 2026-12-12T00:09:57Z
+host:      mint
+user:      root
+---
+
+=== Independent update verification ===
+bash installed=5.1-6ubuntu1.1 expected=5.1-6ubuntu1.1
+pkexec installed=0.105-33ubuntu0.2 expected=0.105-33ubuntu0.2
+polkitd installed=0.105-33ubuntu0.2 expected=0.105-33ubuntu0.2
+policykit-1 installed=0.105-33ubuntu0.2 expected=0.105-33ubuntu0.2
+libpolkit-agent-1-0 installed=0.105-33ubuntu0.2 expected=0.105-33ubuntu0.2
+libpolkit-gobject-1-0 installed=0.105-33ubuntu0.2 expected=0.105-33ubuntu0.2
+gir1.2-polkit-1.0 installed=0.105-33ubuntu0.2 expected=0.105-33ubuntu0.2
+PAM files still match the pre-update backup.
+Package database audit clean.
+=== Cron configuration metadata ===
+/etc/crontab owner=root:root mode=644
+  package=cron
+/etc/anacrontab owner=root:root mode=644
+  package=anacron
+/etc/cron.d/anacron owner=root:root mode=644
+  package=anacron
+/etc/cron.d/e2scrub_all owner=root:root mode=644
+  package=e2fsprogs
+/etc/cron.d/zfsutils-linux owner=root:root mode=644
+  package=zfsutils-linux
+/etc/cron.daily/0anacron owner=root:root mode=755
+  package=anacron
+/etc/cron.daily/apache2 owner=root:root mode=755
+  package=apache2
+/etc/cron.daily/apt-compat owner=root:root mode=755
+  package=apt
+/etc/cron.daily/aptitude owner=root:root mode=755
+  package=aptitude
+/etc/cron.daily/cracklib-runtime owner=root:root mode=755
+  package=cracklib-runtime
+/etc/cron.daily/dpkg owner=root:root mode=755
+  package=dpkg
+/etc/cron.daily/logrotate owner=root:root mode=755
+  package=logrotate
+/etc/cron.daily/man-db owner=root:root mode=755
+  package=man-db
+/etc/cron.daily/ntp owner=root:root mode=755
+  package=ntp
+/etc/cron.daily/plocate owner=root:root mode=755
+  package=plocate
+/etc/cron.weekly/0anacron owner=root:root mode=755
+  package=anacron
+/etc/cron.weekly/man-db owner=root:root mode=755
+  package=man-db
+/etc/cron.monthly/0anacron owner=root:root mode=755
+  package=anacron
+=== Per-user crontab counts ===
+=== Sudoers syntax and effective authorization ===
+Sudoers syntax validates.
+pparker authorized for root id command
+tstark authorized for root id command
+ppotts authorized for root id command
+hhogan authorized for root id command
+nfury authorized for root id command
+cxavier authorized for root id command
+rrichards authorized for root id command
+bbanner has no sudo grant for root id
+swilson has no sudo grant for root id
+sstrange has no sudo grant for root id
+slang has no sudo grant for root id
+cdanvers has no sudo grant for root id
+elensherr has no sudo grant for root id
+ssummers has no sudo grant for root id
+hmccoy has no sudo grant for root id
+kwagner has no sudo grant for root id
+rlebeau has no sudo grant for root id
+sstorm has no sudo grant for root id
+jstorm has no sudo grant for root id
+clang has no sudo grant for root id
+=== Graphical boot target and required services ===
+graphical.target
+graphical.target active=active
+lightdm.service active=active
+apache2.service active=active
+polkit.service active=active
+=== Pure-FTPd check ===
+pure-ftpd.service load=not-found active=inactive
+pure-ftpd.socket load=not-found active=inactive
+No TCP port 21 listener.
+=== Wiki health and scoring totals ===
+Wiki HTTP 200
+Report modified: 2026-12-12 00:09:56.685026434 +0000
+81 out of 100 points received
+0 penalties assessed
+loss of 0 points
+30 out of 37 scored checks passed
+Read-only checks complete. Cron command lines and effective grants remain in the VM terminal.
+
+---
+exit code: 0
